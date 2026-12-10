@@ -21,7 +21,10 @@ Conferences are listed newest first by acceptance-notification time.
 
 | Conference | File | Papers | ZH Notes | EN Notes |
 |---|---|---:|---:|---:|
-| ECCV 2026 | [ECCV2026-Papers.md](ECCV2026-Papers.md) | 2,834 | 349 | 0 |
+| AAAI 2027 | [AAAI2027-Papers.md](AAAI2027-Papers.md) | 271 | 269 | 269 |
+| NeurIPS 2026 | [NeurIPS2026-Papers.md](NeurIPS2026-Papers.md) | 6,749 | 3,967 | 3,971 |
+| EMNLP 2026 | [EMNLP2026-Papers.md](EMNLP2026-Papers.md) | 2,704 | 1,808 | 1,813 |
+| ECCV 2026 | [ECCV2026-Papers.md](ECCV2026-Papers.md) | 2,834 | 2,788 | 2,788 |
 | ICML 2026 | [ICML2026-Papers.md](ICML2026-Papers.md) | 1,846 | 1,840 | 1,841 |
 | ACL 2026 | [ACL2026-Papers.md](ACL2026-Papers.md) | 1,419 | 1,410 | 1,419 |
 | CVPR 2026 | [CVPR2026-Papers.md](CVPR2026-Papers.md) | 4,367 | 4,053 | 4,039 |
@@ -33,7 +36,9 @@ Conferences are listed newest first by acceptance-notification time.
 | ACL 2025 | [ACL2025-Papers.md](ACL2025-Papers.md) | 2,362 | 1,832 | 1,831 |
 | CVPR 2025 | [CVPR2025-Papers.md](CVPR2025-Papers.md) | 3,103 | 1,822 | 1,822 |
 | ECCV 2024 | [ECCV2024-Papers.md](ECCV2024-Papers.md) | 885 | 884 | 884 |
-| **Total** | | **29,083** | **23,766** | **23,320** |
+| **Total** | | **38,807** | **32,249** | **32,161** |
+
+NeurIPS 2026 uses the 6,749-paper official accepted inventory; EMNLP 2026 covers the 2,704 main-conference papers in ACL Anthology. AAAI 2027 currently includes 271 discovered arXiv papers, not a complete official accepted list. Note counts show matched links within each paper list, not the entire note-site collection.
 
 ECCV 2026 follows the [official accepted list](https://eccv.ecva.net/Conferences/2026/AcceptedPapers): 2,851 display entries reduce to 2,834 unique poster IDs (17 cross-topic duplicates). The organizer labels the list preliminary pending publisher checks. Unmatched older entries are not included; existing notes are retained separately. Snapshot: 2026-09-15.
 
