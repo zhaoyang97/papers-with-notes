@@ -61,5 +61,8 @@ Each conference page contains:
 
 - **[Paper-Notes (Chinese)](https://papernotes.org/)** — Chinese paper-note site; every "Chinese" notes link in this repo points there.
 - **[Paper-Notes (English)](https://en.papernotes.org/)** — English paper-note site; every "EN" notes link in this repo points there.
+- **[Browse Top 100 by Topic (EN)](https://en.papernotes.org/topics/)** — cross-conference Top 100 rankings: [LLM](https://en.papernotes.org/topics/llm/) · [Multimodal VLM](https://en.papernotes.org/topics/multimodal_vlm/) · [Visual Perception](https://en.papernotes.org/topics/vision_perception/) · [Autonomous Driving](https://en.papernotes.org/topics/autonomous_driving/) · [LLM Agent](https://en.papernotes.org/topics/llm_agent/).
+- **[按领域精选 Top 100（中文）](https://papernotes.org/topics/)** — 跨会议领域精选榜：[LLM](https://papernotes.org/topics/llm/) · [多模态 VLM](https://papernotes.org/topics/multimodal_vlm/) · [视觉感知](https://papernotes.org/topics/vision_perception/) · [自动驾驶](https://papernotes.org/topics/autonomous_driving/) · [LLM Agent](https://papernotes.org/topics/llm_agent/).
+- **[Awesome AI Papers](https://awesome.papernotes.org/en/)** — bilingual 5,000-word deep notes on 100+ classic AI papers.
 - **[Paper-Notes (GitHub source, Chinese)](https://github.com/zhaoyang97/Paper-Notes)** — source markdown and build scripts behind the Chinese site.
 - **[Paper-Notes (GitHub source, English)](https://github.com/zhaoyang97/Paper-Notes-en)** — source markdown and build scripts behind the English site.

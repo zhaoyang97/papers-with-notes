@@ -61,5 +61,8 @@ ECCV 2026 以[官方录用清单](https://eccv.ecva.net/Conferences/2026/Accepte
 
 - **[Paper-Notes (中文版)](https://papernotes.org/)** — 中文论文笔记站点；本仓库中所有“Chinese”笔记链接均指向该站点。
 - **[Paper-Notes (英文版)](https://en.papernotes.org/)** — 英文论文笔记站点；本仓库中所有“EN”笔记链接均指向该站点。
+- **[按领域精选 Top 100（中文）](https://papernotes.org/topics/)** — 跨会议按研究方向聚合：[LLM](https://papernotes.org/topics/llm/) · [多模态 VLM](https://papernotes.org/topics/multimodal_vlm/) · [视觉感知](https://papernotes.org/topics/vision_perception/) · [自动驾驶](https://papernotes.org/topics/autonomous_driving/) · [LLM Agent](https://papernotes.org/topics/llm_agent/)。
+- **[Browse Top 100 by Topic (EN)](https://en.papernotes.org/topics/)** — 英文版跨会议领域榜：[LLM](https://en.papernotes.org/topics/llm/) · [Multimodal VLM](https://en.papernotes.org/topics/multimodal_vlm/) · [Visual Perception](https://en.papernotes.org/topics/vision_perception/) · [Autonomous Driving](https://en.papernotes.org/topics/autonomous_driving/)。
+- **[Awesome AI Papers 经典深度解读](https://awesome.papernotes.org/)** — 100+ 篇改变 AI 历史的经典论文 5,000 字中英双语深度解读。
 - **[Paper-Notes (GitHub 中文源码)](https://github.com/zhaoyang97/Paper-Notes)** — 中文笔记站点的原文 Markdown 与构建脚本。
 - **[Paper-Notes (GitHub 英文源码)](https://github.com/zhaoyang97/Paper-Notes-en)** — 英文笔记站点的原文 Markdown 与构建脚本。
