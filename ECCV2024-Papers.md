@@ -21,1394 +21,731 @@
 
 ## 📑 Topic Index
 
-### Visual Perception · 354 papers
+### Vision, 3D & Embodied AI · 457 papers
 
-[🧊 3D Vision **155**](#3d_vision) · [🧑 Human Understanding **52**](#human_understanding) · [✂️ Segmentation **42**](#segmentation) · [📹 Video Understanding **41**](#video_understanding) · [🖼️ Image Restoration **36**](#image_restoration) · [🎯 Object Detection **22**](#object_detection) · [🛰️ Remote Sensing **6**](#remote_sensing)
+[🧑 Human Understanding **70**](#human_understanding) · [🚗 Autonomous Driving **63**](#autonomous_driving) · [🧱 3D Reconstruction & Rendering **61**](#3d_reconstruction) · [✂️ Segmentation **54**](#segmentation) · [📹 Video Understanding **51**](#video_understanding) · [🖼️ Image Restoration **38**](#image_restoration) · [🎯 Object Detection **31**](#object_detection) · [🪄 3D Generation & Editing **26**](#3d_generation) · [🗺️ 3D Scene Understanding **20**](#3d_understanding) · [🧭 3D Localization & SLAM **18**](#localization_slam) · [🤖 Robotics & Embodied AI **14**](#robotics) · [📏 3D Depth & Stereo **11**](#depth_stereo)
 
-### Generation & Multimodal · 155 papers
+### Generation & Multimodal · 206 papers
 
-[🎨 Image Generation **89**](#image_generation) · [🧩 Multimodal VLM **47**](#multimodal_vlm) · [🎬 Video Generation **11**](#video_generation) · [🎵 Audio & Speech **8**](#audio_speech)
+[🎨 Image Generation **127**](#image_generation) · [🧩 Multimodal VLM **51**](#multimodal_vlm) · [🎬 Video Generation **15**](#video_generation) · [🎵 Audio & Speech **8**](#audio_speech) · [⚡ VLM Efficiency **4**](#vlm_efficiency) · [🧠 VLM Reasoning **1**](#vlm_reasoning)
 
-### Foundations & Theory · 60 papers
+### RL, Compression & Theory · 59 papers
 
-[📦 Model Compression **27**](#model_compression) · [🔄 Self-Supervised Learning **22**](#self_supervised) · [🔗 Causal Inference **3**](#causal_inference) · [🕸️ Graph Learning **2**](#graph_learning) · [📈 Time Series **2**](#time_series) · [📐 Optimization & Theory **2**](#optimization) · [🔬 Interpretability **2**](#interpretability)
+[📦 Model Compression **24**](#model_compression) · [🔄 Self-Supervised Learning **19**](#self_supervised) · [🕸️ Graph Learning **4**](#graph_learning) · [🔗 Causal Inference **4**](#causal_inference) · [🎮 Reinforcement Learning **3**](#reinforcement_learning) · [📈 Time Series **3**](#time_series) · [📐 Optimization & Theory **2**](#optimization)
 
-### Decision & Embodied · 56 papers
+### LLM · 47 papers
 
-[🚗 Autonomous Driving **44**](#autonomous_driving) · [🤖 Robotics & Embodied AI **11**](#robotics) · [🎮 Reinforcement Learning **1**](#reinforcement_learning)
+[📊 LLM Evaluation **19**](#llm_evaluation) · [💬 LLM (Other) **12**](#llm_nlp) · [📚 LLM Pretraining **8**](#llm_pretraining) · [🔍 Information Retrieval / RAG **3**](#information_retrieval) · [🦾 LLM Agent **3**](#llm_agent) · [💻 Code Intelligence **1**](#code_intelligence) · [💡 LLM Reasoning **1**](#llm_reasoning)
 
-### Science & Cross-Disciplinary · 43 papers
+### AI for Science & Applications · 41 papers
 
-[🏥 Medical Imaging **22**](#medical_imaging) · [🛡️ AI Safety **15**](#ai_safety) · [📡 Signal & Communications **2**](#signal_comm) · [👥 Social Computing **2**](#social_computing) · [⚛️ Physics & Scientific Computing **1**](#physics) · [🧬 Computational Biology **1**](#computational_biology)
+[🏥 Medical Imaging **28**](#medical_imaging) · [🛰️ Remote Sensing **7**](#remote_sensing) · [⚛️ Physics & Scientific Computing **2**](#physics) · [👥 Social Computing **2**](#social_computing) · [🎁 Recommender Systems **1**](#recommender) · [🧬 Computational Biology **1**](#computational_biology)
 
-### LLM · 32 papers
+### Safety & Interpretability · 29 papers
 
-[💬 LLM (Other) **15**](#llm_nlp) · [📚 LLM Pretraining **8**](#llm_pretraining) · [👻 Hallucination Detection **3**](#hallucination) · [🦾 LLM Agent **3**](#llm_agent) · [⚡ LLM Efficiency **1**](#llm_efficiency) · [🔒 LLM Safety **1**](#llm_safety) · [💡 LLM Reasoning **1**](#llm_reasoning)
+[🔒 Safety **20**](#llm_safety) · [🔬 Interpretability **6**](#interpretability) · [👻 Hallucination Detection **3**](#hallucination)
 
-### LLM Applications · 3 papers
+### Others · 46 papers
 
-[✍️ NLP Generation **1**](#nlp_generation) · [🗣️ Dialogue Systems **1**](#dialogue) · [📖 NLP Understanding **1**](#nlp_understanding)
-
-### Others · 182 papers
-
-[📂 Others **164**](#others) · [⚡ VLM Efficiency **12**](#vlm_efficiency) · [🧠 VLM Reasoning **6**](#vlm_reasoning)
-
----
-
-<a id="3d_vision"></a>
-
-## 🧊 3D Vision · `3d_vision` · 155 papers
-
-**FlashSplat: 2D to 3D Gaussian Splatting Segmentation Solved Optimally**
-
-- Paper: <https://arxiv.org/abs/2409.08270v1>
-- Code: <https://github.com/florinshen/FlashSplat>
-- [Chinese](https://papernotes.org/ECCV2024/3d_vision/flashsplat_2d_to_3d_gaussian_splatting_segmentation_solved_optimally/)
-- [English](https://en.papernotes.org/ECCV2024/3d_vision/flashsplat_2d_to_3d_gaussian_splatting_segmentation_solved_optimally/)
-
-**Event-Based Mosaicing Bundle Adjustment**
-
-- Paper: <https://arxiv.org/abs/2409.07365v1>
-- Code: <https://github.com/tub-rip/emba>
-- [Chinese](https://papernotes.org/ECCV2024/3d_vision/event-based_mosaicing_bundle_adjustment/)
-- [English](https://en.papernotes.org/ECCV2024/3d_vision/event-based_mosaicing_bundle_adjustment/)
-
-**Deep Patch Visual SLAM**
-
-- Paper: <https://arxiv.org/abs/2408.01654v1>
-- Code: <https://github.com/princeton-vl/DPVO>
-- [Chinese](https://papernotes.org/ECCV2024/3d_vision/deep_patch_visual_slam/)
-- [English](https://en.papernotes.org/ECCV2024/3d_vision/deep_patch_visual_slam/)
-
-**Part2Object: Hierarchical Unsupervised 3D Instance Segmentation**
-
-- Paper: <https://arxiv.org/abs/2407.10084v1>
-- Code: <https://github.com/ChengShiest/Part2Object>
-- [Chinese](https://papernotes.org/ECCV2024/segmentation/part2object_hierarchical_unsupervised_3d_instance_segmentation/)
-- [English](https://en.papernotes.org/ECCV2024/segmentation/part2object_hierarchical_unsupervised_3d_instance_segmentation/)
-
-**CanonicalFusion: Generating Drivable 3D Human Avatars from Multiple Images**
-
-- Paper: <https://arxiv.org/abs/2407.04345v2>
-- Code: <https://github.com/jsshin98/CanonicalFusion>
-- [Chinese](https://papernotes.org/ECCV2024/3d_vision/canonicalfusion_generating_drivable_3d_human_avatars_from_multiple_images/)
-- [English](https://en.papernotes.org/ECCV2024/3d_vision/canonicalfusion_generating_drivable_3d_human_avatars_from_multiple_images/)
-
-**PointLLM: Empowering Large Language Models to Understand Point Clouds** · 🎤 Oral
-
-- Paper: <https://arxiv.org/abs/2308.16911v3>
-- Code: <https://github.com/OpenRobotLab/PointLLM>
-- [Chinese](https://papernotes.org/ECCV2024/3d_vision/pointllm_empowering_large_language_models_to_understand_point_clouds/)
-- [English](https://en.papernotes.org/ECCV2024/3d_vision/pointllm_empowering_large_language_models_to_understand_point_clouds/)
-
-**Improving Domain Generalization in Self-supervised Monocular Depth Estimation via Stabilized Adversarial Training**
-
-- Paper: <https://arxiv.org/abs/2411.02149v2>
-- [Chinese](https://papernotes.org/ECCV2024/3d_vision/improving_domain_generalization_in_self-supervised_monocular_depth_estimation_vi/)
-- [English](https://en.papernotes.org/ECCV2024/3d_vision/improving_domain_generalization_in_self-supervised_monocular_depth_estimation_vi/)
-
-**PCF-Lift: Panoptic Lifting by Probabilistic Contrastive Fusion**
-
-- Paper: <https://arxiv.org/abs/2410.10659v1>
-- [Chinese](https://papernotes.org/ECCV2024/3d_vision/pcf-lift_panoptic_lifting_by_probabilistic_contrastive_fusion/)
-- [English](https://en.papernotes.org/ECCV2024/3d_vision/pcf-lift_panoptic_lifting_by_probabilistic_contrastive_fusion/)
-
-**Deblur e-NeRF: NeRF from Motion-Blurred Events under High-speed or Low-light Conditions**
-
-- Paper: <https://arxiv.org/abs/2409.17988v1>
-- [Chinese](https://papernotes.org/ECCV2024/3d_vision/deblur_e-nerf_nerf_from_motion-blurred_events_under_high-speed_or_low-light_cond/)
-- [English](https://en.papernotes.org/ECCV2024/3d_vision/deblur_e-nerf_nerf_from_motion-blurred_events_under_high-speed_or_low-light_cond/)
-
-**Formula-Supervised Visual-Geometric Pre-training**
-
-- Paper: <https://arxiv.org/abs/2409.13535v1>
-- Project: <https://ryosuke-yamada.github.io/fdsl-fsvgp/>
-- [Chinese](https://papernotes.org/ECCV2024/3d_vision/formula-supervised_visual-geometric_pre-training/)
-- [English](https://en.papernotes.org/ECCV2024/3d_vision/formula-supervised_visual-geometric_pre-training/)
-
-**Flash Cache: Reducing Bias in Radiance Cache Based Inverse Rendering**
-
-- Paper: <https://arxiv.org/abs/2409.05867v1>
-- [Chinese](https://papernotes.org/ECCV2024/3d_vision/flash_cache_reducing_bias_in_radiance_cache_based_inverse_rendering/)
-- [English](https://en.papernotes.org/ECCV2024/3d_vision/flash_cache_reducing_bias_in_radiance_cache_based_inverse_rendering/)
-
-**Improving 2D Feature Representations by 3D-Aware Fine-Tuning**
-
-- Paper: <https://arxiv.org/abs/2407.20229v1>
-- Project: <https://ywyue.github.io/FiT3D>
-- [Chinese](https://papernotes.org/ECCV2024/3d_vision/improving_2d_feature_representations_by_3d-aware_fine-tuning/)
-- [English](https://en.papernotes.org/ECCV2024/3d_vision/improving_2d_feature_representations_by_3d-aware_fine-tuning/)
-
-**DreamDissector: Learning Disentangled Text-to-3D Generation from 2D Diffusion Priors**
-
-- Paper: <https://arxiv.org/abs/2407.16260v1>
-- [Chinese](https://papernotes.org/ECCV2024/3d_vision/dreamdissector_learning_disentangled_text-to-3d_generation_from_2d_diffusion_pri/)
-- [English](https://en.papernotes.org/ECCV2024/3d_vision/dreamdissector_learning_disentangled_text-to-3d_generation_from_2d_diffusion_pri/)
-
-**Differentiable Convex Polyhedra Optimization from Multi-view Images**
-
-- Paper: <https://arxiv.org/abs/2407.15686v1>
-- [Chinese](https://papernotes.org/ECCV2024/3d_vision/differentiable_convex_polyhedra_optimization_from_multi-view_images/)
-- [English](https://en.papernotes.org/ECCV2024/3d_vision/differentiable_convex_polyhedra_optimization_from_multi-view_images/)
-
-**6DGS: 6D Pose Estimation from a Single Image and a 3D Gaussian Splatting Model**
-
-- Paper: <https://arxiv.org/abs/2407.15484>
-- [Chinese](https://papernotes.org/ECCV2024/3d_vision/6dgs_6d_pose_estimation_from_a_single_image_and_a_3d_gaussia/)
-- [English](https://en.papernotes.org/ECCV2024/3d_vision/6dgs_6d_pose_estimation_from_a_single_image_and_a_3d_gaussia/)
-
-**Language-Driven 6-DoF Grasp Detection Using Negative Prompt Guidance**
-
-- Paper: <https://arxiv.org/abs/2407.13842v2>
-- Project: <https://airvlab.github.io/grasp-anything>
-- [Chinese](https://papernotes.org/ECCV2024/3d_vision/language-driven_6-dof_grasp_detection_using_negative_prompt_guidance/)
-- [English](https://en.papernotes.org/ECCV2024/3d_vision/language-driven_6-dof_grasp_detection_using_negative_prompt_guidance/)
-
-**🤖 SegPoint: Segment Any Point Cloud via Large Language Model**
-
-- Paper: <https://arxiv.org/abs/2407.13761v1>
-- [Chinese](https://papernotes.org/ECCV2024/3d_vision/segpoint_segment_any_point_cloud_via_large_language_model/)
-- [English](https://en.papernotes.org/ECCV2024/3d_vision/segpoint_segment_any_point_cloud_via_large_language_model/)
-
-**GeometrySticker: Enabling Ownership Claim of Recolorized Neural Radiance Fields**
-
-- Paper: <https://arxiv.org/abs/2407.13390v1>
-- Project: <https://kevinhuangxf.github.io/GeometrySticker/>
-- [Chinese](https://papernotes.org/ECCV2024/3d_vision/geometrysticker_enabling_ownership_claim_of_recolorized_neural_radiance_fields/)
-- [English](https://en.papernotes.org/ECCV2024/3d_vision/geometrysticker_enabling_ownership_claim_of_recolorized_neural_radiance_fields/)
-
-**Open Vocabulary 3D Scene Understanding via Geometry Guided Self-Distillation**
-
-- Paper: <https://arxiv.org/abs/2407.13362v1>
-- [Chinese](https://papernotes.org/ECCV2024/3d_vision/open_vocabulary_3d_scene_understanding_via_geometry_guided_self-distillation/)
-- [English](https://en.papernotes.org/ECCV2024/3d_vision/open_vocabulary_3d_scene_understanding_via_geometry_guided_self-distillation/)
-
-**Implicit Filtering for Learning Neural Signed Distance Functions from 3D Point Clouds**
-
-- Paper: <https://arxiv.org/abs/2407.13342>
-- [Chinese](https://papernotes.org/ECCV2024/3d_vision/implicit_filtering_for_learning_neural_signed_distance_functions_from_3d_point_c/)
-- [English](https://en.papernotes.org/ECCV2024/3d_vision/implicit_filtering_for_learning_neural_signed_distance_functions_from_3d_point_c/)
-
-**Efficient Depth-Guided Urban View Synthesis**
-
-- Paper: <https://arxiv.org/abs/2407.12395v2>
-- [Chinese](https://papernotes.org/ECCV2024/3d_vision/efficient_depth-guided_urban_view_synthesis/)
-- [English](https://en.papernotes.org/ECCV2024/3d_vision/efficient_depth-guided_urban_view_synthesis/)
-
-**Temporally Consistent Stereo Matching**
-
-- Paper: <https://arxiv.org/abs/2407.11950v1>
-- [Chinese](https://papernotes.org/ECCV2024/3d_vision/temporally_consistent_stereo_matching/)
-- [English](https://en.papernotes.org/ECCV2024/3d_vision/temporally_consistent_stereo_matching/)
-
-**Click-Gaussian: Interactive Segmentation to Any 3D Gaussians**
-
-- Paper: <https://arxiv.org/abs/2407.11793v1>
-- Project: <https://seokhunchoi.github.io/Click-Gaussian>
-- [Chinese](https://papernotes.org/ECCV2024/3d_vision/click-gaussian_interactive_segmentation_to_any_3d_gaussians/)
-- [English](https://en.papernotes.org/ECCV2024/3d_vision/click-gaussian_interactive_segmentation_to_any_3d_gaussians/)
-
-**Transferable 3D Adversarial Shape Completion Using Diffusion Models**
-
-- Paper: <https://arxiv.org/abs/2407.10077v1>
-- [Chinese](https://papernotes.org/ECCV2024/3d_vision/transferable_3d_adversarial_shape_completion_using_diffusion_models/)
-- [English](https://en.papernotes.org/ECCV2024/3d_vision/transferable_3d_adversarial_shape_completion_using_diffusion_models/)
-
-**3×2: 3D Object Part Segmentation by 2D Semantic Correspondences**
-
-- Paper: <https://arxiv.org/abs/2407.09648>
-- [Chinese](https://papernotes.org/ECCV2024/3d_vision/3x2_3d_object_part_segmentation_by_2d_semantic_correspondenc/)
-- [English](https://en.papernotes.org/ECCV2024/3d_vision/3x2_3d_object_part_segmentation_by_2d_semantic_correspondenc/)
-
-**DG-PIC: Domain Generalized Point-In-Context Learning for Point Cloud Understanding**
-
-- Paper: <https://arxiv.org/abs/2407.08801>
-- [Chinese](https://papernotes.org/ECCV2024/3d_vision/dg-pic_domain_generalized_point-in-context_learning_for_point_cloud_understandin/)
-- [English](https://en.papernotes.org/ECCV2024/3d_vision/dg-pic_domain_generalized_point-in-context_learning_for_point_cloud_understandin/)
-
-**Dynamic Neural Radiance Field from Defocused Monocular Video**
-
-- Paper: <https://arxiv.org/abs/2407.05586v2>
-- [Chinese](https://papernotes.org/ECCV2024/3d_vision/dynamic_neural_radiance_field_from_defocused_monocular_video/)
-- [English](https://en.papernotes.org/ECCV2024/3d_vision/dynamic_neural_radiance_field_from_defocused_monocular_video/)
-
-**FALIP: Visual Prompt as Foveal Attention Boosts CLIP Zero-Shot Performance**
-
-- Paper: <https://arxiv.org/abs/2407.05578v2>
-- [Chinese](https://papernotes.org/ECCV2024/3d_vision/falip_visual_prompt_as_foveal_attention_boosts_clip_zero-shot_performance/)
-- [English](https://en.papernotes.org/ECCV2024/3d_vision/falip_visual_prompt_as_foveal_attention_boosts_clip_zero-shot_performance/)
-
-**LaRa: Efficient Large-Baseline Radiance Fields**
-
-- Paper: <https://arxiv.org/abs/2407.04699v2>
-- Project: <https://apchenstu.github.io/LaRa/>
-- [Chinese](https://papernotes.org/ECCV2024/3d_vision/lara_efficient_large-baseline_radiance_fields/)
-- [English](https://en.papernotes.org/ECCV2024/3d_vision/lara_efficient_large-baseline_radiance_fields/)
-
-**SparseSSP: 3D Subcellular Structure Prediction from Sparse-View Transmitted Light Images**
-
-- Paper: <https://arxiv.org/abs/2407.02159v2>
-- [Chinese](https://papernotes.org/ECCV2024/3d_vision/sparsessp_3d_subcellular_structure_prediction_from_sparse-view_transmitted_light/)
-- [English](https://en.papernotes.org/ECCV2024/3d_vision/sparsessp_3d_subcellular_structure_prediction_from_sparse-view_transmitted_light/)
-
-**MegaScenes: Scene-Level View Synthesis at Scale**
-
-- Paper: <https://arxiv.org/abs/2406.11819v2>
-- Project: <https://megascenes.github.io>
-- [Chinese](https://papernotes.org/ECCV2024/3d_vision/megascenes_scene-level_view_synthesis_at_scale/)
-- [English](https://en.papernotes.org/ECCV2024/3d_vision/megascenes_scene-level_view_synthesis_at_scale/)
-
-**Generative Camera Dolly: Extreme Monocular Dynamic Novel View Synthesis**
-
-- Paper: <https://arxiv.org/abs/2405.14868v2>
-- [Chinese](https://papernotes.org/ECCV2024/3d_vision/generative_camera_dolly_extreme_monocular_dynamic_novel_view_synthesis/)
-- [English](https://en.papernotes.org/ECCV2024/3d_vision/generative_camera_dolly_extreme_monocular_dynamic_novel_view_synthesis/)
-
-**MVSGaussian: Fast Generalizable Gaussian Splatting Reconstruction from Multi-View Stereo**
-
-- Paper: <https://arxiv.org/abs/2405.12218v3>
-- [Chinese](https://papernotes.org/ECCV2024/3d_vision/mvsgaussian_fast_generalizable_gaussian_splatting_reconstruction_from_multi-view/)
-- [English](https://en.papernotes.org/ECCV2024/3d_vision/mvsgaussian_fast_generalizable_gaussian_splatting_reconstruction_from_multi-view/)
-
-**CoR-GS: Sparse-View 3D Gaussian Splatting via Co-regularization**
-
-- Paper: <https://arxiv.org/abs/2405.12110v2>
-- [Chinese](https://papernotes.org/ECCV2024/3d_vision/cor-gs_sparse-view_3d_gaussian_splatting_via_co-regularization/)
-- [English](https://en.papernotes.org/ECCV2024/3d_vision/cor-gs_sparse-view_3d_gaussian_splatting_via_co-regularization/)
-
-**SAGS: Structure-Aware 3D Gaussian Splatting**
-
-- Paper: <https://arxiv.org/abs/2404.19149v1>
-- Project: <https://eververas.github.io/SAGS/>
-- [Chinese](https://papernotes.org/ECCV2024/3d_vision/sags_structure-aware_3d_gaussian_splatting/)
-- [English](https://en.papernotes.org/ECCV2024/3d_vision/sags_structure-aware_3d_gaussian_splatting/)
-
-**TalkingGaussian: Structure-Persistent 3D Talking Head Synthesis via Gaussian Splatting**
-
-- Paper: <https://arxiv.org/abs/2404.15264v2>
-- [Chinese](https://papernotes.org/ECCV2024/3d_vision/talkinggaussian_structure-persistent_3d_talking_head_synthesis_via_gaussian_spla/)
-- [English](https://en.papernotes.org/ECCV2024/3d_vision/talkinggaussian_structure-persistent_3d_talking_head_synthesis_via_gaussian_spla/)
-
-**DreamScene360: Unconstrained Text-to-3D Scene Generation with Panoramic Gaussian Splatting**
-
-- Paper: <https://arxiv.org/abs/2404.06903>
-- [Chinese](https://papernotes.org/ECCV2024/3d_vision/dreamscene360_unconstrained_text-to-3d_scene_generation_with_panoramic_gaussian_/)
-- [English](https://en.papernotes.org/ECCV2024/3d_vision/dreamscene360_unconstrained_text-to-3d_scene_generation_with_panoramic_gaussian_/)
-
-**ZeST: Zero-Shot Material Transfer from a Single Image**
-
-- Paper: <https://arxiv.org/abs/2404.06425v1>
-- Project: <https://ttchengab.github.io/zest>
-- [Chinese](https://papernotes.org/ECCV2024/3d_vision/zest_zero-shot_material_transfer_from_a_single_image/)
-- [English](https://en.papernotes.org/ECCV2024/3d_vision/zest_zero-shot_material_transfer_from_a_single_image/)
-
-**DATENeRF: Depth-Aware Text-Based Editing of NeRFs**
-
-- Paper: <https://arxiv.org/abs/2404.04526v2>
-- [Chinese](https://papernotes.org/ECCV2024/3d_vision/datenerf_depth-aware_text-based_editing_of_nerfs/)
-- [English](https://en.papernotes.org/ECCV2024/3d_vision/datenerf_depth-aware_text-based_editing_of_nerfs/)
-
-**SceneGraphLoc: Cross-Modal Coarse Visual Localization on 3D Scene Graphs**
-
-- Paper: <https://arxiv.org/abs/2404.00469v3>
-- [Chinese](https://papernotes.org/ECCV2024/3d_vision/scenegraphloc_cross-modal_coarse_visual_localization_on_3d_scene_graphs/)
-- [English](https://en.papernotes.org/ECCV2024/3d_vision/scenegraphloc_cross-modal_coarse_visual_localization_on_3d_scene_graphs/)
-
-**WordRobe: Text-Guided Generation of Textured 3D Garments**
-
-- Paper: <https://arxiv.org/abs/2403.17541v2>
-- [Chinese](https://papernotes.org/ECCV2024/3d_vision/wordrobe_text-guided_generation_of_textured_3d_garments/)
-- [English](https://en.papernotes.org/ECCV2024/3d_vision/wordrobe_text-guided_generation_of_textured_3d_garments/)
-
-**Diffusion Model Is a Good Pose Estimator from 3D RF-Vision**
-
-- Paper: <https://arxiv.org/abs/2403.16198v2>
-- [Chinese](https://papernotes.org/ECCV2024/human_understanding/diffusion_model_is_a_good_pose_estimator_from_3d_rf-vision/)
-- [English](https://en.papernotes.org/ECCV2024/human_understanding/diffusion_model_is_a_good_pose_estimator_from_3d_rf-vision/)
-
-**CG-SLAM: Efficient Dense RGB-D SLAM in a Consistent Uncertainty-Aware 3D Gaussian Field**
-
-- Paper: <https://arxiv.org/abs/2403.16095v1>
-- Project: <https://zju3dv.github.io/cg-slam>
-- [Chinese](https://papernotes.org/ECCV2024/3d_vision/cg-slam_efficient_dense_rgb-d_slam_in_a_consistent_uncertainty-aware_3d_gaussian/)
-- [English](https://en.papernotes.org/ECCV2024/3d_vision/cg-slam_efficient_dense_rgb-d_slam_in_a_consistent_uncertainty-aware_3d_gaussian/)
-
-**Zero-Shot Multi-object Scene Completion**
-
-- Paper: <https://arxiv.org/abs/2403.14628v2>
-- [Chinese](https://papernotes.org/ECCV2024/3d_vision/zero-shot_multi-object_scene_completion/)
-- [English](https://en.papernotes.org/ECCV2024/3d_vision/zero-shot_multi-object_scene_completion/)
-
-**MVSplat: Efficient 3D Gaussian Splatting from Sparse Multi-view Images**
-
-- Paper: <https://arxiv.org/abs/2403.14627v2>
-- [Chinese](https://papernotes.org/ECCV2024/3d_vision/mvsplat_efficient_3d_gaussian_splatting_from_sparse_multi-view_images/)
-- [English](https://en.papernotes.org/ECCV2024/3d_vision/mvsplat_efficient_3d_gaussian_splatting_from_sparse_multi-view_images/)
-
-**External Knowledge Enhanced 3D Scene Generation from Sketch**
-
-- Paper: <https://arxiv.org/abs/2403.14121>
-- [Chinese](https://papernotes.org/ECCV2024/3d_vision/external_knowledge_enhanced_3d_scene_generation_from_sketch/)
-- [English](https://en.papernotes.org/ECCV2024/3d_vision/external_knowledge_enhanced_3d_scene_generation_from_sketch/)
-
-**ComboVerse: Compositional 3D Assets Creation Using Spatially-Aware Diffusion Guidance**
-
-- Paper: <https://arxiv.org/abs/2403.12409v1>
-- [Chinese](https://papernotes.org/ECCV2024/3d_vision/comboverse_compositional_3d_assets_creation_using_spatially-aware_diffusion_guid/)
-- [English](https://en.papernotes.org/ECCV2024/3d_vision/comboverse_compositional_3d_assets_creation_using_spatially-aware_diffusion_guid/)
-
-**BAD-Gaussians: Bundle Adjusted Deblur Gaussian Splatting**
-
-- Paper: <https://arxiv.org/abs/2403.11831v2>
-- Project: <https://lingzhezhao.github.io/BAD-Gaussians/>
-- [Chinese](https://papernotes.org/ECCV2024/3d_vision/bad-gaussians_bundle_adjusted_deblur_gaussian_splatting/)
-- [English](https://en.papernotes.org/ECCV2024/3d_vision/bad-gaussians_bundle_adjusted_deblur_gaussian_splatting/)
-
-**Analytic-Splatting: Anti-Aliased 3D Gaussian Splatting via Analytic Integration**
-
-- Paper: <https://arxiv.org/abs/2403.11056v2>
-- [Chinese](https://papernotes.org/ECCV2024/3d_vision/analytic-splatting_anti-aliased_3d_gaussian_splatting_via_analytic_integration/)
-- [English](https://en.papernotes.org/ECCV2024/3d_vision/analytic-splatting_anti-aliased_3d_gaussian_splatting_via_analytic_integration/)
-
-**SemanticHuman-HD: High-Resolution Semantic Disentangled 3D Human Generation**
-
-- Paper: <https://arxiv.org/abs/2403.10166v1>
-- [Chinese](https://papernotes.org/ECCV2024/3d_vision/semantichuman-hd_high-resolution_semantic_disentangled_3d_human_generation/)
-- [English](https://en.papernotes.org/ECCV2024/3d_vision/semantichuman-hd_high-resolution_semantic_disentangled_3d_human_generation/)
-
-**GaussCtrl: Multi-view Consistent Text-Driven 3D Gaussian Splatting Editing**
-
-- Paper: <https://arxiv.org/abs/2403.08733v4>
-- [Chinese](https://papernotes.org/ECCV2024/3d_vision/gaussctrl_multi-view_consistent_text-driven_3d_gaussian_splatting_editing/)
-- [English](https://en.papernotes.org/ECCV2024/3d_vision/gaussctrl_multi-view_consistent_text-driven_3d_gaussian_splatting_editing/)
-
-**Multi-HMR: Multi-person Whole-Body Human Mesh Recovery in a Single Shot**
-
-- Paper: <https://arxiv.org/abs/2402.14654v2>
-- [Chinese](https://papernotes.org/ECCV2024/3d_vision/multi-hmr_multi-person_whole-body_human_mesh_recovery_in_a_single_shot/)
-- [English](https://en.papernotes.org/ECCV2024/3d_vision/multi-hmr_multi-person_whole-body_human_mesh_recovery_in_a_single_shot/)
-
-**MVDD: Multi-view Depth Diffusion Models**
-
-- Paper: <https://arxiv.org/abs/2312.04875v3>
-- [Chinese](https://papernotes.org/ECCV2024/3d_vision/mvdd_multi-view_depth_diffusion_models/)
-- [English](https://en.papernotes.org/ECCV2024/3d_vision/mvdd_multi-view_depth_diffusion_models/)
-
-**HeadGaS: Real-Time Animatable Head Avatars via 3D Gaussian Splatting**
-
-- Paper: <https://arxiv.org/abs/2312.02902v2>
-- [Chinese](https://papernotes.org/ECCV2024/3d_vision/headgas_real-time_animatable_head_avatars_via_3d_gaussian_splatting/)
-- [English](https://en.papernotes.org/ECCV2024/3d_vision/headgas_real-time_animatable_head_avatars_via_3d_gaussian_splatting/)
-
-**A Compact Dynamic 3D Gaussian Representation for Real-Time Dynamic View Synthesis**
-
-- Paper: <https://arxiv.org/abs/2311.12897>
-- [Chinese](https://papernotes.org/ECCV2024/3d_vision/a_compact_dynamic_3d_gaussian_representation_for_realtime_dy/)
-- [English](https://en.papernotes.org/ECCV2024/3d_vision/a_compact_dynamic_3d_gaussian_representation_for_realtime_dy/)
-
-**3D Reconstruction of Objects in Hands without Real World 3D Supervision**
-
-- Paper: <https://arxiv.org/abs/2305.03036>
-- [Chinese](https://papernotes.org/ECCV2024/3d_vision/3d_reconstruction_of_objects_in_hands_without_real_world_3d/)
-- [English](https://en.papernotes.org/ECCV2024/3d_vision/3d_reconstruction_of_objects_in_hands_without_real_world_3d/)
-
-**Learning to Generate Conditional Tri-Plane for 3D-Aware Expression Controllable Portrait Animation**
-
-- [Chinese](https://papernotes.org/ECCV2024/3d_vision/learning_to_generate_conditional_tri-plane_for_3d-aware_expression_controllable_/)
-- [English](https://en.papernotes.org/ECCV2024/3d_vision/learning_to_generate_conditional_tri-plane_for_3d-aware_expression_controllable_/)
-
-**3D Congealing: 3D-Aware Image Alignment in the Wild**
-
-- [Chinese](https://papernotes.org/ECCV2024/3d_vision/3d_congealing_3d-aware_image_alignment_in_the_wild/)
-- [English](https://en.papernotes.org/ECCV2024/3d_vision/3d_congealing_3d-aware_image_alignment_in_the_wild/)
-
-**SpectraM-PS: Spectrally Multiplexed Photometric Stereo Under Unknown Spectral Composition**
-
-- [Chinese](https://papernotes.org/ECCV2024/3d_vision/spectram-ps_spectrally_multiplexed_photometric_stereo_under_unknown_spectral_com/)
-- [English](https://en.papernotes.org/ECCV2024/3d_vision/spectram-ps_spectrally_multiplexed_photometric_stereo_under_unknown_spectral_com/)
-
-**SplatFields: Neural Gaussian Splats for Sparse 3D and 4D Reconstruction**
-
-- [Chinese](https://papernotes.org/ECCV2024/3d_vision/splatfields_neural_gaussian_splats_for_sparse_3d_and_4d_reconstruction/)
-- [English](https://en.papernotes.org/ECCV2024/3d_vision/splatfields_neural_gaussian_splats_for_sparse_3d_and_4d_reconstruction/)
-
-**SimPB: A Single Model for 2D and 3D Object Detection from Multiple Cameras**
-
-- [Chinese](https://papernotes.org/ECCV2024/autonomous_driving/simpb_a_single_model_for_2d_and_3d_object_detection_from_multiple_cameras/)
-- [English](https://en.papernotes.org/ECCV2024/autonomous_driving/simpb_a_single_model_for_2d_and_3d_object_detection_from_multiple_cameras/)
-
-**P2P-Bridge: Diffusion Bridges for 3D Point Cloud Denoising**
-
-- [Chinese](https://papernotes.org/ECCV2024/3d_vision/p2p-bridge_diffusion_bridges_for_3d_point_cloud_denoising/)
-- [English](https://en.papernotes.org/ECCV2024/3d_vision/p2p-bridge_diffusion_bridges_for_3d_point_cloud_denoising/)
-
-**Surface Reconstruction from 3D Gaussian Splatting via Local Structural Hints**
-
-- [Chinese](https://papernotes.org/ECCV2024/3d_vision/surface_reconstruction_from_3d_gaussian_splatting_via_local_structural_hints/)
-- [English](https://en.papernotes.org/ECCV2024/3d_vision/surface_reconstruction_from_3d_gaussian_splatting_via_local_structural_hints/)
-
-**Reconstruction and Simulation of Elastic Objects with Spring-Mass 3D Gaussians**
-
-- [Chinese](https://papernotes.org/ECCV2024/3d_vision/reconstruction_and_simulation_of_elastic_objects_with_spring-mass_3d_gaussians/)
-- [English](https://en.papernotes.org/ECCV2024/3d_vision/reconstruction_and_simulation_of_elastic_objects_with_spring-mass_3d_gaussians/)
-
-**Taming Latent Diffusion Model for Neural Radiance Field Inpainting**
-
-- [Chinese](https://papernotes.org/ECCV2024/3d_vision/taming_latent_diffusion_model_for_neural_radiance_field_inpainting/)
-- [English](https://en.papernotes.org/ECCV2024/3d_vision/taming_latent_diffusion_model_for_neural_radiance_field_inpainting/)
-
-**Learning 3D Geometry and Feature Consistent Gaussian Splatting for Object Removal**
-
-- [Chinese](https://papernotes.org/ECCV2024/3d_vision/learning_3d_geometry_and_feature_consistent_gaussian_splatting_for_object_remova/)
-- [English](https://en.papernotes.org/ECCV2024/3d_vision/learning_3d_geometry_and_feature_consistent_gaussian_splatting_for_object_remova/)
-
-**ProDepth: Boosting Self-supervised Multi-frame Monocular Depth with Probabilistic Fusion**
-
-- [Chinese](https://papernotes.org/ECCV2024/3d_vision/prodepth_boosting_self-supervised_multi-frame_monocular_depth_with_probabilistic/)
-- [English](https://en.papernotes.org/ECCV2024/3d_vision/prodepth_boosting_self-supervised_multi-frame_monocular_depth_with_probabilistic/)
-
-**High-Resolution and Few-Shot View Synthesis from Asymmetric Dual-Lens Inputs**
-
-- [Chinese](https://papernotes.org/ECCV2024/3d_vision/high-resolution_and_few-shot_view_synthesis_from_asymmetric_dual-lens_inputs/)
-- [English](https://en.papernotes.org/ECCV2024/3d_vision/high-resolution_and_few-shot_view_synthesis_from_asymmetric_dual-lens_inputs/)
-
-**OGNI-DC: Robust Depth Completion with Optimization-Guided Neural Iterations**
-
-- [Chinese](https://papernotes.org/ECCV2024/llm_evaluation/ogni-dc_robust_depth_completion_with_optimization-guided_neural_iterations/)
-- [English](https://en.papernotes.org/ECCV2024/llm_evaluation/ogni-dc_robust_depth_completion_with_optimization-guided_neural_iterations/)
-
-**Equi-GSPR: Equivariant SE(3) Graph Network Model for Sparse Point Cloud Registration**
-
-- [Chinese](https://papernotes.org/ECCV2024/3d_vision/equi-gspr_equivariant_se3_graph_network_model_for_sparse_point_cloud_registratio/)
-- [English](https://en.papernotes.org/ECCV2024/3d_vision/equi-gspr_equivariant_se3_graph_network_model_for_sparse_point_cloud_registratio/)
-
-**LN3Diff: Scalable Latent Neural Fields Diffusion for Speedy 3D Generation**
-
-- [Chinese](https://papernotes.org/ECCV2024/3d_vision/ln3diff_scalable_latent_neural_fields_diffusion_for_speedy_3d_generation/)
-- [English](https://en.papernotes.org/ECCV2024/3d_vision/ln3diff_scalable_latent_neural_fields_diffusion_for_speedy_3d_generation/)
-
-**Hierarchical Temporal Context Learning for Camera-Based Semantic Scene Completion**
-
-- [Chinese](https://papernotes.org/ECCV2024/autonomous_driving/hierarchical_temporal_context_learning_for_camera-based_semantic_scene_completio/)
-- [English](https://en.papernotes.org/ECCV2024/autonomous_driving/hierarchical_temporal_context_learning_for_camera-based_semantic_scene_completio/)
-
-**UniDream: Unifying Diffusion Priors for Relightable Text-to-3D Generation**
-
-- [Chinese](https://papernotes.org/ECCV2024/3d_vision/unidream_unifying_diffusion_priors_for_relightable_text-to-3d_generation/)
-- [English](https://en.papernotes.org/ECCV2024/3d_vision/unidream_unifying_diffusion_priors_for_relightable_text-to-3d_generation/)
-
-**FutureDepth: Learning to Predict the Future Improves Video Depth Estimation**
-
-- [Chinese](https://papernotes.org/ECCV2024/3d_vision/futuredepth_learning_to_predict_the_future_improves_video_depth_estimation/)
-- [English](https://en.papernotes.org/ECCV2024/3d_vision/futuredepth_learning_to_predict_the_future_improves_video_depth_estimation/)
-
-**nuCraft: Crafting High Resolution 3D Semantic Occupancy for Unified 3D Scene Understanding**
-
-- [Chinese](https://papernotes.org/ECCV2024/3d_vision/nucraft_crafting_high_resolution_3d_semantic_occupancy_for_unified_3d_scene_unde/)
-- [English](https://en.papernotes.org/ECCV2024/3d_vision/nucraft_crafting_high_resolution_3d_semantic_occupancy_for_unified_3d_scene_unde/)
-
-**HAC: Hash-Grid Assisted Context for 3D Gaussian Splatting Compression**
-
-- [Chinese](https://papernotes.org/ECCV2024/3d_vision/hac_hash-grid_assisted_context_for_3d_gaussian_splatting_compression/)
-- [English](https://en.papernotes.org/ECCV2024/3d_vision/hac_hash-grid_assisted_context_for_3d_gaussian_splatting_compression/)
-
-**3D Single-Object Tracking in Point Clouds with High Temporal Variation**
-
-- [Chinese](https://papernotes.org/ECCV2024/3d_vision/3d_single-object_tracking_in_point_clouds_with_high_temporal_variation/)
-- [English](https://en.papernotes.org/ECCV2024/3d_vision/3d_single-object_tracking_in_point_clouds_with_high_temporal_variation/)
-
-**PISR: Polarimetric Neural Implicit Surface Reconstruction for Textureless and Specular Objects**
-
-- [Chinese](https://papernotes.org/ECCV2024/3d_vision/pisr_polarimetric_neural_implicit_surface_reconstruction_for_textureless_and_spe/)
-- [English](https://en.papernotes.org/ECCV2024/3d_vision/pisr_polarimetric_neural_implicit_surface_reconstruction_for_textureless_and_spe/)
-
-**GVGEN: Text-to-3D Generation with Volumetric Representation**
-
-- [Chinese](https://papernotes.org/ECCV2024/3d_vision/gvgen_text-to-3d_generation_with_volumetric_representation/)
-- [English](https://en.papernotes.org/ECCV2024/3d_vision/gvgen_text-to-3d_generation_with_volumetric_representation/)
-
-**Bidirectional Stereo Image Compression with Cross-Dimensional Entropy Model**
-
-- [Chinese](https://papernotes.org/ECCV2024/model_compression/bidirectional_stereo_image_compression_with_cross-dimensional_entropy_model/)
-- [English](https://en.papernotes.org/ECCV2024/model_compression/bidirectional_stereo_image_compression_with_cross-dimensional_entropy_model/)
-
-**GPSFormer: A Global Perception and Local Structure Fitting-Based Transformer for Point Cloud Understanding**
-
-- [Chinese](https://papernotes.org/ECCV2024/3d_vision/gpsformer_a_global_perception_and_local_structure_fitting-based_transformer_for_/)
-- [English](https://en.papernotes.org/ECCV2024/3d_vision/gpsformer_a_global_perception_and_local_structure_fitting-based_transformer_for_/)
-
-**MaRINeR: Enhancing Novel Views by Matching Rendered Images with Nearby References**
-
-- [Chinese](https://papernotes.org/ECCV2024/3d_vision/mariner_enhancing_novel_views_by_matching_rendered_images_with_nearby_references/)
-- [English](https://en.papernotes.org/ECCV2024/3d_vision/mariner_enhancing_novel_views_by_matching_rendered_images_with_nearby_references/)
-
-**Mesh2NeRF: Direct Mesh Supervision for Neural Radiance Field Representation and Generation**
-
-- [Chinese](https://papernotes.org/ECCV2024/3d_vision/mesh2nerf_direct_mesh_supervision_for_neural_radiance_field_representation_and_g/)
-- [English](https://en.papernotes.org/ECCV2024/3d_vision/mesh2nerf_direct_mesh_supervision_for_neural_radiance_field_representation_and_g/)
-
-**GaussianImage: 1000 FPS Image Representation and Compression by 2D Gaussian Splatting**
-
-- [Chinese](https://papernotes.org/ECCV2024/3d_vision/gaussianimage_1000_fps_image_representation_and_compression_by_2d_gaussian_splat/)
-- [English](https://en.papernotes.org/ECCV2024/3d_vision/gaussianimage_1000_fps_image_representation_and_compression_by_2d_gaussian_splat/)
-
-**S3D-NeRF: Single-Shot Speech-Driven Neural Radiance Field for High Fidelity Talking Head Synthesis**
-
-- [Chinese](https://papernotes.org/ECCV2024/3d_vision/s3d-nerf_single-shot_speech-driven_neural_radiance_field_for_high_fidelity_talki/)
-- [English](https://en.papernotes.org/ECCV2024/3d_vision/s3d-nerf_single-shot_speech-driven_neural_radiance_field_for_high_fidelity_talki/)
-
-**MonoWAD: Weather-Adaptive Diffusion Model for Robust Monocular 3D Object Detection**
-
-- [Chinese](https://papernotes.org/ECCV2024/autonomous_driving/monowad_weather-adaptive_diffusion_model_for_robust_monocular_3d_object_detectio/)
-- [English](https://en.papernotes.org/ECCV2024/autonomous_driving/monowad_weather-adaptive_diffusion_model_for_robust_monocular_3d_object_detectio/)
-
-**DiffusionDepth: Diffusion Denoising Approach for Monocular Depth Estimation**
-
-- [Chinese](https://papernotes.org/ECCV2024/3d_vision/diffusiondepth_diffusion_denoising_approach_for_monocular_depth_estimation/)
-- [English](https://en.papernotes.org/ECCV2024/3d_vision/diffusiondepth_diffusion_denoising_approach_for_monocular_depth_estimation/)
-
-**AEDNet: Adaptive Embedding and Multiview-Aware Disentanglement for Point Cloud Completion**
-
-- [Chinese](https://papernotes.org/ECCV2024/3d_vision/aednet_adaptive_embedding_and_multiview-aware_disentanglement_for_point_cloud_co/)
-- [English](https://en.papernotes.org/ECCV2024/3d_vision/aednet_adaptive_embedding_and_multiview-aware_disentanglement_for_point_cloud_co/)
-
-**SEED: A Simple and Effective 3D DETR in Point Clouds**
-
-- [Chinese](https://papernotes.org/ECCV2024/3d_vision/seed_a_simple_and_effective_3d_detr_in_point_clouds/)
-- [English](https://en.papernotes.org/ECCV2024/3d_vision/seed_a_simple_and_effective_3d_detr_in_point_clouds/)
-
-**Protecting NeRFs&apos; Copyright via Plug-And-Play Watermarking Base Model**
-
-- [Chinese](https://papernotes.org/ECCV2024/3d_vision/protecting_nerfsapos_copyright_via_plug-and-play_watermarking_base_model/)
-- [English](https://en.papernotes.org/ECCV2024/3d_vision/protecting_nerfsapos_copyright_via_plug-and-play_watermarking_base_model/)
-
-**T-MAE : Temporal Masked Autoencoders for Point Cloud Representation Learning**
-
-- [Chinese](https://papernotes.org/ECCV2024/3d_vision/t-mae_temporal_masked_autoencoders_for_point_cloud_representation_learning/)
-- [English](https://en.papernotes.org/ECCV2024/3d_vision/t-mae_temporal_masked_autoencoders_for_point_cloud_representation_learning/)
-
-**RoGUENeRF: A Robust Geometry-Consistent Universal Enhancer for NeRF**
-
-- [Chinese](https://papernotes.org/ECCV2024/3d_vision/roguenerf_a_robust_geometry-consistent_universal_enhancer_for_nerf/)
-- [English](https://en.papernotes.org/ECCV2024/3d_vision/roguenerf_a_robust_geometry-consistent_universal_enhancer_for_nerf/)
-
-**TrackNeRF: Bundle Adjusting NeRF from Sparse and Noisy Views via Feature Tracks**
-
-- [Chinese](https://papernotes.org/ECCV2024/3d_vision/tracknerf_bundle_adjusting_nerf_from_sparse_and_noisy_views_via_feature_tracks/)
-- [English](https://en.papernotes.org/ECCV2024/3d_vision/tracknerf_bundle_adjusting_nerf_from_sparse_and_noisy_views_via_feature_tracks/)
-
-**MERLiN: Single-Shot Material Estimation and Relighting for Photometric Stereo**
-
-- [Chinese](https://papernotes.org/ECCV2024/llm_evaluation/merlin_single-shot_material_estimation_and_relighting_for_photometric_stereo/)
-- [English](https://en.papernotes.org/ECCV2024/llm_evaluation/merlin_single-shot_material_estimation_and_relighting_for_photometric_stereo/)
-
-**Explicitly Guided Information Interaction Network for Cross-Modal Point Cloud Completion**
-
-- [Chinese](https://papernotes.org/ECCV2024/3d_vision/explicitly_guided_information_interaction_network_for_cross-modal_point_cloud_co/)
-- [English](https://en.papernotes.org/ECCV2024/3d_vision/explicitly_guided_information_interaction_network_for_cross-modal_point_cloud_co/)
-
-**Power Variable Projection for Initialization-Free Large-Scale Bundle Adjustment**
-
-- [Chinese](https://papernotes.org/ECCV2024/3d_vision/power_variable_projection_for_initialization-free_large-scale_bundle_adjustment/)
-- [English](https://en.papernotes.org/ECCV2024/3d_vision/power_variable_projection_for_initialization-free_large-scale_bundle_adjustment/)
-
-**Dual-Level Adaptive Self-labeling for Novel Class Discovery in Point Cloud Segmentation**
-
-- [Chinese](https://papernotes.org/ECCV2024/3d_vision/dual-level_adaptive_self-labeling_for_novel_class_discovery_in_point_cloud_segme/)
-- [English](https://en.papernotes.org/ECCV2024/3d_vision/dual-level_adaptive_self-labeling_for_novel_class_discovery_in_point_cloud_segme/)
-
-**3iGS: Factorised Tensorial Illumination for 3D Gaussian Splatting**
-
-- [Chinese](https://papernotes.org/ECCV2024/3d_vision/3igs_factorised_tensorial_illumination_for_3d_gaussian_splatting/)
-- [English](https://en.papernotes.org/ECCV2024/3d_vision/3igs_factorised_tensorial_illumination_for_3d_gaussian_splatting/)
-
-**Ray-Distance Volume Rendering for Neural Scene Reconstruction**
-
-- [Chinese](https://papernotes.org/ECCV2024/3d_vision/ray-distance_volume_rendering_for_neural_scene_reconstruction/)
-- [English](https://en.papernotes.org/ECCV2024/3d_vision/ray-distance_volume_rendering_for_neural_scene_reconstruction/)
-
-**Per-Gaussian Embedding-Based Deformation for Deformable 3D Gaussian Splatting**
-
-- [Chinese](https://papernotes.org/ECCV2024/3d_vision/per-gaussian_embedding-based_deformation_for_deformable_3d_gaussian_splatting/)
-- [English](https://en.papernotes.org/ECCV2024/3d_vision/per-gaussian_embedding-based_deformation_for_deformable_3d_gaussian_splatting/)
-
-**GaussReg: Fast 3D Registration with Gaussian Splatting**
-
-- [Chinese](https://papernotes.org/ECCV2024/3d_vision/gaussreg_fast_3d_registration_with_gaussian_splatting/)
-- [English](https://en.papernotes.org/ECCV2024/3d_vision/gaussreg_fast_3d_registration_with_gaussian_splatting/)
-
-**GRM: Large Gaussian Reconstruction Model for Efficient 3D Reconstruction and Generation**
-
-- [Chinese](https://papernotes.org/ECCV2024/3d_vision/grm_large_gaussian_reconstruction_model_for_efficient_3d_reconstruction_and_gene/)
-- [English](https://en.papernotes.org/ECCV2024/3d_vision/grm_large_gaussian_reconstruction_model_for_efficient_3d_reconstruction_and_gene/)
-
-**Learning 3D-Aware GANs from Unposed Images with Template Feature Field**
-
-- [Chinese](https://papernotes.org/ECCV2024/3d_vision/learning_3d-aware_gans_from_unposed_images_with_template_feature_field/)
-- [English](https://en.papernotes.org/ECCV2024/3d_vision/learning_3d-aware_gans_from_unposed_images_with_template_feature_field/)
-
-**Omni-Recon: Harnessing Image-Based Rendering for General-Purpose Neural Radiance Fields**
-
-- [Chinese](https://papernotes.org/ECCV2024/3d_vision/omni-recon_harnessing_image-based_rendering_for_general-purpose_neural_radiance_/)
-- [English](https://en.papernotes.org/ECCV2024/3d_vision/omni-recon_harnessing_image-based_rendering_for_general-purpose_neural_radiance_/)
-
-**Deceptive-NeRF/3DGS: Diffusion-Generated Pseudo-observations for High-Quality Sparse-View Reconstruction**
-
-- [Chinese](https://papernotes.org/ECCV2024/3d_vision/deceptive-nerf3dgs_diffusion-generated_pseudo-observations_for_high-quality_spar/)
-- [English](https://en.papernotes.org/ECCV2024/3d_vision/deceptive-nerf3dgs_diffusion-generated_pseudo-observations_for_high-quality_spar/)
-
-**MVDiffusion++: A Dense High-Resolution Multi-view Diffusion Model for Single or Sparse-View 3D Object Reconstruction**
-
-- [Chinese](https://papernotes.org/ECCV2024/3d_vision/mvdiffusion_a_dense_high-resolution_multi-view_diffusion_model_for_single_or_spa/)
-- [English](https://en.papernotes.org/ECCV2024/3d_vision/mvdiffusion_a_dense_high-resolution_multi-view_diffusion_model_for_single_or_spa/)
-
-**Global-To-Pixel Regression for Human Mesh Recovery**
-
-- [Chinese](https://papernotes.org/ECCV2024/3d_vision/global-to-pixel_regression_for_human_mesh_recovery/)
-- [English](https://en.papernotes.org/ECCV2024/3d_vision/global-to-pixel_regression_for_human_mesh_recovery/)
-
-**Human Hair Reconstruction with Strand-Aligned 3D Gaussians**
-
-- [Chinese](https://papernotes.org/ECCV2024/3d_vision/human_hair_reconstruction_with_strand-aligned_3d_gaussians/)
-- [English](https://en.papernotes.org/ECCV2024/3d_vision/human_hair_reconstruction_with_strand-aligned_3d_gaussians/)
-
-**Invertible Neural Warp for NeRF**
-
-- [Chinese](https://papernotes.org/ECCV2024/3d_vision/invertible_neural_warp_for_nerf/)
-- [English](https://en.papernotes.org/ECCV2024/3d_vision/invertible_neural_warp_for_nerf/)
-
-**On the Error Analysis of 3D Gaussian Splatting and an Optimal Projection Strategy**
-
-- [Chinese](https://papernotes.org/ECCV2024/3d_vision/on_the_error_analysis_of_3d_gaussian_splatting_and_an_optimal_projection_strateg/)
-- [English](https://en.papernotes.org/ECCV2024/3d_vision/on_the_error_analysis_of_3d_gaussian_splatting_and_an_optimal_projection_strateg/)
-
-**Interactive 3D Object Detection with Prompts**
-
-- [Chinese](https://papernotes.org/ECCV2024/3d_vision/interactive_3d_object_detection_with_prompts/)
-- [English](https://en.papernotes.org/ECCV2024/3d_vision/interactive_3d_object_detection_with_prompts/)
-
-**TPA3D: Triplane Attention for Fast Text-to-3D Generation**
-
-- [Chinese](https://papernotes.org/ECCV2024/3d_vision/tpa3d_triplane_attention_for_fast_text-to-3d_generation/)
-- [English](https://en.papernotes.org/ECCV2024/3d_vision/tpa3d_triplane_attention_for_fast_text-to-3d_generation/)
-
-**Compress3D: A Compressed Latent Space for 3D Generation from a Single Image**
-
-- [Chinese](https://papernotes.org/ECCV2024/3d_vision/compress3d_a_compressed_latent_space_for_3d_generation_from_a_single_image/)
-- [English](https://en.papernotes.org/ECCV2024/3d_vision/compress3d_a_compressed_latent_space_for_3d_generation_from_a_single_image/)
-
-**NeuSDFusion: A Spatial-Aware Generative Model for 3D Shape Completion, Reconstruction, and Generation**
-
-- [Chinese](https://papernotes.org/ECCV2024/image_generation/neusdfusion_a_spatial-aware_generative_model_for_3d_shape_completion_reconstruct/)
-- [English](https://en.papernotes.org/ECCV2024/image_generation/neusdfusion_a_spatial-aware_generative_model_for_3d_shape_completion_reconstruct/)
-
-**SEDiff: Structure Extraction for Domain Adaptive Depth Estimation via Denoising Diffusion Models**
-
-- [Chinese](https://papernotes.org/ECCV2024/3d_vision/sediff_structure_extraction_for_domain_adaptive_depth_estimation_via_denoising_d/)
-- [English](https://en.papernotes.org/ECCV2024/3d_vision/sediff_structure_extraction_for_domain_adaptive_depth_estimation_via_denoising_d/)
-
-**Pixel-GS: Density Control with Pixel-Aware Gradient for 3D Gaussian Splatting**
-
-- [Chinese](https://papernotes.org/ECCV2024/3d_vision/pixel-gs_density_control_with_pixel-aware_gradient_for_3d_gaussian_splatting/)
-- [English](https://en.papernotes.org/ECCV2024/3d_vision/pixel-gs_density_control_with_pixel-aware_gradient_for_3d_gaussian_splatting/)
-
-**VersatileGaussian: Real-Time Neural Rendering for Versatile Tasks Using Gaussian Splatting**
-
-- [Chinese](https://papernotes.org/ECCV2024/3d_vision/versatilegaussian_real-time_neural_rendering_for_versatile_tasks_using_gaussian_/)
-- [English](https://en.papernotes.org/ECCV2024/3d_vision/versatilegaussian_real-time_neural_rendering_for_versatile_tasks_using_gaussian_/)
-
-**Analysis-by-Synthesis Transformer for Single-View 3D Reconstruction**
-
-- [Chinese](https://papernotes.org/ECCV2024/3d_vision/analysis-by-synthesis_transformer_for_single-view_3d_reconstruction/)
-- [English](https://en.papernotes.org/ECCV2024/3d_vision/analysis-by-synthesis_transformer_for_single-view_3d_reconstruction/)
-
-**WaSt-3D: Wasserstein-2 Distance for Scene-to-Scene Stylization on 3D Gaussians**
-
-- [Chinese](https://papernotes.org/ECCV2024/3d_vision/wast-3d_wasserstein-2_distance_for_scene-to-scene_stylization_on_3d_gaussians/)
-- [English](https://en.papernotes.org/ECCV2024/3d_vision/wast-3d_wasserstein-2_distance_for_scene-to-scene_stylization_on_3d_gaussians/)
-
-**Flying with Photons: Rendering Novel Views of Propagating Light**
-
-- [Chinese](https://papernotes.org/ECCV2024/3d_vision/flying_with_photons_rendering_novel_views_of_propagating_light/)
-- [English](https://en.papernotes.org/ECCV2024/3d_vision/flying_with_photons_rendering_novel_views_of_propagating_light/)
-
-**NGP-RT: Fusing Multi-level Hash Features with Lightweight Attention for Real-Time Novel View Synthesis**
-
-- [Chinese](https://papernotes.org/ECCV2024/3d_vision/ngp-rt_fusing_multi-level_hash_features_with_lightweight_attention_for_real-time/)
-- [English](https://en.papernotes.org/ECCV2024/3d_vision/ngp-rt_fusing_multi-level_hash_features_with_lightweight_attention_for_real-time/)
-
-**G2fR: Frequency Regularization in Grid-Based Feature Encoding Neural Radiance Fields**
-
-- [Chinese](https://papernotes.org/ECCV2024/3d_vision/g2fr_frequency_regularization_in_grid-based_feature_encoding_neural_radiance_fie/)
-- [English](https://en.papernotes.org/ECCV2024/3d_vision/g2fr_frequency_regularization_in_grid-based_feature_encoding_neural_radiance_fie/)
-
-**GS-LRM: Large Reconstruction Model for 3D Gaussian Splatting**
-
-- [Chinese](https://papernotes.org/ECCV2024/3d_vision/gs-lrm_large_reconstruction_model_for_3d_gaussian_splatting/)
-- [English](https://en.papernotes.org/ECCV2024/3d_vision/gs-lrm_large_reconstruction_model_for_3d_gaussian_splatting/)
-
-**Camera Height Doesn&apos;t Change: Unsupervised Training for Metric Monocular Road-Scene Depth Estimation**
-
-- [Chinese](https://papernotes.org/ECCV2024/3d_vision/camera_height_doesnapost_change_unsupervised_training_for_metric_monocular_road-/)
-- [English](https://en.papernotes.org/ECCV2024/3d_vision/camera_height_doesnapost_change_unsupervised_training_for_metric_monocular_road-/)
-
-**Diffusion Models for Monocular Depth Estimation: Overcoming Challenging Conditions**
-
-- [Chinese](https://papernotes.org/ECCV2024/3d_vision/diffusion_models_for_monocular_depth_estimation_overcoming_challenging_condition/)
-- [English](https://en.papernotes.org/ECCV2024/3d_vision/diffusion_models_for_monocular_depth_estimation_overcoming_challenging_condition/)
-
-**4DIFF: 3D-Aware Diffusion Model for Third-to-First Viewpoint Translation**
-
-- [Chinese](https://papernotes.org/ECCV2024/3d_vision/4diff_3d-aware_diffusion_model_for_third-to-first_viewpoint_translation/)
-- [English](https://en.papernotes.org/ECCV2024/3d_vision/4diff_3d-aware_diffusion_model_for_third-to-first_viewpoint_translation/)
-
-**milliFlow: Scene Flow Estimation on mmWave Radar Point Cloud for Human Motion Sensing**
-
-- [Chinese](https://papernotes.org/ECCV2024/3d_vision/milliflow_scene_flow_estimation_on_mmwave_radar_point_cloud_for_human_motion_sen/)
-- [English](https://en.papernotes.org/ECCV2024/3d_vision/milliflow_scene_flow_estimation_on_mmwave_radar_point_cloud_for_human_motion_sen/)
-
-**Divide and Fuse: Body Part Mesh Recovery from Partially Visible Human Images**
-
-- [Chinese](https://papernotes.org/ECCV2024/3d_vision/divide_and_fuse_body_part_mesh_recovery_from_partially_visible_human_images/)
-- [English](https://en.papernotes.org/ECCV2024/3d_vision/divide_and_fuse_body_part_mesh_recovery_from_partially_visible_human_images/)
-
-**The NeRFect Match: Exploring NeRF Features for Visual Localization**
-
-- [Chinese](https://papernotes.org/ECCV2024/3d_vision/the_nerfect_match_exploring_nerf_features_for_visual_localization/)
-- [English](https://en.papernotes.org/ECCV2024/3d_vision/the_nerfect_match_exploring_nerf_features_for_visual_localization/)
-
-**Texture-GS: Disentangling the Geometry and Texture for 3D Gaussian Splatting Editing**
-
-- [Chinese](https://papernotes.org/ECCV2024/3d_vision/texture-gs_disentangling_the_geometry_and_texture_for_3d_gaussian_splatting_edit/)
-- [English](https://en.papernotes.org/ECCV2024/3d_vision/texture-gs_disentangling_the_geometry_and_texture_for_3d_gaussian_splatting_edit/)
-
-**DreamView: Injecting View-Specific Text Guidance Into Text-to-3D Generation**
-
-- [Chinese](https://papernotes.org/ECCV2024/3d_vision/dreamview_injecting_view-specific_text_guidance_into_text-to-3d_generation/)
-- [English](https://en.papernotes.org/ECCV2024/3d_vision/dreamview_injecting_view-specific_text_guidance_into_text-to-3d_generation/)
-
-**Repaint123: Fast and High-Quality One Image to 3D Generation with Progressive Controllable Repainting**
-
-- [Chinese](https://papernotes.org/ECCV2024/3d_vision/repaint123_fast_and_high-quality_one_image_to_3d_generation_with_progressive_con/)
-- [English](https://en.papernotes.org/ECCV2024/3d_vision/repaint123_fast_and_high-quality_one_image_to_3d_generation_with_progressive_con/)
-
-**Omni6D: Large-Vocabulary 3D Object Dataset for Category-Level 6D Object Pose Estimation**
-
-- [Chinese](https://papernotes.org/ECCV2024/3d_vision/omni6d_large-vocabulary_3d_object_dataset_for_category-level_6d_object_pose_esti/)
-- [English](https://en.papernotes.org/ECCV2024/3d_vision/omni6d_large-vocabulary_3d_object_dataset_for_category-level_6d_object_pose_esti/)
-
-**OPEN: Object-Wise Position Embedding for Multi-view 3D Object Detection**
-
-- [Chinese](https://papernotes.org/ECCV2024/autonomous_driving/open_object-wise_position_embedding_for_multi-view_3d_object_detection/)
-- [English](https://en.papernotes.org/ECCV2024/autonomous_driving/open_object-wise_position_embedding_for_multi-view_3d_object_detection/)
-
-**JointDreamer: Ensuring Geometry Consistency and Text Congruence in Text-to-3D Generation via Joint Score Distillation**
-
-- [Chinese](https://papernotes.org/ECCV2024/3d_vision/jointdreamer_ensuring_geometry_consistency_and_text_congruence_in_text-to-3d_gen/)
-- [English](https://en.papernotes.org/ECCV2024/3d_vision/jointdreamer_ensuring_geometry_consistency_and_text_congruence_in_text-to-3d_gen/)
-
-**Heterogeneous Graph Learning for Scene Graph Prediction in 3D Point Clouds**
-
-- [Chinese](https://papernotes.org/ECCV2024/3d_vision/heterogeneous_graph_learning_for_scene_graph_prediction_in_3d_point_clouds/)
-- [English](https://en.papernotes.org/ECCV2024/3d_vision/heterogeneous_graph_learning_for_scene_graph_prediction_in_3d_point_clouds/)
-
-**TCC-Det: Temporarily Consistent Cues for Weakly-Supervised 3D Detection**
-
-- [Chinese](https://papernotes.org/ECCV2024/3d_vision/tcc-det_temporarily_consistent_cues_for_weakly-supervised_3d_detection/)
-- [English](https://en.papernotes.org/ECCV2024/3d_vision/tcc-det_temporarily_consistent_cues_for_weakly-supervised_3d_detection/)
-
-**I2-SLAM: Inverting Imaging Process for Robust Photorealistic Dense SLAM**
-
-- [Chinese](https://papernotes.org/ECCV2024/3d_vision/i2-slam_inverting_imaging_process_for_robust_photorealistic_dense_slam/)
-- [English](https://en.papernotes.org/ECCV2024/3d_vision/i2-slam_inverting_imaging_process_for_robust_photorealistic_dense_slam/)
-
-**Thermal3D-GS: Physics-Induced 3D Gaussians for Thermal Infrared Novel-View Synthesis**
-
-- [Chinese](https://papernotes.org/ECCV2024/3d_vision/thermal3d-gs_physics-induced_3d_gaussians_for_thermal_infrared_novel-view_synthe/)
-- [English](https://en.papernotes.org/ECCV2024/3d_vision/thermal3d-gs_physics-induced_3d_gaussians_for_thermal_infrared_novel-view_synthe/)
-
-**FlashTex: Fast Relightable Mesh Texturing with LightControlNet**
-
-- [Chinese](https://papernotes.org/ECCV2024/3d_vision/flashtex_fast_relightable_mesh_texturing_with_lightcontrolnet/)
-- [English](https://en.papernotes.org/ECCV2024/3d_vision/flashtex_fast_relightable_mesh_texturing_with_lightcontrolnet/)
-
-**Reliable Spatial-Temporal Voxels For Multi-modal Test-Time Adaptation**
-
-- [Chinese](https://papernotes.org/ECCV2024/3d_vision/reliable_spatial-temporal_voxels_for_multi-modal_test-time_adaptation/)
-- [English](https://en.papernotes.org/ECCV2024/3d_vision/reliable_spatial-temporal_voxels_for_multi-modal_test-time_adaptation/)
-
-**Progressive Classifier and Feature Extractor Adaptation for Unsupervised Domain Adaptation on Point Clouds**
-
-- [Chinese](https://papernotes.org/ECCV2024/3d_vision/progressive_classifier_and_feature_extractor_adaptation_for_unsupervised_domain_/)
-- [English](https://en.papernotes.org/ECCV2024/3d_vision/progressive_classifier_and_feature_extractor_adaptation_for_unsupervised_domain_/)
-
-**RISurConv: Rotation Invariant Surface Attention-Augmented Convolutions for 3D Point Cloud Classification and Segmentation**
-
-- [Chinese](https://papernotes.org/ECCV2024/3d_vision/risurconv_rotation_invariant_surface_attention-augmented_convolutions_for_3d_poi/)
-- [English](https://en.papernotes.org/ECCV2024/3d_vision/risurconv_rotation_invariant_surface_attention-augmented_convolutions_for_3d_poi/)
-
-**ScatterFormer: Efficient Voxel Transformer with Scattered Linear Attention**
-
-- [Chinese](https://papernotes.org/ECCV2024/3d_vision/scatterformer_efficient_voxel_transformer_with_scattered_linear_attention/)
-- [English](https://en.papernotes.org/ECCV2024/3d_vision/scatterformer_efficient_voxel_transformer_with_scattered_linear_attention/)
-
-**MeshFeat: Multi-resolution Features for Neural Fields on Meshes**
-
-- [Chinese](https://papernotes.org/ECCV2024/3d_vision/meshfeat_multi-resolution_features_for_neural_fields_on_meshes/)
-- [English](https://en.papernotes.org/ECCV2024/3d_vision/meshfeat_multi-resolution_features_for_neural_fields_on_meshes/)
-
-**Gaussian Grouping: Segment and Edit Anything in 3D Scenes**
-
-- [Chinese](https://papernotes.org/ECCV2024/3d_vision/gaussian_grouping_segment_and_edit_anything_in_3d_scenes/)
-- [English](https://en.papernotes.org/ECCV2024/3d_vision/gaussian_grouping_segment_and_edit_anything_in_3d_scenes/)
-
-**Hyperion - A Fast, Versatile Symbolic Gaussian Belief Propagation Framework for Continuous-Time SLAM**
-
-- [Chinese](https://papernotes.org/ECCV2024/3d_vision/hyperion_-_a_fast_versatile_symbolic_gaussian_belief_propagation_framework_for_c/)
-- [English](https://en.papernotes.org/ECCV2024/3d_vision/hyperion_-_a_fast_versatile_symbolic_gaussian_belief_propagation_framework_for_c/)
-
-**CoherentGS: Sparse Novel View Synthesis with Coherent 3D Gaussians**
-
-- [Chinese](https://papernotes.org/ECCV2024/3d_vision/coherentgs_sparse_novel_view_synthesis_with_coherent_3d_gaussians/)
-- [English](https://en.papernotes.org/ECCV2024/3d_vision/coherentgs_sparse_novel_view_synthesis_with_coherent_3d_gaussians/)
-
-**Hiding Imperceptible Noise in Curvature-Aware Patches for 3D Point Cloud Attack**
-
-- [Chinese](https://papernotes.org/ECCV2024/3d_vision/hiding_imperceptible_noise_in_curvature-aware_patches_for_3d_point_cloud_attack/)
-- [English](https://en.papernotes.org/ECCV2024/3d_vision/hiding_imperceptible_noise_in_curvature-aware_patches_for_3d_point_cloud_attack/)
-
-**High-Precision Self-supervised Monocular Depth Estimation with Rich-Resource Prior**
-
-- [Chinese](https://papernotes.org/ECCV2024/3d_vision/high-precision_self-supervised_monocular_depth_estimation_with_rich-resource_pri/)
-- [English](https://en.papernotes.org/ECCV2024/3d_vision/high-precision_self-supervised_monocular_depth_estimation_with_rich-resource_pri/)
-
-**SGS-SLAM: Semantic Gaussian Splatting for Neural Dense SLAM**
-
-- [Chinese](https://papernotes.org/ECCV2024/3d_vision/sgs-slam_semantic_gaussian_splatting_for_neural_dense_slam/)
-- [English](https://en.papernotes.org/ECCV2024/3d_vision/sgs-slam_semantic_gaussian_splatting_for_neural_dense_slam/)
-
-**BeNeRF: Neural Radiance Fields from a Single Blurry Image and Event Stream**
-
-- [Chinese](https://papernotes.org/ECCV2024/3d_vision/benerf_neural_radiance_fields_from_a_single_blurry_image_and_event_stream/)
-- [English](https://en.papernotes.org/ECCV2024/3d_vision/benerf_neural_radiance_fields_from_a_single_blurry_image_and_event_stream/)
-
-**CloudFixer: Test-Time Adaptation for 3D Point Clouds via Diffusion-Guided Geometric Transformation**
-
-- [Chinese](https://papernotes.org/ECCV2024/3d_vision/cloudfixer_test-time_adaptation_for_3d_point_clouds_via_diffusion-guided_geometr/)
-- [English](https://en.papernotes.org/ECCV2024/3d_vision/cloudfixer_test-time_adaptation_for_3d_point_clouds_via_diffusion-guided_geometr/)
-
-**CRM: Single Image to 3D Textured Mesh with Convolutional Reconstruction Model**
-
-- [Chinese](https://papernotes.org/ECCV2024/3d_vision/crm_single_image_to_3d_textured_mesh_with_convolutional_reconstruction_model/)
-- [English](https://en.papernotes.org/ECCV2024/3d_vision/crm_single_image_to_3d_textured_mesh_with_convolutional_reconstruction_model/)
-
-**FLAT: Flux-Aware Imperceptible Adversarial Attacks on 3D Point Clouds**
-
-- [Chinese](https://papernotes.org/ECCV2024/3d_vision/flat_flux-aware_imperceptible_adversarial_attacks_on_3d_point_clouds/)
-- [English](https://en.papernotes.org/ECCV2024/3d_vision/flat_flux-aware_imperceptible_adversarial_attacks_on_3d_point_clouds/)
-
-<p align="right"><a href="#top">⬆ Back to top</a></p>
+[📂 Others **46**](#others)
 
 ---
 
 <a id="image_generation"></a>
 
-## 🎨 Image Generation · `image_generation` · 89 papers
+## 🎨 Image Generation · `image_generation` · 127 papers
 
 **Diffusion-Driven Data Replay: A Novel Approach to Combat Forgetting in Federated Class Continual Learning** · 🎤 Oral
 
 - Paper: <https://arxiv.org/abs/2409.01128v2>
 - Code: <https://github.com/jinglin-liang/DDDR>
-- [Chinese](https://papernotes.org/ECCV2024/image_generation/diffusion-driven_data_replay_a_novel_approach_to_combat_forgetting_in_federated_/)
-- [English](https://en.papernotes.org/ECCV2024/image_generation/diffusion-driven_data_replay_a_novel_approach_to_combat_forgetting_in_federated_/)
+- [解读](https://papernotes.org/ECCV2024/image_generation/diffusion-driven_data_replay_a_novel_approach_to_combat_forgetting_in_federated_/)
+- [note](https://en.papernotes.org/ECCV2024/image_generation/diffusion-driven_data_replay_a_novel_approach_to_combat_forgetting_in_federated_/)
 
 **FouriScale: A Frequency Perspective on Training-Free High-Resolution Image Synthesis**
 
 - Paper: <https://arxiv.org/abs/2403.12963v1>
 - Code: <https://github.com/LeonHLJ/FouriScale>
-- [Chinese](https://papernotes.org/ECCV2024/image_generation/fouriscale_a_frequency_perspective_on_training-free_high-resolution_image_synthe/)
-- [English](https://en.papernotes.org/ECCV2024/image_generation/fouriscale_a_frequency_perspective_on_training-free_high-resolution_image_synthe/)
+- [解读](https://papernotes.org/ECCV2024/image_generation/fouriscale_a_frequency_perspective_on_training-free_high-resolution_image_synthe/)
+- [note](https://en.papernotes.org/ECCV2024/image_generation/fouriscale_a_frequency_perspective_on_training-free_high-resolution_image_synthe/)
 
 **Robust-Wide: Robust Watermarking Against Instruction-Driven Image Editing**
 
 - Paper: <https://arxiv.org/abs/2402.12688v3>
 - Code: <https://github.com/hurunyi/Robust-Wide>
-- [Chinese](https://papernotes.org/ECCV2024/image_generation/robust-wide_robust_watermarking_against_instruction-driven_image_editing/)
-- [English](https://en.papernotes.org/ECCV2024/image_generation/robust-wide_robust_watermarking_against_instruction-driven_image_editing/)
+- [解读](https://papernotes.org/ECCV2024/image_generation/robust-wide_robust_watermarking_against_instruction-driven_image_editing/)
+- [note](https://en.papernotes.org/ECCV2024/image_generation/robust-wide_robust_watermarking_against_instruction-driven_image_editing/)
 
 **Enhancing Perceptual Quality in Video Super-Resolution Through Temporally-Consistent Detail Synthesis Using Diffusion Models**
 
 - Paper: <https://arxiv.org/abs/2311.15908v2>
 - Code: <https://github.com/claudiom4sir/StableVSR>
-- [Chinese](https://papernotes.org/ECCV2024/image_generation/enhancing_perceptual_quality_in_video_super-resolution_through_temporally-consis/)
-- [English](https://en.papernotes.org/ECCV2024/image_generation/enhancing_perceptual_quality_in_video_super-resolution_through_temporally-consis/)
+- [解读](https://papernotes.org/ECCV2024/image_generation/enhancing_perceptual_quality_in_video_super-resolution_through_temporally-consis/)
+- [note](https://en.papernotes.org/ECCV2024/image_generation/enhancing_perceptual_quality_in_video_super-resolution_through_temporally-consis/)
 
 **LayoutDETR: Detection Transformer Is a Good Multimodal Layout Designer**
 
 - Paper: <https://arxiv.org/abs/2212.09877v4>
 - Code: <https://github.com/salesforce/LayoutDETR>
-- [Chinese](https://papernotes.org/ECCV2024/image_generation/layoutdetr_detection_transformer_is_a_good_multimodal_layout_designer/)
-- [English](https://en.papernotes.org/ECCV2024/image_generation/layoutdetr_detection_transformer_is_a_good_multimodal_layout_designer/)
+- [解读](https://papernotes.org/ECCV2024/image_generation/layoutdetr_detection_transformer_is_a_good_multimodal_layout_designer/)
+- [note](https://en.papernotes.org/ECCV2024/image_generation/layoutdetr_detection_transformer_is_a_good_multimodal_layout_designer/)
 
 **AdaGen: Learning Adaptive Policy for Image Synthesis**
 
 - Paper: <https://arxiv.org/abs/2603.06993>
-- [Chinese](https://papernotes.org/ECCV2024/image_generation/adagen_learning_adaptive_policy_for_image_synthesis/)
-- [English](https://en.papernotes.org/ECCV2024/image_generation/adagen_learning_adaptive_policy_for_image_synthesis/)
+- [解读](https://papernotes.org/ECCV2024/image_generation/adagen_learning_adaptive_policy_for_image_synthesis/)
+- [note](https://en.papernotes.org/ECCV2024/image_generation/adagen_learning_adaptive_policy_for_image_synthesis/)
 
 **MagicEraser: Erasing Any Objects via Semantics-Aware Control**
 
 - Paper: <https://arxiv.org/abs/2410.10207v1>
-- [Chinese](https://papernotes.org/ECCV2024/image_generation/magiceraser_erasing_any_objects_via_semantics-aware_control/)
-- [English](https://en.papernotes.org/ECCV2024/image_generation/magiceraser_erasing_any_objects_via_semantics-aware_control/)
+- [解读](https://papernotes.org/ECCV2024/image_generation/magiceraser_erasing_any_objects_via_semantics-aware_control/)
+- [note](https://en.papernotes.org/ECCV2024/image_generation/magiceraser_erasing_any_objects_via_semantics-aware_control/)
 
 **Removing Distributional Discrepancies in Captions Improves Image-Text Alignment**
 
 - Paper: <https://arxiv.org/abs/2410.00905v1>
 - Project: <https://yuheng-li.github.io/LLaVA-score/>
-- [Chinese](https://papernotes.org/ECCV2024/image_generation/removing_distributional_discrepancies_in_captions_improves_image-text_alignment/)
-- [English](https://en.papernotes.org/ECCV2024/image_generation/removing_distributional_discrepancies_in_captions_improves_image-text_alignment/)
+- [解读](https://papernotes.org/ECCV2024/image_generation/removing_distributional_discrepancies_in_captions_improves_image-text_alignment/)
+- [note](https://en.papernotes.org/ECCV2024/image_generation/removing_distributional_discrepancies_in_captions_improves_image-text_alignment/)
 
 **Zero-Shot Detection of AI-Generated Images**
 
 - Paper: <https://arxiv.org/abs/2409.15875v1>
 - Project: <https://grip-unina.github.io/ZED/>
-- [Chinese](https://papernotes.org/ECCV2024/image_generation/zero-shot_detection_of_ai-generated_images/)
-- [English](https://en.papernotes.org/ECCV2024/image_generation/zero-shot_detection_of_ai-generated_images/)
+- [解读](https://papernotes.org/ECCV2024/image_generation/zero-shot_detection_of_ai-generated_images/)
+- [note](https://en.papernotes.org/ECCV2024/image_generation/zero-shot_detection_of_ai-generated_images/)
 
 **2S-ODIS: Two-Stage Omni-Directional Image Synthesis by Geometric Distortion Correction**
 
 - Paper: <https://arxiv.org/abs/2409.09969v1>
-- [Chinese](https://papernotes.org/ECCV2024/image_generation/2s-odis_two-stage_omni-directional_image_synthesis_by_geometric_distortion_corre/)
-- [English](https://en.papernotes.org/ECCV2024/image_generation/2s-odis_two-stage_omni-directional_image_synthesis_by_geometric_distortion_corre/)
+- [解读](https://papernotes.org/ECCV2024/image_generation/2s-odis_two-stage_omni-directional_image_synthesis_by_geometric_distortion_corre/)
+- [note](https://en.papernotes.org/ECCV2024/image_generation/2s-odis_two-stage_omni-directional_image_synthesis_by_geometric_distortion_corre/)
 
 **Diffusion-Based Image-to-Image Translation by Noise Correction via Prompt Interpolation**
 
 - Paper: <https://arxiv.org/abs/2409.08077v1>
-- [Chinese](https://papernotes.org/ECCV2024/image_generation/diffusion-based_image-to-image_translation_by_noise_correction_via_prompt_interp/)
-- [English](https://en.papernotes.org/ECCV2024/image_generation/diffusion-based_image-to-image_translation_by_noise_correction_via_prompt_interp/)
+- [解读](https://papernotes.org/ECCV2024/image_generation/diffusion-based_image-to-image_translation_by_noise_correction_via_prompt_interp/)
+- [note](https://en.papernotes.org/ECCV2024/image_generation/diffusion-based_image-to-image_translation_by_noise_correction_via_prompt_interp/)
 
 **Learning Differentially Private Diffusion Models via Stochastic Adversarial Distillation**
 
 - Paper: <https://arxiv.org/abs/2408.14738v1>
-- [Chinese](https://papernotes.org/ECCV2024/image_generation/learning_differentially_private_diffusion_models_via_stochastic_adversarial_dist/)
-- [English](https://en.papernotes.org/ECCV2024/image_generation/learning_differentially_private_diffusion_models_via_stochastic_adversarial_dist/)
+- [解读](https://papernotes.org/ECCV2024/image_generation/learning_differentially_private_diffusion_models_via_stochastic_adversarial_dist/)
+- [note](https://en.papernotes.org/ECCV2024/image_generation/learning_differentially_private_diffusion_models_via_stochastic_adversarial_dist/)
 
 **GarmentAligner: Text-to-Garment Generation via Retrieval-Augmented Multi-level Corrections**
 
 - Paper: <https://arxiv.org/abs/2408.12352v2>
-- [Chinese](https://papernotes.org/ECCV2024/image_generation/garmentaligner_text-to-garment_generation_via_retrieval-augmented_multi-level_co/)
-- [English](https://en.papernotes.org/ECCV2024/image_generation/garmentaligner_text-to-garment_generation_via_retrieval-augmented_multi-level_co/)
+- [解读](https://papernotes.org/ECCV2024/image_generation/garmentaligner_text-to-garment_generation_via_retrieval-augmented_multi-level_co/)
+- [note](https://en.papernotes.org/ECCV2024/image_generation/garmentaligner_text-to-garment_generation_via_retrieval-augmented_multi-level_co/)
 
 **Towards Reliable Advertising Image Generation Using Human Feedback**
 
 - Paper: <https://arxiv.org/abs/2408.00418v1>
-- [Chinese](https://papernotes.org/ECCV2024/image_generation/towards_reliable_advertising_image_generation_using_human_feedback/)
-- [English](https://en.papernotes.org/ECCV2024/image_generation/towards_reliable_advertising_image_generation_using_human_feedback/)
+- [解读](https://papernotes.org/ECCV2024/image_generation/towards_reliable_advertising_image_generation_using_human_feedback/)
+- [note](https://en.papernotes.org/ECCV2024/image_generation/towards_reliable_advertising_image_generation_using_human_feedback/)
 
 **Scalable Group Choreography via Variational Phase Manifold Learning**
 
 - Paper: <https://arxiv.org/abs/2407.18839v2>
-- [Chinese](https://papernotes.org/ECCV2024/image_generation/scalable_group_choreography_via_variational_phase_manifold_learning/)
-- [English](https://en.papernotes.org/ECCV2024/image_generation/scalable_group_choreography_via_variational_phase_manifold_learning/)
+- [解读](https://papernotes.org/ECCV2024/image_generation/scalable_group_choreography_via_variational_phase_manifold_learning/)
+- [note](https://en.papernotes.org/ECCV2024/image_generation/scalable_group_choreography_via_variational_phase_manifold_learning/)
 
 **A Diffusion Model for Simulation Ready Coronary Anatomy with Morpho-skeletal Control**
 
 - Paper: <https://arxiv.org/abs/2407.15631>
-- [Chinese](https://papernotes.org/ECCV2024/image_generation/a_diffusion_model_for_simulation_ready_coronary_anatomy_with/)
-- [English](https://en.papernotes.org/ECCV2024/image_generation/a_diffusion_model_for_simulation_ready_coronary_anatomy_with/)
+- [解读](https://papernotes.org/ECCV2024/image_generation/a_diffusion_model_for_simulation_ready_coronary_anatomy_with/)
+- [note](https://en.papernotes.org/ECCV2024/image_generation/a_diffusion_model_for_simulation_ready_coronary_anatomy_with/)
 
 **Text2Place: Affordance-Aware Text Guided Human Placement**
 
 - Paper: <https://arxiv.org/abs/2407.15446v1>
-- [Chinese](https://papernotes.org/ECCV2024/image_generation/text2place_affordance-aware_text_guided_human_placement/)
-- [English](https://en.papernotes.org/ECCV2024/image_generation/text2place_affordance-aware_text_guided_human_placement/)
+- [解读](https://papernotes.org/ECCV2024/image_generation/text2place_affordance-aware_text_guided_human_placement/)
+- [note](https://en.papernotes.org/ECCV2024/image_generation/text2place_affordance-aware_text_guided_human_placement/)
 
 **∞-Brush: Controllable Large Image Synthesis with Diffusion Models in Infinite Dimensions**
 
 - Paper: <https://arxiv.org/abs/2407.14709>
-- [Chinese](https://papernotes.org/ECCV2024/image_generation/inftybrush_controllable_large_image_synthesis_with_diffusion/)
-- [English](https://en.papernotes.org/ECCV2024/image_generation/inftybrush_controllable_large_image_synthesis_with_diffusion/)
+- [解读](https://papernotes.org/ECCV2024/image_generation/inftybrush_controllable_large_image_synthesis_with_diffusion/)
+- [note](https://en.papernotes.org/ECCV2024/image_generation/inftybrush_controllable_large_image_synthesis_with_diffusion/)
+
+**A Closer Look at GAN Priors: Exploiting Intermediate Features for Enhanced Model Inversion Attacks**
+
+- Paper: <https://arxiv.org/abs/2407.13863>
+- [解读](https://papernotes.org/ECCV2024/image_generation/a_closer_look_at_gan_priors_exploiting_intermediate_features/)
+- [note](https://en.papernotes.org/ECCV2024/image_generation/a_closer_look_at_gan_priors_exploiting_intermediate_features/)
 
 **SMooDi: Stylized Motion Diffusion Model**
 
 - Paper: <https://arxiv.org/abs/2407.12783v1>
-- [Chinese](https://papernotes.org/ECCV2024/image_generation/smoodi_stylized_motion_diffusion_model/)
-- [English](https://en.papernotes.org/ECCV2024/image_generation/smoodi_stylized_motion_diffusion_model/)
+- [解读](https://papernotes.org/ECCV2024/image_generation/smoodi_stylized_motion_diffusion_model/)
+- [note](https://en.papernotes.org/ECCV2024/image_generation/smoodi_stylized_motion_diffusion_model/)
 
 **AccDiffusion: An Accurate Method for Higher-Resolution Image Generation**
 
 - Paper: <https://arxiv.org/abs/2407.10738>
-- [Chinese](https://papernotes.org/ECCV2024/image_generation/accdiffusion_an_accurate_method_for_higher-resolution_image_generation/)
-- [English](https://en.papernotes.org/ECCV2024/image_generation/accdiffusion_an_accurate_method_for_higher-resolution_image_generation/)
+- [解读](https://papernotes.org/ECCV2024/image_generation/accdiffusion_an_accurate_method_for_higher-resolution_image_generation/)
+- [note](https://en.papernotes.org/ECCV2024/image_generation/accdiffusion_an_accurate_method_for_higher-resolution_image_generation/)
 
 **ColorPeel: Color Prompt Learning with Diffusion Models via Color and Shape Disentanglement**
 
 - Paper: <https://arxiv.org/abs/2407.07197>
-- [Chinese](https://papernotes.org/ECCV2024/image_generation/colorpeel_color_prompt_learning_with_diffusion_models_via_color_and_shape_disent/)
-- [English](https://en.papernotes.org/ECCV2024/image_generation/colorpeel_color_prompt_learning_with_diffusion_models_via_color_and_shape_disent/)
+- [解读](https://papernotes.org/ECCV2024/image_generation/colorpeel_color_prompt_learning_with_diffusion_models_via_color_and_shape_disent/)
+- [note](https://en.papernotes.org/ECCV2024/image_generation/colorpeel_color_prompt_learning_with_diffusion_models_via_color_and_shape_disent/)
 
 **Powerful and Flexible: Personalized Text-to-Image Generation via Reinforcement Learning**
 
 - Paper: <https://arxiv.org/abs/2407.06642>
-- [Chinese](https://papernotes.org/ECCV2024/image_generation/powerful_and_flexible_personalized_texttoimage_generation_vi/)
-- [English](https://en.papernotes.org/ECCV2024/image_generation/powerful_and_flexible_personalized_texttoimage_generation_vi/)
+- [解读](https://papernotes.org/ECCV2024/image_generation/powerful_and_flexible_personalized_texttoimage_generation_vi/)
+- [note](https://en.papernotes.org/ECCV2024/image_generation/powerful_and_flexible_personalized_texttoimage_generation_vi/)
 
 **MixDQ: Memory-Efficient Few-Step Text-to-Image Diffusion Models with Metric-Decoupled Mixed-Precision Quantization**
 
 - Paper: <https://arxiv.org/abs/2405.17873>
-- [Chinese](https://papernotes.org/ECCV2024/image_generation/mixdq_memoryefficient_fewstep_texttoimage_diffusion_models_w/)
-- [English](https://en.papernotes.org/ECCV2024/image_generation/mixdq_memoryefficient_fewstep_texttoimage_diffusion_models_w/)
+- [解读](https://papernotes.org/ECCV2024/image_generation/mixdq_memoryefficient_fewstep_texttoimage_diffusion_models_w/)
+- [note](https://en.papernotes.org/ECCV2024/image_generation/mixdq_memoryefficient_fewstep_texttoimage_diffusion_models_w/)
 
 **EchoScene: Indoor Scene Generation via Information Echo Over Scene Graph Diffusion**
 
 - Paper: <https://arxiv.org/abs/2405.00915v2>
-- [Chinese](https://papernotes.org/ECCV2024/image_generation/echoscene_indoor_scene_generation_via_information_echo_over_scene_graph_diffusio/)
-- [English](https://en.papernotes.org/ECCV2024/image_generation/echoscene_indoor_scene_generation_via_information_echo_over_scene_graph_diffusio/)
+- [解读](https://papernotes.org/ECCV2024/image_generation/echoscene_indoor_scene_generation_via_information_echo_over_scene_graph_diffusio/)
+- [note](https://en.papernotes.org/ECCV2024/image_generation/echoscene_indoor_scene_generation_via_information_echo_over_scene_graph_diffusio/)
 
 **MotionLCM: Real-Time Controllable Motion Generation via Latent Consistency Model**
 
 - Paper: <https://arxiv.org/abs/2404.19759v3>
-- [Chinese](https://papernotes.org/ECCV2024/image_generation/motionlcm_real-time_controllable_motion_generation_via_latent_consistency_model/)
-- [English](https://en.papernotes.org/ECCV2024/image_generation/motionlcm_real-time_controllable_motion_generation_via_latent_consistency_model/)
+- [解读](https://papernotes.org/ECCV2024/image_generation/motionlcm_real-time_controllable_motion_generation_via_latent_consistency_model/)
+- [note](https://en.papernotes.org/ECCV2024/image_generation/motionlcm_real-time_controllable_motion_generation_via_latent_consistency_model/)
 
 **OmniSSR: Zero-Shot Omnidirectional Image Super-Resolution Using Stable Diffusion Model**
 
 - Paper: <https://arxiv.org/abs/2404.10312v2>
-- [Chinese](https://papernotes.org/ECCV2024/image_generation/omnissr_zero-shot_omnidirectional_image_super-resolution_using_stable_diffusion_/)
-- [English](https://en.papernotes.org/ECCV2024/image_generation/omnissr_zero-shot_omnidirectional_image_super-resolution_using_stable_diffusion_/)
+- [解读](https://papernotes.org/ECCV2024/image_generation/omnissr_zero-shot_omnidirectional_image_super-resolution_using_stable_diffusion_/)
+- [note](https://en.papernotes.org/ECCV2024/image_generation/omnissr_zero-shot_omnidirectional_image_super-resolution_using_stable_diffusion_/)
 
 **Latent Guard: A Safety Framework for Text-to-Image Generation**
 
 - Paper: <https://arxiv.org/abs/2404.08031>
-- [Chinese](https://papernotes.org/ECCV2024/image_generation/latent_guard_a_safety_framework_for_texttoimage_generation/)
-- [English](https://en.papernotes.org/ECCV2024/image_generation/latent_guard_a_safety_framework_for_texttoimage_generation/)
+- [解读](https://papernotes.org/ECCV2024/image_generation/latent_guard_a_safety_framework_for_texttoimage_generation/)
+- [note](https://en.papernotes.org/ECCV2024/image_generation/latent_guard_a_safety_framework_for_texttoimage_generation/)
+
+**ZeST: Zero-Shot Material Transfer from a Single Image**
+
+- Paper: <https://arxiv.org/abs/2404.06425v1>
+- Project: <https://ttchengab.github.io/zest>
+- [解读](https://papernotes.org/ECCV2024/image_generation/zest_zero-shot_material_transfer_from_a_single_image/)
+- [note](https://en.papernotes.org/ECCV2024/image_generation/zest_zero-shot_material_transfer_from_a_single_image/)
 
 **LCM-Lookahead for Encoder-Based Text-to-Image Personalization**
 
 - Paper: <https://arxiv.org/abs/2404.03620>
-- [Chinese](https://papernotes.org/ECCV2024/image_generation/lcmlookahead_for_encoderbased_texttoimage_personalization/)
-- [English](https://en.papernotes.org/ECCV2024/image_generation/lcmlookahead_for_encoderbased_texttoimage_personalization/)
+- [解读](https://papernotes.org/ECCV2024/image_generation/lcmlookahead_for_encoderbased_texttoimage_personalization/)
+- [note](https://en.papernotes.org/ECCV2024/image_generation/lcmlookahead_for_encoderbased_texttoimage_personalization/)
 
 **MotionChain: Conversational Motion Controllers via Multimodal Prompts**
 
 - Paper: <https://arxiv.org/abs/2404.01700v2>
-- [Chinese](https://papernotes.org/ECCV2024/image_generation/motionchain_conversational_motion_controllers_via_multimodal_prompts/)
-- [English](https://en.papernotes.org/ECCV2024/image_generation/motionchain_conversational_motion_controllers_via_multimodal_prompts/)
+- [解读](https://papernotes.org/ECCV2024/image_generation/motionchain_conversational_motion_controllers_via_multimodal_prompts/)
+- [note](https://en.papernotes.org/ECCV2024/image_generation/motionchain_conversational_motion_controllers_via_multimodal_prompts/)
 
 **Getting it Right: Improving Spatial Consistency in Text-to-Image Models**
 
 - Paper: <https://arxiv.org/abs/2404.01197v2>
-- [Chinese](https://papernotes.org/ECCV2024/image_generation/getting_it_right_improving_spatial_consistency_in_text-to-image_models/)
-- [English](https://en.papernotes.org/ECCV2024/image_generation/getting_it_right_improving_spatial_consistency_in_text-to-image_models/)
+- [解读](https://papernotes.org/ECCV2024/image_generation/getting_it_right_improving_spatial_consistency_in_text-to-image_models/)
+- [note](https://en.papernotes.org/ECCV2024/image_generation/getting_it_right_improving_spatial_consistency_in_text-to-image_models/)
 
 **Be Yourself: Bounded Attention for Multi-Subject Text-to-Image Generation**
 
 - Paper: <https://arxiv.org/abs/2403.16990>
-- [Chinese](https://papernotes.org/ECCV2024/image_generation/be_yourself_bounded_attention_for_multisubject_texttoimage_g/)
-- [English](https://en.papernotes.org/ECCV2024/image_generation/be_yourself_bounded_attention_for_multisubject_texttoimage_g/)
+- [解读](https://papernotes.org/ECCV2024/image_generation/be_yourself_bounded_attention_for_multisubject_texttoimage_g/)
+- [note](https://en.papernotes.org/ECCV2024/image_generation/be_yourself_bounded_attention_for_multisubject_texttoimage_g/)
 
 **ReNoise: Real Image Inversion Through Iterative Noising**
 
 - Paper: <https://arxiv.org/abs/2403.14602v1>
-- [Chinese](https://papernotes.org/ECCV2024/image_generation/renoise_real_image_inversion_through_iterative_noising/)
-- [English](https://en.papernotes.org/ECCV2024/image_generation/renoise_real_image_inversion_through_iterative_noising/)
+- [解读](https://papernotes.org/ECCV2024/image_generation/renoise_real_image_inversion_through_iterative_noising/)
+- [note](https://en.papernotes.org/ECCV2024/image_generation/renoise_real_image_inversion_through_iterative_noising/)
 
 **Implicit Style-Content Separation Using B-LoRA**
 
 - Paper: <https://arxiv.org/abs/2403.14572v2>
-- [Chinese](https://papernotes.org/ECCV2024/image_generation/implicit_style-content_separation_using_b-lora/)
-- [English](https://en.papernotes.org/ECCV2024/image_generation/implicit_style-content_separation_using_b-lora/)
+- [解读](https://papernotes.org/ECCV2024/image_generation/implicit_style-content_separation_using_b-lora/)
+- [note](https://en.papernotes.org/ECCV2024/image_generation/implicit_style-content_separation_using_b-lora/)
 
 **ZigMa: A DiT-style Zigzag Mamba Diffusion Model**
 
 - Paper: <https://arxiv.org/abs/2403.13802v3>
-- [Chinese](https://papernotes.org/ECCV2024/image_generation/zigma_a_dit-style_zigzag_mamba_diffusion_model/)
-- [English](https://en.papernotes.org/ECCV2024/image_generation/zigma_a_dit-style_zigzag_mamba_diffusion_model/)
+- [解读](https://papernotes.org/ECCV2024/image_generation/zigma_a_dit-style_zigzag_mamba_diffusion_model/)
+- [note](https://en.papernotes.org/ECCV2024/image_generation/zigma_a_dit-style_zigzag_mamba_diffusion_model/)
 
 **Infinite-ID: Identity-Preserved Personalization via ID-Semantics Decoupling Paradigm**
 
 - Paper: <https://arxiv.org/abs/2403.11781v1>
-- [Chinese](https://papernotes.org/ECCV2024/image_generation/infinite-id_identity-preserved_personalization_via_id-semantics_decoupling_parad/)
-- [English](https://en.papernotes.org/ECCV2024/image_generation/infinite-id_identity-preserved_personalization_via_id-semantics_decoupling_parad/)
+- [解读](https://papernotes.org/ECCV2024/image_generation/infinite-id_identity-preserved_personalization_via_id-semantics_decoupling_parad/)
+- [note](https://en.papernotes.org/ECCV2024/image_generation/infinite-id_identity-preserved_personalization_via_id-semantics_decoupling_parad/)
 
 **OMG: Occlusion-Friendly Personalized Multi-concept Generation in Diffusion Models**
 
 - Paper: <https://arxiv.org/abs/2403.10983v2>
-- [Chinese](https://papernotes.org/ECCV2024/image_generation/omg_occlusion-friendly_personalized_multi-concept_generation_in_diffusion_models/)
-- [English](https://en.papernotes.org/ECCV2024/image_generation/omg_occlusion-friendly_personalized_multi-concept_generation_in_diffusion_models/)
+- [解读](https://papernotes.org/ECCV2024/image_generation/omg_occlusion-friendly_personalized_multi-concept_generation_in_diffusion_models/)
+- [note](https://en.papernotes.org/ECCV2024/image_generation/omg_occlusion-friendly_personalized_multi-concept_generation_in_diffusion_models/)
+
+**XPSR: Cross-modal Priors for Diffusion-based Image Super-Resolution**
+
+- Paper: <https://arxiv.org/abs/2403.05049>
+- [解读](https://papernotes.org/ECCV2024/image_generation/xpsr_crossmodal_priors_for_diffusionbased_image_superresolut/)
+- [note](https://en.papernotes.org/ECCV2024/image_generation/xpsr_crossmodal_priors_for_diffusionbased_image_superresolut/)
+
+**Ponymation: Learning Articulated 3D Animal Motions from Unlabeled Online Videos**
+
+- Paper: <https://arxiv.org/abs/2312.13604>
+- [解读](https://papernotes.org/ECCV2024/image_generation/ponymation_learning_articulated_3d_animal_motions_from_/)
+- [note](https://en.papernotes.org/ECCV2024/image_generation/ponymation_learning_articulated_3d_animal_motions_from_/)
 
 **Ponymation: Learning Articulated 3D Animal Motions from Unlabeled Online Videos**
 
 - Paper: <https://arxiv.org/abs/2312.13604v3>
-- [Chinese](https://papernotes.org/ECCV2024/image_generation/ponymation_learning_articulated_3d_animal_motions_from_/)
-- [English](https://en.papernotes.org/ECCV2024/image_generation/ponymation_learning_articulated_3d_animal_motions_from_/)
+- [解读](https://papernotes.org/ECCV2024/image_generation/ponymation_learning_articulated_3d_animal_motions_from_/)
+- [note](https://en.papernotes.org/ECCV2024/image_generation/ponymation_learning_articulated_3d_animal_motions_from_/)
+
+**LEGO: Learning EGOcentric Action Frame Generation via Visual Instruction Tuning**
+
+- Paper: <https://arxiv.org/abs/2312.03849>
+- [解读](https://papernotes.org/ECCV2024/image_generation/lego_learning_egocentric_action_frame_generation_via_vi/)
+- [note](https://en.papernotes.org/ECCV2024/image_generation/lego_learning_egocentric_action_frame_generation_via_vi/)
 
 **LEGO: Learning EGOcentric Action Frame Generation via Visual Instruction Tuning**
 
 - Paper: <https://arxiv.org/abs/2312.03849v2>
 - Project: <https://bolinlai.github.io/Lego_EgoActGen/>
-- [Chinese](https://papernotes.org/ECCV2024/image_generation/lego_learning_egocentric_action_frame_generation_via_vi/)
-- [English](https://en.papernotes.org/ECCV2024/image_generation/lego_learning_egocentric_action_frame_generation_via_vi/)
+- [解读](https://papernotes.org/ECCV2024/image_generation/lego_learning_egocentric_action_frame_generation_via_vi/)
+- [note](https://en.papernotes.org/ECCV2024/image_generation/lego_learning_egocentric_action_frame_generation_via_vi/)
+
+**A High-Quality Robust Diffusion Framework for Corrupted Dataset**
+
+- Paper: <https://arxiv.org/abs/2311.17101>
+- [解读](https://papernotes.org/ECCV2024/image_generation/a_highquality_robust_diffusion_framework_for_corrupted_datas/)
+- [note](https://en.papernotes.org/ECCV2024/image_generation/a_highquality_robust_diffusion_framework_for_corrupted_datas/)
 
 **ZipLoRA: Any Subject in Any Style by Effectively Merging LoRAs**
 
 - Paper: <https://arxiv.org/abs/2311.13600v2>
 - Project: <https://ziplora.github.io>
-- [Chinese](https://papernotes.org/ECCV2024/image_generation/ziplora_any_subject_in_any_style_by_effectively_merging_loras/)
-- [English](https://en.papernotes.org/ECCV2024/image_generation/ziplora_any_subject_in_any_style_by_effectively_merging_loras/)
+- [解读](https://papernotes.org/ECCV2024/image_generation/ziplora_any_subject_in_any_style_by_effectively_merging_loras/)
+- [note](https://en.papernotes.org/ECCV2024/image_generation/ziplora_any_subject_in_any_style_by_effectively_merging_loras/)
 
 **SAIR: Learning Semantic-Aware Implicit Representation**
 
 - Paper: <https://arxiv.org/abs/2310.09285v1>
-- [Chinese](https://papernotes.org/ECCV2024/image_generation/sair_learning_semantic-aware_implicit_representation/)
-- [English](https://en.papernotes.org/ECCV2024/image_generation/sair_learning_semantic-aware_implicit_representation/)
+- [解读](https://papernotes.org/ECCV2024/image_generation/sair_learning_semantic-aware_implicit_representation/)
+- [note](https://en.papernotes.org/ECCV2024/image_generation/sair_learning_semantic-aware_implicit_representation/)
 
 **Implicit Concept Removal of Diffusion Models**
 
 - Paper: <https://arxiv.org/abs/2310.05873v8>
-- [Chinese](https://papernotes.org/ECCV2024/image_generation/implicit_concept_removal_of_diffusion_models/)
-- [English](https://en.papernotes.org/ECCV2024/image_generation/implicit_concept_removal_of_diffusion_models/)
+- [解读](https://papernotes.org/ECCV2024/image_generation/implicit_concept_removal_of_diffusion_models/)
+- [note](https://en.papernotes.org/ECCV2024/image_generation/implicit_concept_removal_of_diffusion_models/)
+
+**Editable Image Elements for Controllable Synthesis**
+
+- [解读](https://papernotes.org/ECCV2024/image_generation/editable_image_elements_for_controllable_synthesis/)
+- [note](https://en.papernotes.org/ECCV2024/image_generation/editable_image_elements_for_controllable_synthesis/)
 
 **EMDM: Efficient Motion Diffusion Model for Fast and High-Quality Motion Generation**
 
-- [Chinese](https://papernotes.org/ECCV2024/image_generation/emdm_efficient_motion_diffusion_model_for_fast_and_high-quality_motion_generatio/)
-- [English](https://en.papernotes.org/ECCV2024/image_generation/emdm_efficient_motion_diffusion_model_for_fast_and_high-quality_motion_generatio/)
+- [解读](https://papernotes.org/ECCV2024/image_generation/emdm_efficient_motion_diffusion_model_for_fast_and_high-quality_motion_generatio/)
+- [note](https://en.papernotes.org/ECCV2024/image_generation/emdm_efficient_motion_diffusion_model_for_fast_and_high-quality_motion_generatio/)
+
+**Soft Prompt Generation for Domain Generalization**
+
+- [解读](https://papernotes.org/ECCV2024/image_generation/soft_prompt_generation_for_domain_generalization/)
+- [note](https://en.papernotes.org/ECCV2024/image_generation/soft_prompt_generation_for_domain_generalization/)
+
+**Shedding More Light on Robust Classifiers Under the Lens of Energy-Based Models**
+
+- [解读](https://papernotes.org/ECCV2024/image_generation/shedding_more_light_on_robust_classifiers_under_the_lens_of_energy-based_models/)
+- [note](https://en.papernotes.org/ECCV2024/image_generation/shedding_more_light_on_robust_classifiers_under_the_lens_of_energy-based_models/)
+
+**ByteEdit: Boost, Comply and Accelerate Generative Image Editing**
+
+- [解读](https://papernotes.org/ECCV2024/image_generation/byteedit_boost_comply_and_accelerate_generative_image_editing/)
+- [note](https://en.papernotes.org/ECCV2024/image_generation/byteedit_boost_comply_and_accelerate_generative_image_editing/)
 
 **Beta-Tuned Timestep Diffusion Model**
 
-- [Chinese](https://papernotes.org/ECCV2024/image_generation/beta-tuned_timestep_diffusion_model/)
-- [English](https://en.papernotes.org/ECCV2024/image_generation/beta-tuned_timestep_diffusion_model/)
+- [解读](https://papernotes.org/ECCV2024/image_generation/beta-tuned_timestep_diffusion_model/)
+- [note](https://en.papernotes.org/ECCV2024/image_generation/beta-tuned_timestep_diffusion_model/)
+
+**AFreeCA: Annotation-Free Counting for All**
+
+- [解读](https://papernotes.org/ECCV2024/image_generation/afreeca_annotation-free_counting_for_all/)
+- [note](https://en.papernotes.org/ECCV2024/image_generation/afreeca_annotation-free_counting_for_all/)
 
 **Linearly Controllable GAN: Unsupervised Feature Categorization and Decomposition for Image Generation and Manipulation**
 
-- [Chinese](https://papernotes.org/ECCV2024/image_generation/linearly_controllable_gan_unsupervised_feature_categorization_and_decomposition_/)
-- [English](https://en.papernotes.org/ECCV2024/image_generation/linearly_controllable_gan_unsupervised_feature_categorization_and_decomposition_/)
+- [解读](https://papernotes.org/ECCV2024/image_generation/linearly_controllable_gan_unsupervised_feature_categorization_and_decomposition_/)
+- [note](https://en.papernotes.org/ECCV2024/image_generation/linearly_controllable_gan_unsupervised_feature_categorization_and_decomposition_/)
+
+**HIMO: A New Benchmark for Full-Body Human Interacting with Multiple Objects**
+
+- [解读](https://papernotes.org/ECCV2024/image_generation/himo_a_new_benchmark_for_full-body_human_interacting_with_multiple_objects/)
+- [note](https://en.papernotes.org/ECCV2024/image_generation/himo_a_new_benchmark_for_full-body_human_interacting_with_multiple_objects/)
+
+**Generating Human Interaction Motions in Scenes with Text Control**
+
+- [解读](https://papernotes.org/ECCV2024/image_generation/generating_human_interaction_motions_in_scenes_with_text_control/)
+- [note](https://en.papernotes.org/ECCV2024/image_generation/generating_human_interaction_motions_in_scenes_with_text_control/)
 
 **TextDiffuser-2: Unleashing the Power of Language Models for Text Rendering**
 
-- [Chinese](https://papernotes.org/ECCV2024/image_generation/textdiffuser-2_unleashing_the_power_of_language_models_for_text_rendering/)
-- [English](https://en.papernotes.org/ECCV2024/image_generation/textdiffuser-2_unleashing_the_power_of_language_models_for_text_rendering/)
+- [解读](https://papernotes.org/ECCV2024/image_generation/textdiffuser-2_unleashing_the_power_of_language_models_for_text_rendering/)
+- [note](https://en.papernotes.org/ECCV2024/image_generation/textdiffuser-2_unleashing_the_power_of_language_models_for_text_rendering/)
 
 **FreeDiff: Progressive Frequency Truncation for Image Editing with Diffusion Models**
 
-- [Chinese](https://papernotes.org/ECCV2024/image_generation/freediff_progressive_frequency_truncation_for_image_editing_with_diffusion_model/)
-- [English](https://en.papernotes.org/ECCV2024/image_generation/freediff_progressive_frequency_truncation_for_image_editing_with_diffusion_model/)
+- [解读](https://papernotes.org/ECCV2024/image_generation/freediff_progressive_frequency_truncation_for_image_editing_with_diffusion_model/)
+- [note](https://en.papernotes.org/ECCV2024/image_generation/freediff_progressive_frequency_truncation_for_image_editing_with_diffusion_model/)
 
 **Textual-Visual Logic Challenge: Understanding and Reasoning in Text-to-Image Generation**
 
-- [Chinese](https://papernotes.org/ECCV2024/image_generation/textual-visual_logic_challenge_understanding_and_reasoning_in_text-to-image_gene/)
-- [English](https://en.papernotes.org/ECCV2024/image_generation/textual-visual_logic_challenge_understanding_and_reasoning_in_text-to-image_gene/)
+- [解读](https://papernotes.org/ECCV2024/image_generation/textual-visual_logic_challenge_understanding_and_reasoning_in_text-to-image_gene/)
+- [note](https://en.papernotes.org/ECCV2024/image_generation/textual-visual_logic_challenge_understanding_and_reasoning_in_text-to-image_gene/)
 
 **ScaleDreamer: Scalable Text-to-3D Synthesis with Asynchronous Score Distillation**
 
-- [Chinese](https://papernotes.org/ECCV2024/image_generation/scaledreamer_scalable_text-to-3d_synthesis_with_asynchronous_score_distillation/)
-- [English](https://en.papernotes.org/ECCV2024/image_generation/scaledreamer_scalable_text-to-3d_synthesis_with_asynchronous_score_distillation/)
+- [解读](https://papernotes.org/ECCV2024/image_generation/scaledreamer_scalable_text-to-3d_synthesis_with_asynchronous_score_distillation/)
+- [note](https://en.papernotes.org/ECCV2024/image_generation/scaledreamer_scalable_text-to-3d_synthesis_with_asynchronous_score_distillation/)
 
 **Prompting Future Driven Diffusion Model for Hand Motion Prediction**
 
-- [Chinese](https://papernotes.org/ECCV2024/image_generation/prompting_future_driven_diffusion_model_for_hand_motion_prediction/)
-- [English](https://en.papernotes.org/ECCV2024/image_generation/prompting_future_driven_diffusion_model_for_hand_motion_prediction/)
+- [解读](https://papernotes.org/ECCV2024/image_generation/prompting_future_driven_diffusion_model_for_hand_motion_prediction/)
+- [note](https://en.papernotes.org/ECCV2024/image_generation/prompting_future_driven_diffusion_model_for_hand_motion_prediction/)
+
+**Unveiling Advanced Frequency Disentanglement Paradigm for Low-Light Image Enhancement**
+
+- [解读](https://papernotes.org/ECCV2024/image_generation/unveiling_advanced_frequency_disentanglement_paradigm_for_low-light_image_enhanc/)
+- [note](https://en.papernotes.org/ECCV2024/image_generation/unveiling_advanced_frequency_disentanglement_paradigm_for_low-light_image_enhanc/)
 
 **DiffiT: Diffusion Vision Transformers for Image Generation**
 
-- [Chinese](https://papernotes.org/ECCV2024/image_generation/diffit_diffusion_vision_transformers_for_image_generation/)
-- [English](https://en.papernotes.org/ECCV2024/image_generation/diffit_diffusion_vision_transformers_for_image_generation/)
+- [解读](https://papernotes.org/ECCV2024/image_generation/diffit_diffusion_vision_transformers_for_image_generation/)
+- [note](https://en.papernotes.org/ECCV2024/image_generation/diffit_diffusion_vision_transformers_for_image_generation/)
+
+**WebRPG: Automatic Web Rendering Parameters Generation for Visual Presentation**
+
+- [解读](https://papernotes.org/ECCV2024/image_generation/webrpg_automatic_web_rendering_parameters_generation_for_visual_presentation/)
+- [note](https://en.papernotes.org/ECCV2024/image_generation/webrpg_automatic_web_rendering_parameters_generation_for_visual_presentation/)
 
 **MultiGen: Zero-Shot Image Generation from Multi-modal Prompts**
 
-- [Chinese](https://papernotes.org/ECCV2024/image_generation/multigen_zero-shot_image_generation_from_multi-modal_prompts/)
-- [English](https://en.papernotes.org/ECCV2024/image_generation/multigen_zero-shot_image_generation_from_multi-modal_prompts/)
+- [解读](https://papernotes.org/ECCV2024/image_generation/multigen_zero-shot_image_generation_from_multi-modal_prompts/)
+- [note](https://en.papernotes.org/ECCV2024/image_generation/multigen_zero-shot_image_generation_from_multi-modal_prompts/)
+
+**HybridBooth: Hybrid Prompt Inversion for Efficient Subject-Driven Generation**
+
+- [解读](https://papernotes.org/ECCV2024/image_generation/hybridbooth_hybrid_prompt_inversion_for_efficient_subject-driven_generation/)
+- [note](https://en.papernotes.org/ECCV2024/image_generation/hybridbooth_hybrid_prompt_inversion_for_efficient_subject-driven_generation/)
+
+**FineMatch: Aspect-Based Fine-Grained Image and Text Mismatch Detection and Correction**
+
+- [解读](https://papernotes.org/ECCV2024/image_generation/finematch_aspect-based_fine-grained_image_and_text_mismatch_detection_and_correc/)
+- [note](https://en.papernotes.org/ECCV2024/image_generation/finematch_aspect-based_fine-grained_image_and_text_mismatch_detection_and_correc/)
+
+**XPSR: Cross-Modal Priors for Diffusion-Based Image Super-Resolution**
+
+- [解读](https://papernotes.org/ECCV2024/image_generation/xpsr_crossmodal_priors_for_diffusionbased_image_superresolut/)
+- [note](https://en.papernotes.org/ECCV2024/image_generation/xpsr_crossmodal_priors_for_diffusionbased_image_superresolut/)
 
 **AnyControl: Create Your Artwork with Versatile Control on Text-to-Image Generation**
 
-- [Chinese](https://papernotes.org/ECCV2024/image_generation/anycontrol_create_your_artwork_with_versatile_control_on_text-to-image_generatio/)
-- [English](https://en.papernotes.org/ECCV2024/image_generation/anycontrol_create_your_artwork_with_versatile_control_on_text-to-image_generatio/)
+- [解读](https://papernotes.org/ECCV2024/image_generation/anycontrol_create_your_artwork_with_versatile_control_on_text-to-image_generatio/)
+- [note](https://en.papernotes.org/ECCV2024/image_generation/anycontrol_create_your_artwork_with_versatile_control_on_text-to-image_generatio/)
+
+**Pixel-Aware Stable Diffusion for Realistic Image Super-Resolution and Personalized Stylization**
+
+- [解读](https://papernotes.org/ECCV2024/image_generation/pixel-aware_stable_diffusion_for_realistic_image_super-resolution_and_personaliz/)
+- [note](https://en.papernotes.org/ECCV2024/image_generation/pixel-aware_stable_diffusion_for_realistic_image_super-resolution_and_personaliz/)
+
+**Bridging the Gap: Studio-Like Avatar Creation from a Monocular Phone Capture**
+
+- [解读](https://papernotes.org/ECCV2024/image_generation/bridging_the_gap_studio-like_avatar_creation_from_a_monocular_phone_capture/)
+- [note](https://en.papernotes.org/ECCV2024/image_generation/bridging_the_gap_studio-like_avatar_creation_from_a_monocular_phone_capture/)
+
+**AdaDiffSR: Adaptive Region-Aware Dynamic Acceleration Diffusion Model for Real-World Image Super-Resolution**
+
+- [解读](https://papernotes.org/ECCV2024/image_generation/adadiffsr_adaptive_region-aware_dynamic_acceleration_diffusion_model_for_real-wo/)
+- [note](https://en.papernotes.org/ECCV2024/image_generation/adadiffsr_adaptive_region-aware_dynamic_acceleration_diffusion_model_for_real-wo/)
 
 **DreamDrone: Text-to-Image Diffusion Models Are Zero-Shot Perpetual View Generators**
 
-- [Chinese](https://papernotes.org/ECCV2024/image_generation/dreamdrone_text-to-image_diffusion_models_are_zero-shot_perpetual_view_generator/)
-- [English](https://en.papernotes.org/ECCV2024/image_generation/dreamdrone_text-to-image_diffusion_models_are_zero-shot_perpetual_view_generator/)
+- [解读](https://papernotes.org/ECCV2024/image_generation/dreamdrone_text-to-image_diffusion_models_are_zero-shot_perpetual_view_generator/)
+- [note](https://en.papernotes.org/ECCV2024/image_generation/dreamdrone_text-to-image_diffusion_models_are_zero-shot_perpetual_view_generator/)
 
 **EBDM: Exemplar-Guided Image Translation with Brownian-Bridge Diffusion Models**
 
-- [Chinese](https://papernotes.org/ECCV2024/image_generation/ebdm_exemplar-guided_image_translation_with_brownian-bridge_diffusion_models/)
-- [English](https://en.papernotes.org/ECCV2024/image_generation/ebdm_exemplar-guided_image_translation_with_brownian-bridge_diffusion_models/)
+- [解读](https://papernotes.org/ECCV2024/image_generation/ebdm_exemplar-guided_image_translation_with_brownian-bridge_diffusion_models/)
+- [note](https://en.papernotes.org/ECCV2024/image_generation/ebdm_exemplar-guided_image_translation_with_brownian-bridge_diffusion_models/)
 
 **Harnessing Text-to-Image Diffusion Models for Category-Agnostic Pose Estimation**
 
-- [Chinese](https://papernotes.org/ECCV2024/image_generation/harnessing_text-to-image_diffusion_models_for_category-agnostic_pose_estimation/)
-- [English](https://en.papernotes.org/ECCV2024/image_generation/harnessing_text-to-image_diffusion_models_for_category-agnostic_pose_estimation/)
+- [解读](https://papernotes.org/ECCV2024/image_generation/harnessing_text-to-image_diffusion_models_for_category-agnostic_pose_estimation/)
+- [note](https://en.papernotes.org/ECCV2024/image_generation/harnessing_text-to-image_diffusion_models_for_category-agnostic_pose_estimation/)
 
 **Collaborative Control for Geometry-Conditioned PBR Image Generation**
 
-- [Chinese](https://papernotes.org/ECCV2024/image_generation/collaborative_control_for_geometry-conditioned_pbr_image_generation/)
-- [English](https://en.papernotes.org/ECCV2024/image_generation/collaborative_control_for_geometry-conditioned_pbr_image_generation/)
+- [解读](https://papernotes.org/ECCV2024/image_generation/collaborative_control_for_geometry-conditioned_pbr_image_generation/)
+- [note](https://en.papernotes.org/ECCV2024/image_generation/collaborative_control_for_geometry-conditioned_pbr_image_generation/)
 
 **M2D2M: Multi-Motion Generation from Text with Discrete Diffusion Models**
 
-- [Chinese](https://papernotes.org/ECCV2024/image_generation/m2d2m_multi-motion_generation_from_text_with_discrete_diffusion_models/)
-- [English](https://en.papernotes.org/ECCV2024/image_generation/m2d2m_multi-motion_generation_from_text_with_discrete_diffusion_models/)
+- [解读](https://papernotes.org/ECCV2024/image_generation/m2d2m_multi-motion_generation_from_text_with_discrete_diffusion_models/)
+- [note](https://en.papernotes.org/ECCV2024/image_generation/m2d2m_multi-motion_generation_from_text_with_discrete_diffusion_models/)
 
 **Be Yourself: Bounded Attention for Multi-subject Text-to-Image Generation**
 
-- [Chinese](https://papernotes.org/ECCV2024/image_generation/be_yourself_bounded_attention_for_multisubject_texttoimage_g/)
-- [English](https://en.papernotes.org/ECCV2024/image_generation/be_yourself_bounded_attention_for_multisubject_texttoimage_g/)
+- [解读](https://papernotes.org/ECCV2024/image_generation/be_yourself_bounded_attention_for_multisubject_texttoimage_g/)
+- [note](https://en.papernotes.org/ECCV2024/image_generation/be_yourself_bounded_attention_for_multisubject_texttoimage_g/)
 
 **LCM-Lookahead for Encoder-Based Text-to-Image Personalization**
 
-- [Chinese](https://papernotes.org/ECCV2024/image_generation/lcmlookahead_for_encoderbased_texttoimage_personalization/)
-- [English](https://en.papernotes.org/ECCV2024/image_generation/lcmlookahead_for_encoderbased_texttoimage_personalization/)
+- [解读](https://papernotes.org/ECCV2024/image_generation/lcmlookahead_for_encoderbased_texttoimage_personalization/)
+- [note](https://en.papernotes.org/ECCV2024/image_generation/lcmlookahead_for_encoderbased_texttoimage_personalization/)
 
 **Eta Inversion: Designing an Optimal Eta Function for Diffusion-Based Real Image Editing**
 
-- [Chinese](https://papernotes.org/ECCV2024/image_generation/eta_inversion_designing_an_optimal_eta_function_for_diffusion-based_real_image_e/)
-- [English](https://en.papernotes.org/ECCV2024/image_generation/eta_inversion_designing_an_optimal_eta_function_for_diffusion-based_real_image_e/)
-
-**ShapeFusion: A 3D Diffusion Model for Localized Shape Editing**
-
-- [Chinese](https://papernotes.org/ECCV2024/3d_vision/shapefusion_a_3d_diffusion_model_for_localized_shape_editing/)
-- [English](https://en.papernotes.org/ECCV2024/3d_vision/shapefusion_a_3d_diffusion_model_for_localized_shape_editing/)
+- [解读](https://papernotes.org/ECCV2024/image_generation/eta_inversion_designing_an_optimal_eta_function_for_diffusion-based_real_image_e/)
+- [note](https://en.papernotes.org/ECCV2024/image_generation/eta_inversion_designing_an_optimal_eta_function_for_diffusion-based_real_image_e/)
 
 **RodinHD: High-Fidelity 3D Avatar Generation with Diffusion Models**
 
-- [Chinese](https://papernotes.org/ECCV2024/image_generation/rodinhd_high-fidelity_3d_avatar_generation_with_diffusion_models/)
-- [English](https://en.papernotes.org/ECCV2024/image_generation/rodinhd_high-fidelity_3d_avatar_generation_with_diffusion_models/)
+- [解读](https://papernotes.org/ECCV2024/image_generation/rodinhd_high-fidelity_3d_avatar_generation_with_diffusion_models/)
+- [note](https://en.papernotes.org/ECCV2024/image_generation/rodinhd_high-fidelity_3d_avatar_generation_with_diffusion_models/)
 
 **MixDQ: Memory-Efficient Few-Step Text-to-Image Diffusion Models with Metric-Decoupled Mixed Precision Quantization**
 
-- [Chinese](https://papernotes.org/ECCV2024/image_generation/mixdq_memoryefficient_fewstep_texttoimage_diffusion_models_w/)
-- [English](https://en.papernotes.org/ECCV2024/image_generation/mixdq_memoryefficient_fewstep_texttoimage_diffusion_models_w/)
+- [解读](https://papernotes.org/ECCV2024/image_generation/mixdq_memoryefficient_fewstep_texttoimage_diffusion_models_w/)
+- [note](https://en.papernotes.org/ECCV2024/image_generation/mixdq_memoryefficient_fewstep_texttoimage_diffusion_models_w/)
 
 **Lego: Learning to Disentangle and Invert Personalized Concepts Beyond Object Appearance in Text-to-Image Diffusion Models**
 
-- [Chinese](https://papernotes.org/ECCV2024/image_generation/lego_learning_to_disentangle_and_invert_personalized_concepts_beyond_object_appe/)
-- [English](https://en.papernotes.org/ECCV2024/image_generation/lego_learning_to_disentangle_and_invert_personalized_concepts_beyond_object_appe/)
+- [解读](https://papernotes.org/ECCV2024/image_generation/lego_learning_to_disentangle_and_invert_personalized_concepts_beyond_object_appe/)
+- [note](https://en.papernotes.org/ECCV2024/image_generation/lego_learning_to_disentangle_and_invert_personalized_concepts_beyond_object_appe/)
+
+**Learning Trimodal Relation for Audio-Visual Question Answering with Missing Modality**
+
+- [解读](https://papernotes.org/ECCV2024/image_generation/learning_trimodal_relation_for_audio-visual_question_answering_with_missing_moda/)
+- [note](https://en.papernotes.org/ECCV2024/image_generation/learning_trimodal_relation_for_audio-visual_question_answering_with_missing_moda/)
 
 **DreamMover: Leveraging the Prior of Diffusion Models for Image Interpolation with Large Motion**
 
-- [Chinese](https://papernotes.org/ECCV2024/image_generation/dreammover_leveraging_the_prior_of_diffusion_models_for_image_interpolation_with/)
-- [English](https://en.papernotes.org/ECCV2024/image_generation/dreammover_leveraging_the_prior_of_diffusion_models_for_image_interpolation_with/)
+- [解读](https://papernotes.org/ECCV2024/image_generation/dreammover_leveraging_the_prior_of_diffusion_models_for_image_interpolation_with/)
+- [note](https://en.papernotes.org/ECCV2024/image_generation/dreammover_leveraging_the_prior_of_diffusion_models_for_image_interpolation_with/)
 
 **DCDM: Diffusion-Conditioned-Diffusion Model for Scene Text Image Super-Resolution**
 
-- [Chinese](https://papernotes.org/ECCV2024/image_generation/dcdm_diffusion-conditioned-diffusion_model_for_scene_text_image_super-resolution/)
-- [English](https://en.papernotes.org/ECCV2024/image_generation/dcdm_diffusion-conditioned-diffusion_model_for_scene_text_image_super-resolution/)
+- [解读](https://papernotes.org/ECCV2024/image_generation/dcdm_diffusion-conditioned-diffusion_model_for_scene_text_image_super-resolution/)
+- [note](https://en.papernotes.org/ECCV2024/image_generation/dcdm_diffusion-conditioned-diffusion_model_for_scene_text_image_super-resolution/)
 
 **IRGen: Generative Modeling for Image Retrieval**
 
-- [Chinese](https://papernotes.org/ECCV2024/image_generation/irgen_generative_modeling_for_image_retrieval/)
-- [English](https://en.papernotes.org/ECCV2024/image_generation/irgen_generative_modeling_for_image_retrieval/)
+- [解读](https://papernotes.org/ECCV2024/image_generation/irgen_generative_modeling_for_image_retrieval/)
+- [note](https://en.papernotes.org/ECCV2024/image_generation/irgen_generative_modeling_for_image_retrieval/)
+
+**RPBG: Towards Robust Neural Point-Based Graphics in the Wild**
+
+- [解读](https://papernotes.org/ECCV2024/image_generation/rpbg_towards_robust_neural_point-based_graphics_in_the_wild/)
+- [note](https://en.papernotes.org/ECCV2024/image_generation/rpbg_towards_robust_neural_point-based_graphics_in_the_wild/)
 
 **COIN: Control-Inpainting Diffusion Prior for Human and Camera Motion Estimation**
 
-- [Chinese](https://papernotes.org/ECCV2024/image_generation/coin_control-inpainting_diffusion_prior_for_human_and_camera_motion_estimation/)
-- [English](https://en.papernotes.org/ECCV2024/image_generation/coin_control-inpainting_diffusion_prior_for_human_and_camera_motion_estimation/)
+- [解读](https://papernotes.org/ECCV2024/image_generation/coin_control-inpainting_diffusion_prior_for_human_and_camera_motion_estimation/)
+- [note](https://en.papernotes.org/ECCV2024/image_generation/coin_control-inpainting_diffusion_prior_for_human_and_camera_motion_estimation/)
 
 **AdaNAT: Exploring Adaptive Policy for Token-Based Image Generation**
 
-- [Chinese](https://papernotes.org/ECCV2024/image_generation/adanat_exploring_adaptive_policy_for_token-based_image_generation/)
-- [English](https://en.papernotes.org/ECCV2024/image_generation/adanat_exploring_adaptive_policy_for_token-based_image_generation/)
+- [解读](https://papernotes.org/ECCV2024/image_generation/adanat_exploring_adaptive_policy_for_token-based_image_generation/)
+- [note](https://en.papernotes.org/ECCV2024/image_generation/adanat_exploring_adaptive_policy_for_token-based_image_generation/)
 
 **Memory-Efficient Fine-Tuning for Quantized Diffusion Model**
 
-- [Chinese](https://papernotes.org/ECCV2024/image_generation/memory-efficient_fine-tuning_for_quantized_diffusion_model/)
-- [English](https://en.papernotes.org/ECCV2024/image_generation/memory-efficient_fine-tuning_for_quantized_diffusion_model/)
+- [解读](https://papernotes.org/ECCV2024/image_generation/memory-efficient_fine-tuning_for_quantized_diffusion_model/)
+- [note](https://en.papernotes.org/ECCV2024/image_generation/memory-efficient_fine-tuning_for_quantized_diffusion_model/)
+
+**FreeCompose: Generic Zero-Shot Image Composition with Diffusion Prior**
+
+- [解读](https://papernotes.org/ECCV2024/image_generation/freecompose_generic_zero-shot_image_composition_with_diffusion_prior/)
+- [note](https://en.papernotes.org/ECCV2024/image_generation/freecompose_generic_zero-shot_image_composition_with_diffusion_prior/)
 
 **WildVidFit: Video Virtual Try-On in the Wild via Image-Based Controlled Diffusion Models**
 
-- [Chinese](https://papernotes.org/ECCV2024/image_generation/wildvidfit_video_virtual_try-on_in_the_wild_via_image-based_controlled_diffusion/)
-- [English](https://en.papernotes.org/ECCV2024/image_generation/wildvidfit_video_virtual_try-on_in_the_wild_via_image-based_controlled_diffusion/)
+- [解读](https://papernotes.org/ECCV2024/image_generation/wildvidfit_video_virtual_try-on_in_the_wild_via_image-based_controlled_diffusion/)
+- [note](https://en.papernotes.org/ECCV2024/image_generation/wildvidfit_video_virtual_try-on_in_the_wild_via_image-based_controlled_diffusion/)
 
 **RegionDrag: Fast Region-Based Image Editing with Diffusion Models**
 
-- [Chinese](https://papernotes.org/ECCV2024/image_generation/regiondrag_fast_region-based_image_editing_with_diffusion_models/)
-- [English](https://en.papernotes.org/ECCV2024/image_generation/regiondrag_fast_region-based_image_editing_with_diffusion_models/)
+- [解读](https://papernotes.org/ECCV2024/image_generation/regiondrag_fast_region-based_image_editing_with_diffusion_models/)
+- [note](https://en.papernotes.org/ECCV2024/image_generation/regiondrag_fast_region-based_image_editing_with_diffusion_models/)
+
+**LivePhoto: Real Image Animation with Text-Guided Motion Control**
+
+- [解读](https://papernotes.org/ECCV2024/image_generation/livephoto_real_image_animation_with_text-guided_motion_control/)
+- [note](https://en.papernotes.org/ECCV2024/image_generation/livephoto_real_image_animation_with_text-guided_motion_control/)
+
+**Mutual Learning for Acoustic Matching and Dereverberation via Visual Scene-Driven Diffusion**
+
+- [解读](https://papernotes.org/ECCV2024/image_generation/mutual_learning_for_acoustic_matching_and_dereverberation_via_visual_scene-drive/)
+- [note](https://en.papernotes.org/ECCV2024/image_generation/mutual_learning_for_acoustic_matching_and_dereverberation_via_visual_scene-drive/)
+
+**NeuSDFusion: A Spatial-Aware Generative Model for 3D Shape Completion, Reconstruction, and Generation**
+
+- [解读](https://papernotes.org/ECCV2024/image_generation/neusdfusion_a_spatial-aware_generative_model_for_3d_shape_completion_reconstruct/)
+- [note](https://en.papernotes.org/ECCV2024/image_generation/neusdfusion_a_spatial-aware_generative_model_for_3d_shape_completion_reconstruct/)
 
 **L-DiffER: Single Image Reflection Removal with Language-Based Diffusion Model**
 
-- [Chinese](https://papernotes.org/ECCV2024/image_generation/l-differ_single_image_reflection_removal_with_language-based_diffusion_model/)
-- [English](https://en.papernotes.org/ECCV2024/image_generation/l-differ_single_image_reflection_removal_with_language-based_diffusion_model/)
-
-**BrushNet: A Plug-and-Play Image Inpainting Model with Decomposed Dual-Branch Diffusion**
-
-- [Chinese](https://papernotes.org/ECCV2024/image_restoration/brushnet_a_plug-and-play_image_inpainting_model_with_decomposed_dual-branch_diff/)
-- [English](https://en.papernotes.org/ECCV2024/image_restoration/brushnet_a_plug-and-play_image_inpainting_model_with_decomposed_dual-branch_diff/)
+- [解读](https://papernotes.org/ECCV2024/image_generation/l-differ_single_image_reflection_removal_with_language-based_diffusion_model/)
+- [note](https://en.papernotes.org/ECCV2024/image_generation/l-differ_single_image_reflection_removal_with_language-based_diffusion_model/)
 
 **Realistic Human Motion Generation with Cross-Diffusion Models**
 
-- [Chinese](https://papernotes.org/ECCV2024/image_generation/realistic_human_motion_generation_with_cross-diffusion_models/)
-- [English](https://en.papernotes.org/ECCV2024/image_generation/realistic_human_motion_generation_with_cross-diffusion_models/)
+- [解读](https://papernotes.org/ECCV2024/image_generation/realistic_human_motion_generation_with_cross-diffusion_models/)
+- [note](https://en.papernotes.org/ECCV2024/image_generation/realistic_human_motion_generation_with_cross-diffusion_models/)
+
+**Challenging Forgets: Unveiling the Worst-Case Forget Sets in Machine Unlearning**
+
+- [解读](https://papernotes.org/ECCV2024/image_generation/challenging_forgets_unveiling_the_worst-case_forget_sets_in_machine_unlearning/)
+- [note](https://en.papernotes.org/ECCV2024/image_generation/challenging_forgets_unveiling_the_worst-case_forget_sets_in_machine_unlearning/)
 
 **Rejection Sampling IMLE: Designing Priors for Better Few-Shot Image Synthesis**
 
-- [Chinese](https://papernotes.org/ECCV2024/image_generation/rejection_sampling_imle_designing_priors_for_better_few-shot_image_synthesis/)
-- [English](https://en.papernotes.org/ECCV2024/image_generation/rejection_sampling_imle_designing_priors_for_better_few-shot_image_synthesis/)
+- [解读](https://papernotes.org/ECCV2024/image_generation/rejection_sampling_imle_designing_priors_for_better_few-shot_image_synthesis/)
+- [note](https://en.papernotes.org/ECCV2024/image_generation/rejection_sampling_imle_designing_priors_for_better_few-shot_image_synthesis/)
+
+**Learning Semantic Latent Directions for Accurate and Controllable Human Motion Prediction**
+
+- [解读](https://papernotes.org/ECCV2024/image_generation/learning_semantic_latent_directions_for_accurate_and_controllable_human_motion_p/)
+- [note](https://en.papernotes.org/ECCV2024/image_generation/learning_semantic_latent_directions_for_accurate_and_controllable_human_motion_p/)
+
+**Generating 3D House Wireframes with Semantics**
+
+- [解读](https://papernotes.org/ECCV2024/image_generation/generating_3d_house_wireframes_with_semantics/)
+- [note](https://en.papernotes.org/ECCV2024/image_generation/generating_3d_house_wireframes_with_semantics/)
+
+**The Fabrication of Reality and Fantasy: Scene Generation with LLM-Assisted Prompt Interpretation**
+
+- [解读](https://papernotes.org/ECCV2024/image_generation/the_fabrication_of_reality_and_fantasy_scene_generation_with_llm-assisted_prompt/)
+- [note](https://en.papernotes.org/ECCV2024/image_generation/the_fabrication_of_reality_and_fantasy_scene_generation_with_llm-assisted_prompt/)
+
+**4DIFF: 3D-Aware Diffusion Model for Third-to-First Viewpoint Translation**
+
+- [解读](https://papernotes.org/ECCV2024/image_generation/4diff_3d-aware_diffusion_model_for_third-to-first_viewpoint_translation/)
+- [note](https://en.papernotes.org/ECCV2024/image_generation/4diff_3d-aware_diffusion_model_for_third-to-first_viewpoint_translation/)
 
 **Lazy Diffusion Transformer for Interactive Image Editing**
 
-- [Chinese](https://papernotes.org/ECCV2024/image_generation/lazy_diffusion_transformer_for_interactive_image_editing/)
-- [English](https://en.papernotes.org/ECCV2024/image_generation/lazy_diffusion_transformer_for_interactive_image_editing/)
+- [解读](https://papernotes.org/ECCV2024/image_generation/lazy_diffusion_transformer_for_interactive_image_editing/)
+- [note](https://en.papernotes.org/ECCV2024/image_generation/lazy_diffusion_transformer_for_interactive_image_editing/)
 
 **Enhancing Diffusion Models with Text-Encoder Reinforcement Learning**
 
-- [Chinese](https://papernotes.org/ECCV2024/image_generation/enhancing_diffusion_models_with_text-encoder_reinforcement_learning/)
-- [English](https://en.papernotes.org/ECCV2024/image_generation/enhancing_diffusion_models_with_text-encoder_reinforcement_learning/)
+- [解读](https://papernotes.org/ECCV2024/image_generation/enhancing_diffusion_models_with_text-encoder_reinforcement_learning/)
+- [note](https://en.papernotes.org/ECCV2024/image_generation/enhancing_diffusion_models_with_text-encoder_reinforcement_learning/)
+
+**Local Action-Guided Motion Diffusion Model for Text-to-Motion Generation**
+
+- [解读](https://papernotes.org/ECCV2024/image_generation/local_action-guided_motion_diffusion_model_for_text-to-motion_generation/)
+- [note](https://en.papernotes.org/ECCV2024/image_generation/local_action-guided_motion_diffusion_model_for_text-to-motion_generation/)
 
 **Source Prompt Disentangled Inversion for Boosting Image Editability with Diffusion Models**
 
-- [Chinese](https://papernotes.org/ECCV2024/image_generation/source_prompt_disentangled_inversion_for_boosting_image_editability_with_diffusi/)
-- [English](https://en.papernotes.org/ECCV2024/image_generation/source_prompt_disentangled_inversion_for_boosting_image_editability_with_diffusi/)
+- [解读](https://papernotes.org/ECCV2024/image_generation/source_prompt_disentangled_inversion_for_boosting_image_editability_with_diffusi/)
+- [note](https://en.papernotes.org/ECCV2024/image_generation/source_prompt_disentangled_inversion_for_boosting_image_editability_with_diffusi/)
+
+**Idempotent Unsupervised Representation Learning for Skeleton-Based Action Recognition**
+
+- [解读](https://papernotes.org/ECCV2024/image_generation/idempotent_unsupervised_representation_learning_for_skeleton-based_action_recogn/)
+- [note](https://en.papernotes.org/ECCV2024/image_generation/idempotent_unsupervised_representation_learning_for_skeleton-based_action_recogn/)
 
 **Latent Guard: A Safety Framework for Text-to-Image Generation**
 
-- [Chinese](https://papernotes.org/ECCV2024/image_generation/latent_guard_a_safety_framework_for_texttoimage_generation/)
-- [English](https://en.papernotes.org/ECCV2024/image_generation/latent_guard_a_safety_framework_for_texttoimage_generation/)
+- [解读](https://papernotes.org/ECCV2024/image_generation/latent_guard_a_safety_framework_for_texttoimage_generation/)
+- [note](https://en.papernotes.org/ECCV2024/image_generation/latent_guard_a_safety_framework_for_texttoimage_generation/)
+
+**MacDiff: Unified Skeleton Modeling with Masked Conditional Diffusion**
+
+- [解读](https://papernotes.org/ECCV2024/image_generation/macdiff_unified_skeleton_modeling_with_masked_conditional_diffusion/)
+- [note](https://en.papernotes.org/ECCV2024/image_generation/macdiff_unified_skeleton_modeling_with_masked_conditional_diffusion/)
+
+**Toward Tiny and High-Quality Facial Makeup with Data Amplify Learning**
+
+- [解读](https://papernotes.org/ECCV2024/image_generation/toward_tiny_and_high-quality_facial_makeup_with_data_amplify_learning/)
+- [note](https://en.papernotes.org/ECCV2024/image_generation/toward_tiny_and_high-quality_facial_makeup_with_data_amplify_learning/)
 
 **PanoFree: Tuning-Free Holistic Multi-view Image Generation with Cross-View Self-guidance**
 
-- [Chinese](https://papernotes.org/ECCV2024/image_generation/panofree_tuning-free_holistic_multi-view_image_generation_with_cross-view_self-g/)
-- [English](https://en.papernotes.org/ECCV2024/image_generation/panofree_tuning-free_holistic_multi-view_image_generation_with_cross-view_self-g/)
+- [解读](https://papernotes.org/ECCV2024/image_generation/panofree_tuning-free_holistic_multi-view_image_generation_with_cross-view_self-g/)
+- [note](https://en.papernotes.org/ECCV2024/image_generation/panofree_tuning-free_holistic_multi-view_image_generation_with_cross-view_self-g/)
 
 **Powerful and Flexible: Personalized Text-to-Image Generation via Reinforcement Learning**
 
-- [Chinese](https://papernotes.org/ECCV2024/image_generation/powerful_and_flexible_personalized_texttoimage_generation_vi/)
-- [English](https://en.papernotes.org/ECCV2024/image_generation/powerful_and_flexible_personalized_texttoimage_generation_vi/)
+- [解读](https://papernotes.org/ECCV2024/image_generation/powerful_and_flexible_personalized_texttoimage_generation_vi/)
+- [note](https://en.papernotes.org/ECCV2024/image_generation/powerful_and_flexible_personalized_texttoimage_generation_vi/)
+
+**RingID: Rethinking Tree-Ring Watermarking for Enhanced Multi-key Identification**
+
+- [解读](https://papernotes.org/ECCV2024/image_generation/ringid_rethinking_tree-ring_watermarking_for_enhanced_multi-key_identification/)
+- [note](https://en.papernotes.org/ECCV2024/image_generation/ringid_rethinking_tree-ring_watermarking_for_enhanced_multi-key_identification/)
 
 **Distilling Diffusion Models Into Conditional GANs**
 
-- [Chinese](https://papernotes.org/ECCV2024/image_generation/distilling_diffusion_models_into_conditional_gans/)
-- [English](https://en.papernotes.org/ECCV2024/image_generation/distilling_diffusion_models_into_conditional_gans/)
+- [解读](https://papernotes.org/ECCV2024/image_generation/distilling_diffusion_models_into_conditional_gans/)
+- [note](https://en.papernotes.org/ECCV2024/image_generation/distilling_diffusion_models_into_conditional_gans/)
 
 **StyleTokenizer: Defining Image Style by a Single Instance for Controlling Diffusion Models**
 
-- [Chinese](https://papernotes.org/ECCV2024/image_generation/styletokenizer_defining_image_style_by_a_single_instance_for_controlling_diffusi/)
-- [English](https://en.papernotes.org/ECCV2024/image_generation/styletokenizer_defining_image_style_by_a_single_instance_for_controlling_diffusi/)
+- [解读](https://papernotes.org/ECCV2024/image_generation/styletokenizer_defining_image_style_by_a_single_instance_for_controlling_diffusi/)
+- [note](https://en.papernotes.org/ECCV2024/image_generation/styletokenizer_defining_image_style_by_a_single_instance_for_controlling_diffusi/)
 
 **Stable Preference: Redefining Training Paradigm of Human Preference Model for Text-to-Image Synthesis**
 
-- [Chinese](https://papernotes.org/ECCV2024/image_generation/stable_preference_redefining_training_paradigm_of_human_preference_model_for_tex/)
-- [English](https://en.papernotes.org/ECCV2024/image_generation/stable_preference_redefining_training_paradigm_of_human_preference_model_for_tex/)
+- [解读](https://papernotes.org/ECCV2024/image_generation/stable_preference_redefining_training_paradigm_of_human_preference_model_for_tex/)
+- [note](https://en.papernotes.org/ECCV2024/image_generation/stable_preference_redefining_training_paradigm_of_human_preference_model_for_tex/)
 
 **NL2Contact: Natural Language Guided 3D Hand-Object Contact Modeling with Diffusion Model**
 
-- [Chinese](https://papernotes.org/ECCV2024/image_generation/nl2contact_natural_language_guided_3d_hand-object_contact_modeling_with_diffusio/)
-- [English](https://en.papernotes.org/ECCV2024/image_generation/nl2contact_natural_language_guided_3d_hand-object_contact_modeling_with_diffusio/)
+- [解读](https://papernotes.org/ECCV2024/image_generation/nl2contact_natural_language_guided_3d_hand-object_contact_modeling_with_diffusio/)
+- [note](https://en.papernotes.org/ECCV2024/image_generation/nl2contact_natural_language_guided_3d_hand-object_contact_modeling_with_diffusio/)
 
 **Diff-Tracker: Text-to-Image Diffusion Models are Unsupervised Trackers**
 
-- [Chinese](https://papernotes.org/ECCV2024/image_generation/diff-tracker_text-to-image_diffusion_models_are_unsupervised_trackers/)
-- [English](https://en.papernotes.org/ECCV2024/image_generation/diff-tracker_text-to-image_diffusion_models_are_unsupervised_trackers/)
+- [解读](https://papernotes.org/ECCV2024/image_generation/diff-tracker_text-to-image_diffusion_models_are_unsupervised_trackers/)
+- [note](https://en.papernotes.org/ECCV2024/image_generation/diff-tracker_text-to-image_diffusion_models_are_unsupervised_trackers/)
 
-**Open-Vocabulary 3D Semantic Segmentation with Text-to-Image Diffusion Models**
+**You Only Need One Step: Fast Super-Resolution with Stable Diffusion via Scale Distillation**
 
-- [Chinese](https://papernotes.org/ECCV2024/3d_vision/open-vocabulary_3d_semantic_segmentation_with_text-to-image_diffusion_models/)
-- [English](https://en.papernotes.org/ECCV2024/3d_vision/open-vocabulary_3d_semantic_segmentation_with_text-to-image_diffusion_models/)
+- [解读](https://papernotes.org/ECCV2024/image_generation/you_only_need_one_step_fast_super-resolution_with_stable_diffusion_via_scale_dis/)
+- [note](https://en.papernotes.org/ECCV2024/image_generation/you_only_need_one_step_fast_super-resolution_with_stable_diffusion_via_scale_dis/)
+
+**Controlling the World by Sleight of Hand**
+
+- [解读](https://papernotes.org/ECCV2024/image_generation/controlling_the_world_by_sleight_of_hand/)
+- [note](https://en.papernotes.org/ECCV2024/image_generation/controlling_the_world_by_sleight_of_hand/)
+
+**Probabilistic Weather Forecasting with Deterministic Guidance-Based Diffusion Model**
+
+- [解读](https://papernotes.org/ECCV2024/image_generation/probabilistic_weather_forecasting_with_deterministic_guidance-based_diffusion_mo/)
+- [note](https://en.papernotes.org/ECCV2024/image_generation/probabilistic_weather_forecasting_with_deterministic_guidance-based_diffusion_mo/)
+
+**DreamDiffusion: High-Quality EEG-to-Image Generation with Temporal Masked Signal Modeling and CLIP Alignment**
+
+- [解读](https://papernotes.org/ECCV2024/image_generation/dreamdiffusion_high-quality_eeg-to-image_generation_with_temporal_masked_signal_/)
+- [note](https://en.papernotes.org/ECCV2024/image_generation/dreamdiffusion_high-quality_eeg-to-image_generation_with_temporal_masked_signal_/)
 
 **UDiffText: A Unified Framework for High-Quality Text Synthesis in Arbitrary Images via Character-Aware Diffusion Models**
 
-- [Chinese](https://papernotes.org/ECCV2024/image_generation/udifftext_a_unified_framework_for_high-quality_text_synthesis_in_arbitrary_image/)
-- [English](https://en.papernotes.org/ECCV2024/image_generation/udifftext_a_unified_framework_for_high-quality_text_synthesis_in_arbitrary_image/)
+- [解读](https://papernotes.org/ECCV2024/image_generation/udifftext_a_unified_framework_for_high-quality_text_synthesis_in_arbitrary_image/)
+- [note](https://en.papernotes.org/ECCV2024/image_generation/udifftext_a_unified_framework_for_high-quality_text_synthesis_in_arbitrary_image/)
 
 <p align="right"><a href="#top">⬆ Back to top</a></p>
 
@@ -1416,547 +753,383 @@
 
 <a id="human_understanding"></a>
 
-## 🧑 Human Understanding · `human_understanding` · 52 papers
+## 🧑 Human Understanding · `human_understanding` · 70 papers
 
 **Generalizable Facial Expression Recognition**
 
 - Paper: <https://arxiv.org/abs/2408.10614v1>
 - Code: <https://github.com/zyh-uaiaaaa/Generalizable-FER>
-- [Chinese](https://papernotes.org/ECCV2024/human_understanding/generalizable_facial_expression_recognition/)
-- [English](https://en.papernotes.org/ECCV2024/human_understanding/generalizable_facial_expression_recognition/)
+- [解读](https://papernotes.org/ECCV2024/human_understanding/generalizable_facial_expression_recognition/)
+- [note](https://en.papernotes.org/ECCV2024/human_understanding/generalizable_facial_expression_recognition/)
+
+**CanonicalFusion: Generating Drivable 3D Human Avatars from Multiple Images**
+
+- Paper: <https://arxiv.org/abs/2407.04345v2>
+- Code: <https://github.com/jsshin98/CanonicalFusion>
+- [解读](https://papernotes.org/ECCV2024/human_understanding/canonicalfusion_generating_drivable_3d_human_avatars_from_multiple_images/)
+- [note](https://en.papernotes.org/ECCV2024/human_understanding/canonicalfusion_generating_drivable_3d_human_avatars_from_multiple_images/)
 
 **ScanTalk: 3D Talking Heads from Unregistered Scans**
 
 - Paper: <https://arxiv.org/abs/2403.10942v3>
 - Code: <https://github.com/miccunifi/ScanTalk>
-- [Chinese](https://papernotes.org/ECCV2024/human_understanding/scantalk_3d_talking_heads_from_unregistered_scans/)
-- [English](https://en.papernotes.org/ECCV2024/human_understanding/scantalk_3d_talking_heads_from_unregistered_scans/)
+- [解读](https://papernotes.org/ECCV2024/human_understanding/scantalk_3d_talking_heads_from_unregistered_scans/)
+- [note](https://en.papernotes.org/ECCV2024/human_understanding/scantalk_3d_talking_heads_from_unregistered_scans/)
+
+**Adaptive High-Frequency Transformer for Diverse Wildlife Re-Identification**
+
+- Paper: <https://arxiv.org/abs/2410.06977>
+- [解读](https://papernotes.org/ECCV2024/human_understanding/adaptive_highfrequency_transformer_for_diverse_wildlife_reid/)
+- [note](https://en.papernotes.org/ECCV2024/human_understanding/adaptive_highfrequency_transformer_for_diverse_wildlife_reid/)
 
 **HUMOS: Human Motion Model Conditioned on Body Shape**
 
 - Paper: <https://arxiv.org/abs/2409.03944v2>
 - Project: <https://CarstenEpic.github.io/humos/>
-- [Chinese](https://papernotes.org/ECCV2024/human_understanding/humos_human_motion_model_conditioned_on_body_shape/)
-- [English](https://en.papernotes.org/ECCV2024/human_understanding/humos_human_motion_model_conditioned_on_body_shape/)
+- [解读](https://papernotes.org/ECCV2024/human_understanding/humos_human_motion_model_conditioned_on_body_shape/)
+- [note](https://en.papernotes.org/ECCV2024/human_understanding/humos_human_motion_model_conditioned_on_body_shape/)
 
 **ADen: Adaptive Density Representations for Sparse-view Camera Pose Estimation**
 
 - Paper: <https://arxiv.org/abs/2408.09042>
-- [Chinese](https://papernotes.org/ECCV2024/human_understanding/aden_adaptive_density_representations_for_sparseview_camera/)
-- [English](https://en.papernotes.org/ECCV2024/human_understanding/aden_adaptive_density_representations_for_sparseview_camera/)
+- [解读](https://papernotes.org/ECCV2024/human_understanding/aden_adaptive_density_representations_for_sparseview_camera/)
+- [note](https://en.papernotes.org/ECCV2024/human_understanding/aden_adaptive_density_representations_for_sparseview_camera/)
 
 **GazeXplain: Learning to Predict Natural Language Explanations of Visual Scanpaths**
 
 - Paper: <https://arxiv.org/abs/2408.02788v1>
-- [Chinese](https://papernotes.org/ECCV2024/human_understanding/gazexplain_learning_to_predict_natural_language_explanations_of_visual_scanpaths/)
-- [English](https://en.papernotes.org/ECCV2024/human_understanding/gazexplain_learning_to_predict_natural_language_explanations_of_visual_scanpaths/)
+- [解读](https://papernotes.org/ECCV2024/human_understanding/gazexplain_learning_to_predict_natural_language_explanations_of_visual_scanpaths/)
+- [note](https://en.papernotes.org/ECCV2024/human_understanding/gazexplain_learning_to_predict_natural_language_explanations_of_visual_scanpaths/)
 
 **MIGS: Multi-Identity Gaussian Splatting via Tensor Decomposition**
 
 - Paper: <https://arxiv.org/abs/2407.07284v2>
-- [Chinese](https://papernotes.org/ECCV2024/human_understanding/migs_multi-identity_gaussian_splatting_via_tensor_decomposition/)
-- [English](https://en.papernotes.org/ECCV2024/human_understanding/migs_multi-identity_gaussian_splatting_via_tensor_decomposition/)
+- [解读](https://papernotes.org/ECCV2024/human_understanding/migs_multi-identity_gaussian_splatting_via_tensor_decomposition/)
+- [note](https://en.papernotes.org/ECCV2024/human_understanding/migs_multi-identity_gaussian_splatting_via_tensor_decomposition/)
+
+**AdaDistill: Adaptive Knowledge Distillation for Deep Face Recognition**
+
+- Paper: <https://arxiv.org/abs/2407.01332>
+- [解读](https://papernotes.org/ECCV2024/human_understanding/adadistill_adaptive_knowledge_distillation_for_deep_face_rec/)
+- [note](https://en.papernotes.org/ECCV2024/human_understanding/adadistill_adaptive_knowledge_distillation_for_deep_face_rec/)
 
 **How Video Meetings Change Your Expression**
 
 - Paper: <https://arxiv.org/abs/2406.00955v1>
-- [Chinese](https://papernotes.org/ECCV2024/human_understanding/how_video_meetings_change_your_expression/)
-- [English](https://en.papernotes.org/ECCV2024/human_understanding/how_video_meetings_change_your_expression/)
+- [解读](https://papernotes.org/ECCV2024/human_understanding/how_video_meetings_change_your_expression/)
+- [note](https://en.papernotes.org/ECCV2024/human_understanding/how_video_meetings_change_your_expression/)
 
 **TELA: Text to Layer-Wise 3D Clothed Human Generation**
 
 - Paper: <https://arxiv.org/abs/2404.16748v1>
-- [Chinese](https://papernotes.org/ECCV2024/human_understanding/tela_text_to_layer-wise_3d_clothed_human_generation/)
-- [English](https://en.papernotes.org/ECCV2024/human_understanding/tela_text_to_layer-wise_3d_clothed_human_generation/)
+- [解读](https://papernotes.org/ECCV2024/human_understanding/tela_text_to_layer-wise_3d_clothed_human_generation/)
+- [note](https://en.papernotes.org/ECCV2024/human_understanding/tela_text_to_layer-wise_3d_clothed_human_generation/)
+
+**TalkingGaussian: Structure-Persistent 3D Talking Head Synthesis via Gaussian Splatting**
+
+- Paper: <https://arxiv.org/abs/2404.15264v2>
+- [解读](https://papernotes.org/ECCV2024/human_understanding/talkinggaussian_structure-persistent_3d_talking_head_synthesis_via_gaussian_spla/)
+- [note](https://en.papernotes.org/ECCV2024/human_understanding/talkinggaussian_structure-persistent_3d_talking_head_synthesis_via_gaussian_spla/)
+
+**EDTalk: Efficient Disentanglement for Emotional Talking Head Synthesis**
+
+- Paper: <https://arxiv.org/abs/2404.01647>
+- [解读](https://papernotes.org/ECCV2024/human_understanding/edtalk_efficient_disentanglement_for_emotional_talking_head_synthesis/)
+- [note](https://en.papernotes.org/ECCV2024/human_understanding/edtalk_efficient_disentanglement_for_emotional_talking_head_synthesis/)
+
+**WordRobe: Text-Guided Generation of Textured 3D Garments**
+
+- Paper: <https://arxiv.org/abs/2403.17541v2>
+- [解读](https://papernotes.org/ECCV2024/human_understanding/wordrobe_text-guided_generation_of_textured_3d_garments/)
+- [note](https://en.papernotes.org/ECCV2024/human_understanding/wordrobe_text-guided_generation_of_textured_3d_garments/)
+
+**Diffusion Model Is a Good Pose Estimator from 3D RF-Vision**
+
+- Paper: <https://arxiv.org/abs/2403.16198v2>
+- [解读](https://papernotes.org/ECCV2024/human_understanding/diffusion_model_is_a_good_pose_estimator_from_3d_rf-vision/)
+- [note](https://en.papernotes.org/ECCV2024/human_understanding/diffusion_model_is_a_good_pose_estimator_from_3d_rf-vision/)
 
 **CoMo: Controllable Motion Generation Through Language Guided Pose Code Editing**
 
 - Paper: <https://arxiv.org/abs/2403.13900v2>
-- [Chinese](https://papernotes.org/ECCV2024/human_understanding/como_controllable_motion_generation_through_language_guided_pose_code_editing/)
-- [English](https://en.papernotes.org/ECCV2024/human_understanding/como_controllable_motion_generation_through_language_guided_pose_code_editing/)
+- [解读](https://papernotes.org/ECCV2024/human_understanding/como_controllable_motion_generation_through_language_guided_pose_code_editing/)
+- [note](https://en.papernotes.org/ECCV2024/human_understanding/como_controllable_motion_generation_through_language_guided_pose_code_editing/)
 
 **Wear-Any-Way: Manipulable Virtual Try-on via Sparse Correspondence Alignment**
 
 - Paper: <https://arxiv.org/abs/2403.12965v1>
-- [Chinese](https://papernotes.org/ECCV2024/human_understanding/wear-any-way_manipulable_virtual_try-on_via_sparse_correspondence_alignment/)
-- [English](https://en.papernotes.org/ECCV2024/human_understanding/wear-any-way_manipulable_virtual_try-on_via_sparse_correspondence_alignment/)
+- [解读](https://papernotes.org/ECCV2024/human_understanding/wear-any-way_manipulable_virtual_try-on_via_sparse_correspondence_alignment/)
+- [note](https://en.papernotes.org/ECCV2024/human_understanding/wear-any-way_manipulable_virtual_try-on_via_sparse_correspondence_alignment/)
+
+**SemanticHuman-HD: High-Resolution Semantic Disentangled 3D Human Generation**
+
+- Paper: <https://arxiv.org/abs/2403.10166v1>
+- [解读](https://papernotes.org/ECCV2024/human_understanding/semantichuman-hd_high-resolution_semantic_disentangled_3d_human_generation/)
+- [note](https://en.papernotes.org/ECCV2024/human_understanding/semantichuman-hd_high-resolution_semantic_disentangled_3d_human_generation/)
+
+**Multi-HMR: Multi-person Whole-Body Human Mesh Recovery in a Single Shot**
+
+- Paper: <https://arxiv.org/abs/2402.14654v2>
+- [解读](https://papernotes.org/ECCV2024/human_understanding/multi-hmr_multi-person_whole-body_human_mesh_recovery_in_a_single_shot/)
+- [note](https://en.papernotes.org/ECCV2024/human_understanding/multi-hmr_multi-person_whole-body_human_mesh_recovery_in_a_single_shot/)
 
 **A Simple Baseline for Spoken Language to Sign Language Translation with 3D Avatars**
 
 - Paper: <https://arxiv.org/abs/2401.04730>
-- [Chinese](https://papernotes.org/ECCV2024/human_understanding/a_simple_baseline_for_spoken_language_to_sign_language_trans/)
-- [English](https://en.papernotes.org/ECCV2024/human_understanding/a_simple_baseline_for_spoken_language_to_sign_language_trans/)
+- [解读](https://papernotes.org/ECCV2024/human_understanding/a_simple_baseline_for_spoken_language_to_sign_language_trans/)
+- [note](https://en.papernotes.org/ECCV2024/human_understanding/a_simple_baseline_for_spoken_language_to_sign_language_trans/)
 
 **3D Hand Pose Estimation in Everyday Egocentric Images**
 
 - Paper: <https://arxiv.org/abs/2312.06583>
-- [Chinese](https://papernotes.org/ECCV2024/human_understanding/3d_hand_pose_estimation_in_everyday_egocentric_images/)
-- [English](https://en.papernotes.org/ECCV2024/human_understanding/3d_hand_pose_estimation_in_everyday_egocentric_images/)
+- [解读](https://papernotes.org/ECCV2024/human_understanding/3d_hand_pose_estimation_in_everyday_egocentric_images/)
+- [note](https://en.papernotes.org/ECCV2024/human_understanding/3d_hand_pose_estimation_in_everyday_egocentric_images/)
+
+**HeadGaS: Real-Time Animatable Head Avatars via 3D Gaussian Splatting**
+
+- Paper: <https://arxiv.org/abs/2312.02902v2>
+- [解读](https://papernotes.org/ECCV2024/human_understanding/headgas_real-time_animatable_head_avatars_via_3d_gaussian_splatting/)
+- [note](https://en.papernotes.org/ECCV2024/human_understanding/headgas_real-time_animatable_head_avatars_via_3d_gaussian_splatting/)
+
+**Learning to Generate Conditional Tri-Plane for 3D-Aware Expression Controllable Portrait Animation**
+
+- [解读](https://papernotes.org/ECCV2024/human_understanding/learning_to_generate_conditional_tri-plane_for_3d-aware_expression_controllable_/)
+- [note](https://en.papernotes.org/ECCV2024/human_understanding/learning_to_generate_conditional_tri-plane_for_3d-aware_expression_controllable_/)
+
+**Motion Mamba: Efficient and Long Sequence Motion Generation**
+
+- [解读](https://papernotes.org/ECCV2024/human_understanding/motion_mamba_efficient_and_long_sequence_motion_generation/)
+- [note](https://en.papernotes.org/ECCV2024/human_understanding/motion_mamba_efficient_and_long_sequence_motion_generation/)
 
 **MANIKIN: Biomechanically Accurate Neural Inverse Kinematics for Human Motion Estimation**
 
-- [Chinese](https://papernotes.org/ECCV2024/human_understanding/manikin_biomechanically_accurate_neural_inverse_kinematics_for_human_motion_esti/)
-- [English](https://en.papernotes.org/ECCV2024/human_understanding/manikin_biomechanically_accurate_neural_inverse_kinematics_for_human_motion_esti/)
+- [解读](https://papernotes.org/ECCV2024/human_understanding/manikin_biomechanically_accurate_neural_inverse_kinematics_for_human_motion_esti/)
+- [note](https://en.papernotes.org/ECCV2024/human_understanding/manikin_biomechanically_accurate_neural_inverse_kinematics_for_human_motion_esti/)
 
-**EgoPoser: Robust Real-Time Egocentric Pose Estimation from Sparse and Intermittent Observations Everywhere**
+**Alignist: CAD-Informed Orientation Distribution Estimation by Fusing Shape and Correspondences**
 
-- [Chinese](https://papernotes.org/ECCV2024/video_understanding/egoposer_robust_real-time_egocentric_pose_estimation_from_sparse_and_intermitten/)
-- [English](https://en.papernotes.org/ECCV2024/video_understanding/egoposer_robust_real-time_egocentric_pose_estimation_from_sparse_and_intermitten/)
+- [解读](https://papernotes.org/ECCV2024/human_understanding/alignist_cad-informed_orientation_distribution_estimation_by_fusing_shape_and_co/)
+- [note](https://en.papernotes.org/ECCV2024/human_understanding/alignist_cad-informed_orientation_distribution_estimation_by_fusing_shape_and_co/)
+
+**Sapiens: Foundation for Human Vision Models**
+
+- [解读](https://papernotes.org/ECCV2024/human_understanding/sapiens_foundation_for_human_vision_models/)
+- [note](https://en.papernotes.org/ECCV2024/human_understanding/sapiens_foundation_for_human_vision_models/)
+
+**Spectral Subsurface Scattering for Material Classification**
+
+- [解读](https://papernotes.org/ECCV2024/human_understanding/spectral_subsurface_scattering_for_material_classification/)
+- [note](https://en.papernotes.org/ECCV2024/human_understanding/spectral_subsurface_scattering_for_material_classification/)
 
 **SignAvatars: A Large-Scale 3D Sign Language Holistic Motion Dataset and Benchmark**
 
-- [Chinese](https://papernotes.org/ECCV2024/3d_vision/signavatars_a_large-scale_3d_sign_language_holistic_motion_dataset_and_benchmark/)
-- [English](https://en.papernotes.org/ECCV2024/3d_vision/signavatars_a_large-scale_3d_sign_language_holistic_motion_dataset_and_benchmark/)
-
-**EvSign: Sign Language Recognition and Translation with Streaming Events**
-
-- [Chinese](https://papernotes.org/ECCV2024/llm_evaluation/evsign_sign_language_recognition_and_translation_with_streaming_events/)
-- [English](https://en.papernotes.org/ECCV2024/llm_evaluation/evsign_sign_language_recognition_and_translation_with_streaming_events/)
+- [解读](https://papernotes.org/ECCV2024/human_understanding/signavatars_a_large-scale_3d_sign_language_holistic_motion_dataset_and_benchmark/)
+- [note](https://en.papernotes.org/ECCV2024/human_understanding/signavatars_a_large-scale_3d_sign_language_holistic_motion_dataset_and_benchmark/)
 
 **TF-FAS: Twofold-Element Fine-Grained Semantic Guidance for Generalizable Face Anti-spoofing**
 
-- [Chinese](https://papernotes.org/ECCV2024/human_understanding/tf-fas_twofold-element_fine-grained_semantic_guidance_for_generalizable_face_ant/)
-- [English](https://en.papernotes.org/ECCV2024/human_understanding/tf-fas_twofold-element_fine-grained_semantic_guidance_for_generalizable_face_ant/)
+- [解读](https://papernotes.org/ECCV2024/human_understanding/tf-fas_twofold-element_fine-grained_semantic_guidance_for_generalizable_face_ant/)
+- [note](https://en.papernotes.org/ECCV2024/human_understanding/tf-fas_twofold-element_fine-grained_semantic_guidance_for_generalizable_face_ant/)
 
 **FreeMotion: A Unified Framework for Number-Free Text-to-Motion Synthesis**
 
-- [Chinese](https://papernotes.org/ECCV2024/human_understanding/freemotion_a_unified_framework_for_number-free_text-to-motion_synthesis/)
-- [English](https://en.papernotes.org/ECCV2024/human_understanding/freemotion_a_unified_framework_for_number-free_text-to-motion_synthesis/)
+- [解读](https://papernotes.org/ECCV2024/human_understanding/freemotion_a_unified_framework_for_number-free_text-to-motion_synthesis/)
+- [note](https://en.papernotes.org/ECCV2024/human_understanding/freemotion_a_unified_framework_for_number-free_text-to-motion_synthesis/)
 
 **Bridging the Gap Between Human Motion and Action Semantics via Kinematic Phrases**
 
-- [Chinese](https://papernotes.org/ECCV2024/human_understanding/bridging_the_gap_between_human_motion_and_action_semantics_via_kinematic_phrases/)
-- [English](https://en.papernotes.org/ECCV2024/human_understanding/bridging_the_gap_between_human_motion_and_action_semantics_via_kinematic_phrases/)
+- [解读](https://papernotes.org/ECCV2024/human_understanding/bridging_the_gap_between_human_motion_and_action_semantics_via_kinematic_phrases/)
+- [note](https://en.papernotes.org/ECCV2024/human_understanding/bridging_the_gap_between_human_motion_and_action_semantics_via_kinematic_phrases/)
 
 **ReLoo: Reconstructing Humans Dressed in Loose Garments from Monocular Video in the Wild**
 
-- [Chinese](https://papernotes.org/ECCV2024/human_understanding/reloo_reconstructing_humans_dressed_in_loose_garments_from_monocular_video_in_th/)
-- [English](https://en.papernotes.org/ECCV2024/human_understanding/reloo_reconstructing_humans_dressed_in_loose_garments_from_monocular_video_in_th/)
+- [解读](https://papernotes.org/ECCV2024/human_understanding/reloo_reconstructing_humans_dressed_in_loose_garments_from_monocular_video_in_th/)
+- [note](https://en.papernotes.org/ECCV2024/human_understanding/reloo_reconstructing_humans_dressed_in_loose_garments_from_monocular_video_in_th/)
 
 **Modeling and Driving Human Body Soundfields Through Acoustic Primitives**
 
-- [Chinese](https://papernotes.org/ECCV2024/human_understanding/modeling_and_driving_human_body_soundfields_through_acoustic_primitives/)
-- [English](https://en.papernotes.org/ECCV2024/human_understanding/modeling_and_driving_human_body_soundfields_through_acoustic_primitives/)
+- [解读](https://papernotes.org/ECCV2024/human_understanding/modeling_and_driving_human_body_soundfields_through_acoustic_primitives/)
+- [note](https://en.papernotes.org/ECCV2024/human_understanding/modeling_and_driving_human_body_soundfields_through_acoustic_primitives/)
+
+**S3D-NeRF: Single-Shot Speech-Driven Neural Radiance Field for High Fidelity Talking Head Synthesis**
+
+- [解读](https://papernotes.org/ECCV2024/human_understanding/s3d-nerf_single-shot_speech-driven_neural_radiance_field_for_high_fidelity_talki/)
+- [note](https://en.papernotes.org/ECCV2024/human_understanding/s3d-nerf_single-shot_speech-driven_neural_radiance_field_for_high_fidelity_talki/)
 
 **U-COPE: Taking a Further Step to Universal 9D Category-Level Object Pose Estimation**
 
-- [Chinese](https://papernotes.org/ECCV2024/human_understanding/u-cope_taking_a_further_step_to_universal_9d_category-level_object_pose_estimati/)
-- [English](https://en.papernotes.org/ECCV2024/human_understanding/u-cope_taking_a_further_step_to_universal_9d_category-level_object_pose_estimati/)
+- [解读](https://papernotes.org/ECCV2024/human_understanding/u-cope_taking_a_further_step_to_universal_9d_category-level_object_pose_estimati/)
+- [note](https://en.papernotes.org/ECCV2024/human_understanding/u-cope_taking_a_further_step_to_universal_9d_category-level_object_pose_estimati/)
 
-**Bridging the Gap: Studio-Like Avatar Creation from a Monocular Phone Capture**
+**TRAM: Global Trajectory and Motion of 3D Humans from in-the-Wild Videos**
 
-- [Chinese](https://papernotes.org/ECCV2024/image_generation/bridging_the_gap_studio-like_avatar_creation_from_a_monocular_phone_capture/)
-- [English](https://en.papernotes.org/ECCV2024/image_generation/bridging_the_gap_studio-like_avatar_creation_from_a_monocular_phone_capture/)
+- [解读](https://papernotes.org/ECCV2024/human_understanding/tram_global_trajectory_and_motion_of_3d_humans_from_in-the-wild_videos/)
+- [note](https://en.papernotes.org/ECCV2024/human_understanding/tram_global_trajectory_and_motion_of_3d_humans_from_in-the-wild_videos/)
 
 **Occlusion Handling in 3D Human Pose Estimation with Perturbed Positional Encoding**
 
-- [Chinese](https://papernotes.org/ECCV2024/human_understanding/occlusion_handling_in_3d_human_pose_estimation_with_perturbed_positional_encodin/)
-- [English](https://en.papernotes.org/ECCV2024/human_understanding/occlusion_handling_in_3d_human_pose_estimation_with_perturbed_positional_encodin/)
-
-**Avatar Fingerprinting for Authorized Use of Synthetic Talking-Head Videos**
-
-- [Chinese](https://papernotes.org/ECCV2024/human_understanding/avatar_fingerprinting_for_authorized_use_of_synthetic_talking-head_videos/)
-- [English](https://en.papernotes.org/ECCV2024/human_understanding/avatar_fingerprinting_for_authorized_use_of_synthetic_talking-head_videos/)
-
-**Event-Based Head Pose Estimation: Benchmark and Method**
-
-- [Chinese](https://papernotes.org/ECCV2024/human_understanding/event-based_head_pose_estimation_benchmark_and_method/)
-- [English](https://en.papernotes.org/ECCV2024/human_understanding/event-based_head_pose_estimation_benchmark_and_method/)
-
-**UPose3D: Uncertainty-Aware 3D Human Pose Estimation with Cross-view and Temporal Cues**
-
-- [Chinese](https://papernotes.org/ECCV2024/human_understanding/upose3d_uncertainty-aware_3d_human_pose_estimation_with_cross-view_and_temporal_/)
-- [English](https://en.papernotes.org/ECCV2024/human_understanding/upose3d_uncertainty-aware_3d_human_pose_estimation_with_cross-view_and_temporal_/)
-
-**PoseSOR: Human Pose Can Guide Our Attention**
-
-- [Chinese](https://papernotes.org/ECCV2024/human_understanding/posesor_human_pose_can_guide_our_attention/)
-- [English](https://en.papernotes.org/ECCV2024/human_understanding/posesor_human_pose_can_guide_our_attention/)
-
-**Facial Affective Behavior Analysis with Instruction Tuning**
-
-- [Chinese](https://papernotes.org/ECCV2024/human_understanding/facial_affective_behavior_analysis_with_instruction_tuning/)
-- [English](https://en.papernotes.org/ECCV2024/human_understanding/facial_affective_behavior_analysis_with_instruction_tuning/)
-
-**Multi-memory Matching for Unsupervised Visible-Infrared Person Re-identification**
-
-- [Chinese](https://papernotes.org/ECCV2024/human_understanding/multi-memory_matching_for_unsupervised_visible-infrared_person_re-identification/)
-- [English](https://en.papernotes.org/ECCV2024/human_understanding/multi-memory_matching_for_unsupervised_visible-infrared_person_re-identification/)
-
-**WorldPose: A World Cup Dataset for Global 3D Human Pose Estimation**
-
-- [Chinese](https://papernotes.org/ECCV2024/human_understanding/worldpose_a_world_cup_dataset_for_global_3d_human_pose_estimation/)
-- [English](https://en.papernotes.org/ECCV2024/human_understanding/worldpose_a_world_cup_dataset_for_global_3d_human_pose_estimation/)
-
-**RePOSE: 3D Human Pose Estimation via Spatio-Temporal Depth Relational Consistency**
-
-- [Chinese](https://papernotes.org/ECCV2024/human_understanding/repose_3d_human_pose_estimation_via_spatio-temporal_depth_relational_consistency/)
-- [English](https://en.papernotes.org/ECCV2024/human_understanding/repose_3d_human_pose_estimation_via_spatio-temporal_depth_relational_consistency/)
-
-**Audio-Driven Talking Face Generation with Stabilized Synchronization Loss**
-
-- [Chinese](https://papernotes.org/ECCV2024/human_understanding/audio-driven_talking_face_generation_with_stabilized_synchronization_loss/)
-- [English](https://en.papernotes.org/ECCV2024/human_understanding/audio-driven_talking_face_generation_with_stabilized_synchronization_loss/)
-
-**3DGazeNet: Generalizing 3D Gaze Estimation with Weak-Supervision from Synthetic Views**
-
-- [Chinese](https://papernotes.org/ECCV2024/human_understanding/3dgazenet_generalizing_3d_gaze_estimation_with_weak-supervision_from_synthetic_v/)
-- [English](https://en.papernotes.org/ECCV2024/human_understanding/3dgazenet_generalizing_3d_gaze_estimation_with_weak-supervision_from_synthetic_v/)
-
-**Learning Semantic Latent Directions for Accurate and Controllable Human Motion Prediction**
-
-- [Chinese](https://papernotes.org/ECCV2024/image_generation/learning_semantic_latent_directions_for_accurate_and_controllable_human_motion_p/)
-- [English](https://en.papernotes.org/ECCV2024/image_generation/learning_semantic_latent_directions_for_accurate_and_controllable_human_motion_p/)
-
-**Towards Unified Representation of Invariant-Specific Features in Missing Modality Face Anti-spoofing**
-
-- [Chinese](https://papernotes.org/ECCV2024/human_understanding/towards_unified_representation_of_invariant-specific_features_in_missing_modalit/)
-- [English](https://en.papernotes.org/ECCV2024/human_understanding/towards_unified_representation_of_invariant-specific_features_in_missing_modalit/)
-
-**De-confounded Gaze Estimation**
-
-- [Chinese](https://papernotes.org/ECCV2024/human_understanding/de-confounded_gaze_estimation/)
-- [English](https://en.papernotes.org/ECCV2024/human_understanding/de-confounded_gaze_estimation/)
-
-**SCAPE: A Simple and Strong Category-Agnostic Pose Estimator**
-
-- [Chinese](https://papernotes.org/ECCV2024/human_understanding/scape_a_simple_and_strong_category-agnostic_pose_estimator/)
-- [English](https://en.papernotes.org/ECCV2024/human_understanding/scape_a_simple_and_strong_category-agnostic_pose_estimator/)
-
-**Benchmarks and Challenges in Pose Estimation for Egocentric Hand Interactions with Objects**
-
-- [Chinese](https://papernotes.org/ECCV2024/video_understanding/benchmarks_and_challenges_in_pose_estimation_for_egocentric_hand_interactions_wi/)
-- [English](https://en.papernotes.org/ECCV2024/video_understanding/benchmarks_and_challenges_in_pose_estimation_for_egocentric_hand_interactions_wi/)
-
-**Local Action-Guided Motion Diffusion Model for Text-to-Motion Generation**
-
-- [Chinese](https://papernotes.org/ECCV2024/image_generation/local_action-guided_motion_diffusion_model_for_text-to-motion_generation/)
-- [English](https://en.papernotes.org/ECCV2024/image_generation/local_action-guided_motion_diffusion_model_for_text-to-motion_generation/)
-
-**LaPose: Laplacian Mixture Shape Modeling for RGB-Based Category-Level Object Pose Estimation**
-
-- [Chinese](https://papernotes.org/ECCV2024/human_understanding/lapose_laplacian_mixture_shape_modeling_for_rgb-based_category-level_object_pose/)
-- [English](https://en.papernotes.org/ECCV2024/human_understanding/lapose_laplacian_mixture_shape_modeling_for_rgb-based_category-level_object_pose/)
-
-**FoundPose: Unseen Object Pose Estimation with Foundation Features**
-
-- [Chinese](https://papernotes.org/ECCV2024/human_understanding/foundpose_unseen_object_pose_estimation_with_foundation_features/)
-- [English](https://en.papernotes.org/ECCV2024/human_understanding/foundpose_unseen_object_pose_estimation_with_foundation_features/)
-
-**3DSA: Multi-view 3D Human Pose Estimation With 3D Space Attention Mechanisms**
-
-- [Chinese](https://papernotes.org/ECCV2024/human_understanding/3dsa_multi-view_3d_human_pose_estimation_with_3d_space_attention_mechanisms/)
-- [English](https://en.papernotes.org/ECCV2024/human_understanding/3dsa_multi-view_3d_human_pose_estimation_with_3d_space_attention_mechanisms/)
-
-**Toward Tiny and High-Quality Facial Makeup with Data Amplify Learning**
-
-- [Chinese](https://papernotes.org/ECCV2024/image_generation/toward_tiny_and_high-quality_facial_makeup_with_data_amplify_learning/)
-- [English](https://en.papernotes.org/ECCV2024/image_generation/toward_tiny_and_high-quality_facial_makeup_with_data_amplify_learning/)
-
-**Plan, Posture and Go: Towards Open-Vocabulary Text-to-Motion Generation**
-
-- [Chinese](https://papernotes.org/ECCV2024/llm_pretraining/plan_posture_and_go_towards_open-vocabulary_text-to-motion_generation/)
-- [English](https://en.papernotes.org/ECCV2024/llm_pretraining/plan_posture_and_go_towards_open-vocabulary_text-to-motion_generation/)
-
-**GS-Pose: Category-Level Object Pose Estimation via Geometric and Semantic Correspondence**
-
-- [Chinese](https://papernotes.org/ECCV2024/human_understanding/gs-pose_category-level_object_pose_estimation_via_geometric_and_semantic_corresp/)
-- [English](https://en.papernotes.org/ECCV2024/human_understanding/gs-pose_category-level_object_pose_estimation_via_geometric_and_semantic_corresp/)
-
-**Gaze Target Detection Based on Head-Local-Global Coordination**
-
-- [Chinese](https://papernotes.org/ECCV2024/human_understanding/gaze_target_detection_based_on_head-local-global_coordination/)
-- [English](https://en.papernotes.org/ECCV2024/human_understanding/gaze_target_detection_based_on_head-local-global_coordination/)
-
-**Cross-Platform Video Person ReID: A New Benchmark Dataset and Adaptation Approach**
-
-- [Chinese](https://papernotes.org/ECCV2024/remote_sensing/cross-platform_video_person_reid_a_new_benchmark_dataset_and_adaptation_approach/)
-- [English](https://en.papernotes.org/ECCV2024/remote_sensing/cross-platform_video_person_reid_a_new_benchmark_dataset_and_adaptation_approach/)
-
-**LiveHPS++: Robust and Coherent Motion Capture in Dynamic Free Environment**
-
-- [Chinese](https://papernotes.org/ECCV2024/autonomous_driving/livehps_robust_and_coherent_motion_capture_in_dynamic_free_environment/)
-- [English](https://en.papernotes.org/ECCV2024/autonomous_driving/livehps_robust_and_coherent_motion_capture_in_dynamic_free_environment/)
-
-**Human Motion Forecasting in Dynamic Domain Shifts: A Homeostatic Continual Test-Time Adaptation Framework**
-
-- [Chinese](https://papernotes.org/ECCV2024/human_understanding/human_motion_forecasting_in_dynamic_domain_shifts_a_homeostatic_continual_test-t/)
-- [English](https://en.papernotes.org/ECCV2024/human_understanding/human_motion_forecasting_in_dynamic_domain_shifts_a_homeostatic_continual_test-t/)
-
-**Cut Out the Middleman: Revisiting Pose-Based Gait Recognition**
-
-- [Chinese](https://papernotes.org/ECCV2024/human_understanding/cut_out_the_middleman_revisiting_pose-based_gait_recognition/)
-- [English](https://en.papernotes.org/ECCV2024/human_understanding/cut_out_the_middleman_revisiting_pose-based_gait_recognition/)
-
-**HPE-Li: WiFi-Enabled Lightweight Dual Selective Kernel Convolution for Human Pose Estimation**
-
-- [Chinese](https://papernotes.org/ECCV2024/human_understanding/hpe-li_wifi-enabled_lightweight_dual_selective_kernel_convolution_for_human_pose/)
-- [English](https://en.papernotes.org/ECCV2024/human_understanding/hpe-li_wifi-enabled_lightweight_dual_selective_kernel_convolution_for_human_pose/)
-
-<p align="right"><a href="#top">⬆ Back to top</a></p>
-
----
-
-<a id="multimodal_vlm"></a>
-
-## 🧩 Multimodal VLM · `multimodal_vlm` · 47 papers
-
-**Robust Calibration of Large Vision-Language Adapters**
-
-- Paper: <https://arxiv.org/abs/2407.13588v1>
-- Code: <https://github.com/Bala93/CLIPCalib>
-- [Chinese](https://papernotes.org/ECCV2024/multimodal_vlm/robust_calibration_of_large_vision-language_adapters/)
-- [English](https://en.papernotes.org/ECCV2024/multimodal_vlm/robust_calibration_of_large_vision-language_adapters/)
-
-**Elysium: Exploring Object-Level Perception in Videos via MLLM**
-
-- Paper: <https://arxiv.org/abs/2403.16558v2>
-- Code: <https://github.com/Hon-Wong/Elysium>
-- [Chinese](https://papernotes.org/ECCV2024/multimodal_vlm/elysium_exploring_object-level_perception_in_videos_via_mllm/)
-- [English](https://en.papernotes.org/ECCV2024/multimodal_vlm/elysium_exploring_object-level_perception_in_videos_via_mllm/)
-
-**AdaShield : Safeguarding Multimodal Large Language Models from Structure-Based Attack via Adaptive Shield Prompting**
-
-- Paper: <https://arxiv.org/abs/2403.09513v1>
-- Code: <https://github.com/rain305f/AdaShield>
-- [Chinese](https://papernotes.org/ECCV2024/multimodal_vlm/adashield_safeguarding_multimodal_large_language_models_from_structure-based_att/)
-- [English](https://en.papernotes.org/ECCV2024/multimodal_vlm/adashield_safeguarding_multimodal_large_language_models_from_structure-based_att/)
-
-**CAT: Enhancing Multimodal Large Language Model to Answer Questions in Dynamic Audio-Visual Scenarios**
-
-- Paper: <https://arxiv.org/abs/2403.04640v1>
-- Code: <https://github.com/rikeilong/Bay-CAT>
-- [Chinese](https://papernotes.org/ECCV2024/multimodal_vlm/cat_enhancing_multimodal_large_language_model_to_answer_questions_in_dynamic_aud/)
-- [English](https://en.papernotes.org/ECCV2024/multimodal_vlm/cat_enhancing_multimodal_large_language_model_to_answer_questions_in_dynamic_aud/)
-
-**A Multimodal Benchmark Dataset and Model for Crop Disease Diagnosis**
-
-- Paper: <https://arxiv.org/abs/2503.06973>
-- [Chinese](https://papernotes.org/ECCV2024/multimodal_vlm/a_multimodal_benchmark_dataset_and_model_for_crop_disease_di/)
-- [English](https://en.papernotes.org/ECCV2024/multimodal_vlm/a_multimodal_benchmark_dataset_and_model_for_crop_disease_di/)
-
-**The Hard Positive Truth About Vision-Language Compositionality**
-
-- Paper: <https://arxiv.org/abs/2409.17958>
-- [Chinese](https://papernotes.org/ECCV2024/multimodal_vlm/the_hard_positive_truth_about_visionlanguage_compositionalit/)
-- [English](https://en.papernotes.org/ECCV2024/multimodal_vlm/the_hard_positive_truth_about_visionlanguage_compositionalit/)
-
-**Attention Prompting on Image for Large Vision-Language Models**
-
-- Paper: <https://arxiv.org/abs/2409.17143>
-- [Chinese](https://papernotes.org/ECCV2024/multimodal_vlm/attention_prompting_on_image_for_large_visionlanguage_models/)
-- [English](https://en.papernotes.org/ECCV2024/multimodal_vlm/attention_prompting_on_image_for_large_visionlanguage_models/)
-
-**REVISION: Rendering Tools Enable Spatial Fidelity in Vision-Language Models**
-
-- Paper: <https://arxiv.org/abs/2408.02231v1>
-- [Chinese](https://papernotes.org/ECCV2024/multimodal_vlm/revision_rendering_tools_enable_spatial_fidelity_in_vision-language_models/)
-- [English](https://en.papernotes.org/ECCV2024/multimodal_vlm/revision_rendering_tools_enable_spatial_fidelity_in_vision-language_models/)
-
-**X-Former: Unifying Contrastive and Reconstruction Learning for MLLMs**
-
-- Paper: <https://arxiv.org/abs/2407.13851>
-- [Chinese](https://papernotes.org/ECCV2024/multimodal_vlm/x-former_unifying_contrastive_and_reconstruction_learning_for_mllms/)
-- [English](https://en.papernotes.org/ECCV2024/multimodal_vlm/x-former_unifying_contrastive_and_reconstruction_learning_for_mllms/)
-
-**Elevating All Zero-Shot Sketch-Based Image Retrieval Through Multimodal Prompt Learning**
-
-- Paper: <https://arxiv.org/abs/2407.04207v2>
-- Project: <https://mainaksingha01.github.io/SpLIP/>
-- [Chinese](https://papernotes.org/ECCV2024/multimodal_vlm/elevating_all_zero-shot_sketch-based_image_retrieval_through_multimodal_prompt_l/)
-- [English](https://en.papernotes.org/ECCV2024/multimodal_vlm/elevating_all_zero-shot_sketch-based_image_retrieval_through_multimodal_prompt_l/)
-
-**Dataset Growth**
-
-- Paper: <https://arxiv.org/abs/2405.18347v2>
-- [Chinese](https://papernotes.org/ECCV2024/multimodal_vlm/dataset_growth/)
-- [English](https://en.papernotes.org/ECCV2024/multimodal_vlm/dataset_growth/)
-
-**Omniview-Tuning: Boosting Viewpoint Invariance of Vision-Language Pre-training Models**
-
-- Paper: <https://arxiv.org/abs/2404.12139v1>
-- [Chinese](https://papernotes.org/ECCV2024/multimodal_vlm/omniview-tuning_boosting_viewpoint_invariance_of_vision-language_pre-training_mo/)
-- [English](https://en.papernotes.org/ECCV2024/multimodal_vlm/omniview-tuning_boosting_viewpoint_invariance_of_vision-language_pre-training_mo/)
-
-**MyVLM: Personalizing VLMs for User-Specific Queries**
-
-- Paper: <https://arxiv.org/abs/2403.14599>
-- [Chinese](https://papernotes.org/ECCV2024/multimodal_vlm/myvlm_personalizing_vlms_for_userspecific_queries/)
-- [English](https://en.papernotes.org/ECCV2024/multimodal_vlm/myvlm_personalizing_vlms_for_userspecific_queries/)
-
-**Eyes Closed, Safety on: Protecting Multimodal LLMs via Image-to-Text Transformation**
-
-- Paper: <https://arxiv.org/abs/2403.09572v4>
-- [Chinese](https://papernotes.org/ECCV2024/multimodal_vlm/eyes_closed_safety_on_protecting_multimodal_llms_via_image-to-text_transformatio/)
-- [English](https://en.papernotes.org/ECCV2024/multimodal_vlm/eyes_closed_safety_on_protecting_multimodal_llms_via_image-to-text_transformatio/)
-
-**Self-adapting Large Visual-Language Models to Edge Devices Across Visual Modalities**
-
-- Paper: <https://arxiv.org/abs/2403.04908v3>
-- [Chinese](https://papernotes.org/ECCV2024/multimodal_vlm/self-adapting_large_visual-language_models_to_edge_devices_across_visual_modalit/)
-- [English](https://en.papernotes.org/ECCV2024/multimodal_vlm/self-adapting_large_visual-language_models_to_edge_devices_across_visual_modalit/)
-
-**Towards Open-Ended Visual Quality Comparison**
-
-- Paper: <https://arxiv.org/abs/2402.16641v2>
-- [Chinese](https://papernotes.org/ECCV2024/multimodal_vlm/towards_open-ended_visual_quality_comparison/)
-- [English](https://en.papernotes.org/ECCV2024/multimodal_vlm/towards_open-ended_visual_quality_comparison/)
-
-**Vary: Scaling up the Vision Vocabulary for Large Vision-Language Models**
-
-- Paper: <https://arxiv.org/abs/2312.06109>
-- [Chinese](https://papernotes.org/ECCV2024/multimodal_vlm/vary_scaling_up_the_vision_vocabulary_for_large_visionlanguag/)
-- [English](https://en.papernotes.org/ECCV2024/multimodal_vlm/vary_scaling_up_the_vision_vocabulary_for_large_visionlanguag/)
-
-**LEGO: Learning EGOcentric Action Frame Generation via Visual Instruction Tuning**
-
-- Paper: <https://arxiv.org/abs/2312.03849>
-- [Chinese](https://papernotes.org/ECCV2024/image_generation/lego_learning_egocentric_action_frame_generation_via_vi/)
-- [English](https://en.papernotes.org/ECCV2024/image_generation/lego_learning_egocentric_action_frame_generation_via_vi/)
-
-**MMBench: Is Your Multi-modal Model an All-Around Player?**
-
-- Paper: <https://arxiv.org/abs/2307.06281>
-- [Chinese](https://papernotes.org/ECCV2024/multimodal_vlm/mmbench_is_your_multi-modal_model_an_all-around_player/)
-- [English](https://en.papernotes.org/ECCV2024/multimodal_vlm/mmbench_is_your_multi-modal_model_an_all-around_player/)
-
-**Vary: Scaling up the Vision Vocabulary for Large Vision-Language Model**
-
-
-**Merlin: Empowering Multimodal LLMs with Foresight Minds**
-
-- [Chinese](https://papernotes.org/ECCV2024/multimodal_vlm/merlin_empowering_multimodal_llms_with_foresight_minds/)
-- [English](https://en.papernotes.org/ECCV2024/multimodal_vlm/merlin_empowering_multimodal_llms_with_foresight_minds/)
-
-**LoA-Trans: Enhancing Visual Grounding by Location-Aware Transformers**
-
-- [Chinese](https://papernotes.org/ECCV2024/multimodal_vlm/loa-trans_enhancing_visual_grounding_by_location-aware_transformers/)
-- [English](https://en.papernotes.org/ECCV2024/multimodal_vlm/loa-trans_enhancing_visual_grounding_by_location-aware_transformers/)
-
-**MATHVERSE: Does Your Multi-modal LLM Truly See the Diagrams in Visual Math Problems?**
-
-- [Chinese](https://papernotes.org/ECCV2024/multimodal_vlm/mathverse_does_your_multi-modal_llm_truly_see_the_diagrams_in_visual_math_proble/)
-- [English](https://en.papernotes.org/ECCV2024/multimodal_vlm/mathverse_does_your_multi-modal_llm_truly_see_the_diagrams_in_visual_math_proble/)
-
-**UniCode: Learning a Unified Codebook for Multimodal Large Language Models**
-
-- [Chinese](https://papernotes.org/ECCV2024/multimodal_vlm/unicode_learning_a_unified_codebook_for_multimodal_large_language_models/)
-- [English](https://en.papernotes.org/ECCV2024/multimodal_vlm/unicode_learning_a_unified_codebook_for_multimodal_large_language_models/)
-
-**SceneVerse: Scaling 3D Vision-Language Learning for Grounded Scene Understanding**
-
-- [Chinese](https://papernotes.org/ECCV2024/3d_vision/sceneverse_scaling_3d_vision-language_learning_for_grounded_scene_understanding/)
-- [English](https://en.papernotes.org/ECCV2024/3d_vision/sceneverse_scaling_3d_vision-language_learning_for_grounded_scene_understanding/)
-
-**SQ-LLaVA: Self-Questioning for Large Vision-Language Assistant**
-
-- [Chinese](https://papernotes.org/ECCV2024/multimodal_vlm/sq-llava_self-questioning_for_large_vision-language_assistant/)
-- [English](https://en.papernotes.org/ECCV2024/multimodal_vlm/sq-llava_self-questioning_for_large_vision-language_assistant/)
-
-**m &amp;m&apos;s: A Benchmark to Evaluate Tool-Use for multi-step multi-modal Tasks**
-
-- [Chinese](https://papernotes.org/ECCV2024/multimodal_vlm/m_ampmaposs_a_benchmark_to_evaluate_tool-use_for_multi-step_multi-modal_tasks/)
-- [English](https://en.papernotes.org/ECCV2024/multimodal_vlm/m_ampmaposs_a_benchmark_to_evaluate_tool-use_for_multi-step_multi-modal_tasks/)
-
-**MyVLM: Personalizing VLMs for User-Specific Queries**
-
-- [Chinese](https://papernotes.org/ECCV2024/multimodal_vlm/myvlm_personalizing_vlms_for_userspecific_queries/)
-- [English](https://en.papernotes.org/ECCV2024/multimodal_vlm/myvlm_personalizing_vlms_for_userspecific_queries/)
+- [解读](https://papernotes.org/ECCV2024/human_understanding/occlusion_handling_in_3d_human_pose_estimation_with_perturbed_positional_encodin/)
+- [note](https://en.papernotes.org/ECCV2024/human_understanding/occlusion_handling_in_3d_human_pose_estimation_with_perturbed_positional_encodin/)
 
 **Large Motion Model for Unified Multi-modal Motion Generation**
 
-- [Chinese](https://papernotes.org/ECCV2024/human_understanding/large_motion_model_for_unified_multi-modal_motion_generation/)
-- [English](https://en.papernotes.org/ECCV2024/human_understanding/large_motion_model_for_unified_multi-modal_motion_generation/)
+- [解读](https://papernotes.org/ECCV2024/human_understanding/large_motion_model_for_unified_multi-modal_motion_generation/)
+- [note](https://en.papernotes.org/ECCV2024/human_understanding/large_motion_model_for_unified_multi-modal_motion_generation/)
 
-**The Hard Positive Truth About Vision-Language Compositionality**
+**Avatar Fingerprinting for Authorized Use of Synthetic Talking-Head Videos**
 
-- [Chinese](https://papernotes.org/ECCV2024/multimodal_vlm/the_hard_positive_truth_about_visionlanguage_compositionalit/)
-- [English](https://en.papernotes.org/ECCV2024/multimodal_vlm/the_hard_positive_truth_about_visionlanguage_compositionalit/)
+- [解读](https://papernotes.org/ECCV2024/human_understanding/avatar_fingerprinting_for_authorized_use_of_synthetic_talking-head_videos/)
+- [note](https://en.papernotes.org/ECCV2024/human_understanding/avatar_fingerprinting_for_authorized_use_of_synthetic_talking-head_videos/)
 
-**TIP: Tabular-Image Pre-training for Multimodal Classification with Incomplete Data**
+**Event-Based Head Pose Estimation: Benchmark and Method**
 
-- [Chinese](https://papernotes.org/ECCV2024/medical_imaging/tip_tabular-image_pre-training_for_multimodal_classification_with_incomplete_dat/)
-- [English](https://en.papernotes.org/ECCV2024/medical_imaging/tip_tabular-image_pre-training_for_multimodal_classification_with_incomplete_dat/)
+- [解读](https://papernotes.org/ECCV2024/human_understanding/event-based_head_pose_estimation_benchmark_and_method/)
+- [note](https://en.papernotes.org/ECCV2024/human_understanding/event-based_head_pose_estimation_benchmark_and_method/)
 
-**BRAVE: Broadening the Visual Encoding of Vision-Language Models**
+**IDOL: Unified Dual-Modal Latent Diffusion for Human-Centric Joint Video-Depth Generation**
 
-- [Chinese](https://papernotes.org/ECCV2024/multimodal_vlm/brave_broadening_the_visual_encoding_of_vision-language_models/)
-- [English](https://en.papernotes.org/ECCV2024/multimodal_vlm/brave_broadening_the_visual_encoding_of_vision-language_models/)
+- [解读](https://papernotes.org/ECCV2024/human_understanding/idol_unified_dual-modal_latent_diffusion_for_human-centric_joint_video-depth_gen/)
+- [note](https://en.papernotes.org/ECCV2024/human_understanding/idol_unified_dual-modal_latent_diffusion_for_human-centric_joint_video-depth_gen/)
 
-**ShareGPT4V: Improving Large Multi-modal Models with Better Captions**
+**UPose3D: Uncertainty-Aware 3D Human Pose Estimation with Cross-view and Temporal Cues**
 
-- [Chinese](https://papernotes.org/ECCV2024/multimodal_vlm/sharegpt4v_improving_large_multi-modal_models_with_better_captions/)
-- [English](https://en.papernotes.org/ECCV2024/multimodal_vlm/sharegpt4v_improving_large_multi-modal_models_with_better_captions/)
+- [解读](https://papernotes.org/ECCV2024/human_understanding/upose3d_uncertainty-aware_3d_human_pose_estimation_with_cross-view_and_temporal_/)
+- [note](https://en.papernotes.org/ECCV2024/human_understanding/upose3d_uncertainty-aware_3d_human_pose_estimation_with_cross-view_and_temporal_/)
 
-**MarvelOVD: Marrying Object Recognition and Vision-Language Models for Robust Open-Vocabulary Object Detection**
+**Global-To-Pixel Regression for Human Mesh Recovery**
 
-- [Chinese](https://papernotes.org/ECCV2024/multimodal_vlm/marvelovd_marrying_object_recognition_and_vision-language_models_for_robust_open/)
-- [English](https://en.papernotes.org/ECCV2024/multimodal_vlm/marvelovd_marrying_object_recognition_and_vision-language_models_for_robust_open/)
+- [解读](https://papernotes.org/ECCV2024/human_understanding/global-to-pixel_regression_for_human_mesh_recovery/)
+- [note](https://en.papernotes.org/ECCV2024/human_understanding/global-to-pixel_regression_for_human_mesh_recovery/)
 
-**Towards Real-World Adverse Weather Image Restoration: Enhancing Clearness and Semantics with Vision-Language Models**
+**Human Hair Reconstruction with Strand-Aligned 3D Gaussians**
 
-- [Chinese](https://papernotes.org/ECCV2024/multimodal_vlm/towards_real-world_adverse_weather_image_restoration_enhancing_clearness_and_sem/)
-- [English](https://en.papernotes.org/ECCV2024/multimodal_vlm/towards_real-world_adverse_weather_image_restoration_enhancing_clearness_and_sem/)
+- [解读](https://papernotes.org/ECCV2024/human_understanding/human_hair_reconstruction_with_strand-aligned_3d_gaussians/)
+- [note](https://en.papernotes.org/ECCV2024/human_understanding/human_hair_reconstruction_with_strand-aligned_3d_gaussians/)
 
-**SCLIP: Rethinking Self-Attention for Dense Vision-Language Inference**
+**PoseSOR: Human Pose Can Guide Our Attention**
 
-- [Chinese](https://papernotes.org/ECCV2024/segmentation/sclip_rethinking_self-attention_for_dense_vision-language_inference/)
-- [English](https://en.papernotes.org/ECCV2024/segmentation/sclip_rethinking_self-attention_for_dense_vision-language_inference/)
+- [解读](https://papernotes.org/ECCV2024/human_understanding/posesor_human_pose_can_guide_our_attention/)
+- [note](https://en.papernotes.org/ECCV2024/human_understanding/posesor_human_pose_can_guide_our_attention/)
 
-**BLINK: Multimodal Large Language Models Can See but Not Perceive**
+**Facial Affective Behavior Analysis with Instruction Tuning**
 
-- [Chinese](https://papernotes.org/ECCV2024/multimodal_vlm/blink_multimodal_large_language_models_can_see_but_not_perceive/)
-- [English](https://en.papernotes.org/ECCV2024/multimodal_vlm/blink_multimodal_large_language_models_can_see_but_not_perceive/)
+- [解读](https://papernotes.org/ECCV2024/human_understanding/facial_affective_behavior_analysis_with_instruction_tuning/)
+- [note](https://en.papernotes.org/ECCV2024/human_understanding/facial_affective_behavior_analysis_with_instruction_tuning/)
 
-**Uni3DL: A Unified Model for 3D Vision-Language Understanding**
+**Multi-memory Matching for Unsupervised Visible-Infrared Person Re-identification**
 
-- [Chinese](https://papernotes.org/ECCV2024/multimodal_vlm/uni3dl_a_unified_model_for_3d_vision-language_understanding/)
-- [English](https://en.papernotes.org/ECCV2024/multimodal_vlm/uni3dl_a_unified_model_for_3d_vision-language_understanding/)
+- [解读](https://papernotes.org/ECCV2024/human_understanding/multi-memory_matching_for_unsupervised_visible-infrared_person_re-identification/)
+- [note](https://en.papernotes.org/ECCV2024/human_understanding/multi-memory_matching_for_unsupervised_visible-infrared_person_re-identification/)
 
-**FreeMotion: MoCap-Free Human Motion Synthesis with Multimodal Large Language Models**
+**WorldPose: A World Cup Dataset for Global 3D Human Pose Estimation**
 
-- [Chinese](https://papernotes.org/ECCV2024/multimodal_vlm/freemotion_mocap-free_human_motion_synthesis_with_multimodal_large_language_mode/)
-- [English](https://en.papernotes.org/ECCV2024/multimodal_vlm/freemotion_mocap-free_human_motion_synthesis_with_multimodal_large_language_mode/)
+- [解读](https://papernotes.org/ECCV2024/human_understanding/worldpose_a_world_cup_dataset_for_global_3d_human_pose_estimation/)
+- [note](https://en.papernotes.org/ECCV2024/human_understanding/worldpose_a_world_cup_dataset_for_global_3d_human_pose_estimation/)
 
-**GENIXER: Empowering Multimodal Large Language Model as a Powerful Data Generator**
+**RePOSE: 3D Human Pose Estimation via Spatio-Temporal Depth Relational Consistency**
 
-- [Chinese](https://papernotes.org/ECCV2024/multimodal_vlm/genixer_empowering_multimodal_large_language_model_as_a_powerful_data_generator/)
-- [English](https://en.papernotes.org/ECCV2024/multimodal_vlm/genixer_empowering_multimodal_large_language_model_as_a_powerful_data_generator/)
+- [解读](https://papernotes.org/ECCV2024/human_understanding/repose_3d_human_pose_estimation_via_spatio-temporal_depth_relational_consistency/)
+- [note](https://en.papernotes.org/ECCV2024/human_understanding/repose_3d_human_pose_estimation_via_spatio-temporal_depth_relational_consistency/)
 
-**Nymeria: A Massive Collection of Multimodal Egocentric Daily Motion in the Wild**
+**Audio-Driven Talking Face Generation with Stabilized Synchronization Loss**
 
-- [Chinese](https://papernotes.org/ECCV2024/multimodal_vlm/nymeria_a_massive_collection_of_multimodal_egocentric_daily_motion_in_the_wild/)
-- [English](https://en.papernotes.org/ECCV2024/multimodal_vlm/nymeria_a_massive_collection_of_multimodal_egocentric_daily_motion_in_the_wild/)
+- [解读](https://papernotes.org/ECCV2024/human_understanding/audio-driven_talking_face_generation_with_stabilized_synchronization_loss/)
+- [note](https://en.papernotes.org/ECCV2024/human_understanding/audio-driven_talking_face_generation_with_stabilized_synchronization_loss/)
 
-**FlexAttention for Efficient High-Resolution Vision-Language Models**
+**3DGazeNet: Generalizing 3D Gaze Estimation with Weak-Supervision from Synthetic Views**
 
-- [Chinese](https://papernotes.org/ECCV2024/multimodal_vlm/flexattention_for_efficient_high-resolution_vision-language_models/)
-- [English](https://en.papernotes.org/ECCV2024/multimodal_vlm/flexattention_for_efficient_high-resolution_vision-language_models/)
+- [解读](https://papernotes.org/ECCV2024/human_understanding/3dgazenet_generalizing_3d_gaze_estimation_with_weak-supervision_from_synthetic_v/)
+- [note](https://en.papernotes.org/ECCV2024/human_understanding/3dgazenet_generalizing_3d_gaze_estimation_with_weak-supervision_from_synthetic_v/)
 
-**Select and Distill: Selective Dual-Teacher Knowledge Transfer for Continual Learning on Vision-Language Models**
+**Pose-Aware Self-supervised Learning with Viewpoint Trajectory Regularization**
 
-- [Chinese](https://papernotes.org/ECCV2024/multimodal_vlm/select_and_distill_selective_dual-teacher_knowledge_transfer_for_continual_learn/)
-- [English](https://en.papernotes.org/ECCV2024/multimodal_vlm/select_and_distill_selective_dual-teacher_knowledge_transfer_for_continual_learn/)
+- [解读](https://papernotes.org/ECCV2024/human_understanding/pose-aware_self-supervised_learning_with_viewpoint_trajectory_regularization/)
+- [note](https://en.papernotes.org/ECCV2024/human_understanding/pose-aware_self-supervised_learning_with_viewpoint_trajectory_regularization/)
 
-**AddressCLIP: Empowering Vision-Language Models for City-Wide Image Address Localization**
+**Towards Unified Representation of Invariant-Specific Features in Missing Modality Face Anti-spoofing**
 
-- [Chinese](https://papernotes.org/ECCV2024/multimodal_vlm/addressclip_empowering_vision-language_models_for_city-wide_image_address_locali/)
-- [English](https://en.papernotes.org/ECCV2024/multimodal_vlm/addressclip_empowering_vision-language_models_for_city-wide_image_address_locali/)
+- [解读](https://papernotes.org/ECCV2024/human_understanding/towards_unified_representation_of_invariant-specific_features_in_missing_modalit/)
+- [note](https://en.papernotes.org/ECCV2024/human_understanding/towards_unified_representation_of_invariant-specific_features_in_missing_modalit/)
 
-**MM1: Methods, Analysis and Insights from Multimodal LLM Pre-training**
+**De-confounded Gaze Estimation**
 
-- [Chinese](https://papernotes.org/ECCV2024/multimodal_vlm/mm1_methods_analysis_and_insights_from_multimodal_llm_pre-training/)
-- [English](https://en.papernotes.org/ECCV2024/multimodal_vlm/mm1_methods_analysis_and_insights_from_multimodal_llm_pre-training/)
+- [解读](https://papernotes.org/ECCV2024/human_understanding/de-confounded_gaze_estimation/)
+- [note](https://en.papernotes.org/ECCV2024/human_understanding/de-confounded_gaze_estimation/)
 
-**Decoupling Common and Unique Representations for Multimodal Self-supervised Learning**
+**SCAPE: A Simple and Strong Category-Agnostic Pose Estimator**
 
-- [Chinese](https://papernotes.org/ECCV2024/multimodal_vlm/decoupling_common_and_unique_representations_for_multimodal_self-supervised_lear/)
-- [English](https://en.papernotes.org/ECCV2024/multimodal_vlm/decoupling_common_and_unique_representations_for_multimodal_self-supervised_lear/)
+- [解读](https://papernotes.org/ECCV2024/human_understanding/scape_a_simple_and_strong_category-agnostic_pose_estimator/)
+- [note](https://en.papernotes.org/ECCV2024/human_understanding/scape_a_simple_and_strong_category-agnostic_pose_estimator/)
 
-**Attention Prompting on Image for Large Vision-Language Models**
+**3DFG-PIFu: 3D Feature Grids for Human Digitization from Sparse Views**
 
-- [Chinese](https://papernotes.org/ECCV2024/multimodal_vlm/attention_prompting_on_image_for_large_visionlanguage_models/)
-- [English](https://en.papernotes.org/ECCV2024/multimodal_vlm/attention_prompting_on_image_for_large_visionlanguage_models/)
+- [解读](https://papernotes.org/ECCV2024/human_understanding/3dfg-pifu_3d_feature_grids_for_human_digitization_from_sparse_views/)
+- [note](https://en.papernotes.org/ECCV2024/human_understanding/3dfg-pifu_3d_feature_grids_for_human_digitization_from_sparse_views/)
+
+**milliFlow: Scene Flow Estimation on mmWave Radar Point Cloud for Human Motion Sensing**
+
+- [解读](https://papernotes.org/ECCV2024/human_understanding/milliflow_scene_flow_estimation_on_mmwave_radar_point_cloud_for_human_motion_sen/)
+- [note](https://en.papernotes.org/ECCV2024/human_understanding/milliflow_scene_flow_estimation_on_mmwave_radar_point_cloud_for_human_motion_sen/)
+
+**Divide and Fuse: Body Part Mesh Recovery from Partially Visible Human Images**
+
+- [解读](https://papernotes.org/ECCV2024/human_understanding/divide_and_fuse_body_part_mesh_recovery_from_partially_visible_human_images/)
+- [note](https://en.papernotes.org/ECCV2024/human_understanding/divide_and_fuse_body_part_mesh_recovery_from_partially_visible_human_images/)
+
+**LaPose: Laplacian Mixture Shape Modeling for RGB-Based Category-Level Object Pose Estimation**
+
+- [解读](https://papernotes.org/ECCV2024/human_understanding/lapose_laplacian_mixture_shape_modeling_for_rgb-based_category-level_object_pose/)
+- [note](https://en.papernotes.org/ECCV2024/human_understanding/lapose_laplacian_mixture_shape_modeling_for_rgb-based_category-level_object_pose/)
+
+**FoundPose: Unseen Object Pose Estimation with Foundation Features**
+
+- [解读](https://papernotes.org/ECCV2024/human_understanding/foundpose_unseen_object_pose_estimation_with_foundation_features/)
+- [note](https://en.papernotes.org/ECCV2024/human_understanding/foundpose_unseen_object_pose_estimation_with_foundation_features/)
+
+**Upper-Body Hierarchical Graph for Skeleton Based Emotion Recognition in Assistive Driving**
+
+- [解读](https://papernotes.org/ECCV2024/human_understanding/upper-body_hierarchical_graph_for_skeleton_based_emotion_recognition_in_assistiv/)
+- [note](https://en.papernotes.org/ECCV2024/human_understanding/upper-body_hierarchical_graph_for_skeleton_based_emotion_recognition_in_assistiv/)
+
+**3DSA: Multi-view 3D Human Pose Estimation With 3D Space Attention Mechanisms**
+
+- [解读](https://papernotes.org/ECCV2024/human_understanding/3dsa_multi-view_3d_human_pose_estimation_with_3d_space_attention_mechanisms/)
+- [note](https://en.papernotes.org/ECCV2024/human_understanding/3dsa_multi-view_3d_human_pose_estimation_with_3d_space_attention_mechanisms/)
+
+**GS-Pose: Category-Level Object Pose Estimation via Geometric and Semantic Correspondence**
+
+- [解读](https://papernotes.org/ECCV2024/human_understanding/gs-pose_category-level_object_pose_estimation_via_geometric_and_semantic_corresp/)
+- [note](https://en.papernotes.org/ECCV2024/human_understanding/gs-pose_category-level_object_pose_estimation_via_geometric_and_semantic_corresp/)
+
+**Gaze Target Detection Based on Head-Local-Global Coordination**
+
+- [解读](https://papernotes.org/ECCV2024/human_understanding/gaze_target_detection_based_on_head-local-global_coordination/)
+- [note](https://en.papernotes.org/ECCV2024/human_understanding/gaze_target_detection_based_on_head-local-global_coordination/)
+
+**Combining Generative and Geometry Priors for Wide-Angle Portrait Correction**
+
+- [解读](https://papernotes.org/ECCV2024/human_understanding/combining_generative_and_geometry_priors_for_wide-angle_portrait_correction/)
+- [note](https://en.papernotes.org/ECCV2024/human_understanding/combining_generative_and_geometry_priors_for_wide-angle_portrait_correction/)
+
+**VideoClusterNet: Self-supervised and Adaptive Face Clustering for Videos**
+
+- [解读](https://papernotes.org/ECCV2024/human_understanding/videoclusternet_self-supervised_and_adaptive_face_clustering_for_videos/)
+- [note](https://en.papernotes.org/ECCV2024/human_understanding/videoclusternet_self-supervised_and_adaptive_face_clustering_for_videos/)
+
+**Human Motion Forecasting in Dynamic Domain Shifts: A Homeostatic Continual Test-Time Adaptation Framework**
+
+- [解读](https://papernotes.org/ECCV2024/human_understanding/human_motion_forecasting_in_dynamic_domain_shifts_a_homeostatic_continual_test-t/)
+- [note](https://en.papernotes.org/ECCV2024/human_understanding/human_motion_forecasting_in_dynamic_domain_shifts_a_homeostatic_continual_test-t/)
+
+**Cut Out the Middleman: Revisiting Pose-Based Gait Recognition**
+
+- [解读](https://papernotes.org/ECCV2024/human_understanding/cut_out_the_middleman_revisiting_pose-based_gait_recognition/)
+- [note](https://en.papernotes.org/ECCV2024/human_understanding/cut_out_the_middleman_revisiting_pose-based_gait_recognition/)
+
+**HPE-Li: WiFi-Enabled Lightweight Dual Selective Kernel Convolution for Human Pose Estimation**
+
+- [解读](https://papernotes.org/ECCV2024/human_understanding/hpe-li_wifi-enabled_lightweight_dual_selective_kernel_convolution_for_human_pose/)
+- [note](https://en.papernotes.org/ECCV2024/human_understanding/hpe-li_wifi-enabled_lightweight_dual_selective_kernel_convolution_for_human_pose/)
 
 <p align="right"><a href="#top">⬆ Back to top</a></p>
 
@@ -1964,248 +1137,682 @@
 
 <a id="autonomous_driving"></a>
 
-## 🚗 Autonomous Driving · `autonomous_driving` · 44 papers
+## 🚗 Autonomous Driving · `autonomous_driving` · 63 papers
 
 **SeFlow: A Self-supervised Scene Flow Method in Autonomous Driving**
 
 - Paper: <https://arxiv.org/abs/2407.01702v2>
 - Code: <https://github.com/KTH-RPL/SeFlow>
-- [Chinese](https://papernotes.org/ECCV2024/autonomous_driving/seflow_a_self-supervised_scene_flow_method_in_autonomous_driving/)
-- [English](https://en.papernotes.org/ECCV2024/autonomous_driving/seflow_a_self-supervised_scene_flow_method_in_autonomous_driving/)
+- [解读](https://papernotes.org/ECCV2024/autonomous_driving/seflow_a_self-supervised_scene_flow_method_in_autonomous_driving/)
+- [note](https://en.papernotes.org/ECCV2024/autonomous_driving/seflow_a_self-supervised_scene_flow_method_in_autonomous_driving/)
 
 **TOD3Cap: Towards 3D Dense Captioning in Outdoor Scenes**
 
 - Paper: <https://arxiv.org/abs/2403.19589v2>
 - Code: <https://github.com/jxbbb/TOD3Cap>
-- [Chinese](https://papernotes.org/ECCV2024/autonomous_driving/tod3cap_towards_3d_dense_captioning_in_outdoor_scenes/)
-- [English](https://en.papernotes.org/ECCV2024/autonomous_driving/tod3cap_towards_3d_dense_captioning_in_outdoor_scenes/)
+- [解读](https://papernotes.org/ECCV2024/autonomous_driving/tod3cap_towards_3d_dense_captioning_in_outdoor_scenes/)
+- [note](https://en.papernotes.org/ECCV2024/autonomous_driving/tod3cap_towards_3d_dense_captioning_in_outdoor_scenes/)
 
 **Rethinking LiDAR Domain Generalization: Single Source as Multiple Density Domains**
 
 - Paper: <https://arxiv.org/abs/2312.12098v2>
 - Code: <https://github.com/dgist-cvlab/MultiDensityDG>
-- [Chinese](https://papernotes.org/ECCV2024/autonomous_driving/rethinking_lidar_domain_generalization_single_source_as_multiple_density_domains/)
-- [English](https://en.papernotes.org/ECCV2024/autonomous_driving/rethinking_lidar_domain_generalization_single_source_as_multiple_density_domains/)
+- [解读](https://papernotes.org/ECCV2024/autonomous_driving/rethinking_lidar_domain_generalization_single_source_as_multiple_density_domains/)
+- [note](https://en.papernotes.org/ECCV2024/autonomous_driving/rethinking_lidar_domain_generalization_single_source_as_multiple_density_domains/)
 
 **Weakly Supervised 3D Object Detection via Multi-level Visual Guidance**
 
 - Paper: <https://arxiv.org/abs/2312.07530v3>
 - Code: <https://github.com/kuanchihhuang/VG-W3D>
-- [Chinese](https://papernotes.org/ECCV2024/autonomous_driving/weakly_supervised_3d_object_detection_via_multi-level_visual_guidance/)
-- [English](https://en.papernotes.org/ECCV2024/autonomous_driving/weakly_supervised_3d_object_detection_via_multi-level_visual_guidance/)
+- [解读](https://papernotes.org/ECCV2024/autonomous_driving/weakly_supervised_3d_object_detection_via_multi-level_visual_guidance/)
+- [note](https://en.papernotes.org/ECCV2024/autonomous_driving/weakly_supervised_3d_object_detection_via_multi-level_visual_guidance/)
 
 **Detecting as Labeling: Rethinking LiDAR-Camera Fusion in 3D Object Detection**
 
 - Paper: <https://arxiv.org/abs/2311.07152v1>
 - Code: <https://github.com/HuangJunJie2017/BEVDet>
-- [Chinese](https://papernotes.org/ECCV2024/autonomous_driving/detecting_as_labeling_rethinking_lidar-camera_fusion_in_3d_object_detection/)
-- [English](https://en.papernotes.org/ECCV2024/autonomous_driving/detecting_as_labeling_rethinking_lidar-camera_fusion_in_3d_object_detection/)
+- [解读](https://papernotes.org/ECCV2024/autonomous_driving/detecting_as_labeling_rethinking_lidar-camera_fusion_in_3d_object_detection/)
+- [note](https://en.papernotes.org/ECCV2024/autonomous_driving/detecting_as_labeling_rethinking_lidar-camera_fusion_in_3d_object_detection/)
 
 **VisionTrap: Vision-Augmented Trajectory Prediction Guided by Textual Descriptions**
 
 - Paper: <https://arxiv.org/abs/2407.12345v1>
 - Project: <https://moonseokha.github.io/VisionTrap/>
-- [Chinese](https://papernotes.org/ECCV2024/autonomous_driving/visiontrap_vision-augmented_trajectory_prediction_guided_by_textual_descriptions/)
-- [English](https://en.papernotes.org/ECCV2024/autonomous_driving/visiontrap_vision-augmented_trajectory_prediction_guided_by_textual_descriptions/)
+- [解读](https://papernotes.org/ECCV2024/autonomous_driving/visiontrap_vision-augmented_trajectory_prediction_guided_by_textual_descriptions/)
+- [note](https://en.papernotes.org/ECCV2024/autonomous_driving/visiontrap_vision-augmented_trajectory_prediction_guided_by_textual_descriptions/)
 
 **MapDistill: Boosting Efficient Camera-Based HD Map Construction via Camera-LiDAR Fusion Model Distillation**
 
 - Paper: <https://arxiv.org/abs/2407.11682v1>
-- [Chinese](https://papernotes.org/ECCV2024/autonomous_driving/mapdistill_boosting_efficient_camera-based_hd_map_construction_via_camera-lidar_/)
-- [English](https://en.papernotes.org/ECCV2024/autonomous_driving/mapdistill_boosting_efficient_camera-based_hd_map_construction_via_camera-lidar_/)
+- [解读](https://papernotes.org/ECCV2024/autonomous_driving/mapdistill_boosting_efficient_camera-based_hd_map_construction_via_camera-lidar_/)
+- [note](https://en.papernotes.org/ECCV2024/autonomous_driving/mapdistill_boosting_efficient_camera-based_hd_map_construction_via_camera-lidar_/)
 
 **Approaching Outside: Scaling Unsupervised 3D Object Detection from 2D Scene**
 
 - Paper: <https://arxiv.org/abs/2407.08569v1>
-- [Chinese](https://papernotes.org/ECCV2024/autonomous_driving/approaching_outside_scaling_unsupervised_3d_object_detection_from_2d_scene/)
-- [English](https://en.papernotes.org/ECCV2024/autonomous_driving/approaching_outside_scaling_unsupervised_3d_object_detection_from_2d_scene/)
+- [解读](https://papernotes.org/ECCV2024/autonomous_driving/approaching_outside_scaling_unsupervised_3d_object_detection_from_2d_scene/)
+- [note](https://en.papernotes.org/ECCV2024/autonomous_driving/approaching_outside_scaling_unsupervised_3d_object_detection_from_2d_scene/)
 
 **Accelerating Online Mapping and Behavior Prediction via Direct BEV Feature Attention**
 
 - Paper: <https://arxiv.org/abs/2407.06683>
-- [Chinese](https://papernotes.org/ECCV2024/autonomous_driving/accelerating_online_mapping_and_behavior_prediction_via_dire/)
-- [English](https://en.papernotes.org/ECCV2024/autonomous_driving/accelerating_online_mapping_and_behavior_prediction_via_dire/)
+- [解读](https://papernotes.org/ECCV2024/autonomous_driving/accelerating_online_mapping_and_behavior_prediction_via_dire/)
+- [note](https://en.papernotes.org/ECCV2024/autonomous_driving/accelerating_online_mapping_and_behavior_prediction_via_dire/)
 
 **RoofDiffusion: Constructing Roofs from Severely Corrupted Point Data via Diffusion**
 
 - Paper: <https://arxiv.org/abs/2404.09290v2>
-- [Chinese](https://papernotes.org/ECCV2024/autonomous_driving/roofdiffusion_constructing_roofs_from_severely_corrupted_point_data_via_diffusio/)
-- [English](https://en.papernotes.org/ECCV2024/autonomous_driving/roofdiffusion_constructing_roofs_from_severely_corrupted_point_data_via_diffusio/)
+- [解读](https://papernotes.org/ECCV2024/autonomous_driving/roofdiffusion_constructing_roofs_from_severely_corrupted_point_data_via_diffusio/)
+- [note](https://en.papernotes.org/ECCV2024/autonomous_driving/roofdiffusion_constructing_roofs_from_severely_corrupted_point_data_via_diffusio/)
+
+**MapTracker: Tracking with Strided Memory Fusion for Consistent Vector HD Mapping**
+
+- Paper: <https://arxiv.org/abs/2403.15951>
+- [解读](https://papernotes.org/ECCV2024/autonomous_driving/maptracker_tracking_with_strided_memory_fusion_for_consistent_vector_hd_mapping/)
+- [note](https://en.papernotes.org/ECCV2024/autonomous_driving/maptracker_tracking_with_strided_memory_fusion_for_consistent_vector_hd_mapping/)
 
 **Safe-Sim: Safety-Critical Closed-Loop Traffic Simulation with Diffusion-Controllable Adversaries**
 
 - Paper: <https://arxiv.org/abs/2401.00391>
-- [Chinese](https://papernotes.org/ECCV2024/autonomous_driving/safe-sim_safety-critical_closed-loop_traffic_simulation_with_diffusion-cont/)
-- [English](https://en.papernotes.org/ECCV2024/autonomous_driving/safe-sim_safety-critical_closed-loop_traffic_simulation_with_diffusion-cont/)
+- [解读](https://papernotes.org/ECCV2024/autonomous_driving/safe-sim_safety-critical_closed-loop_traffic_simulation_with_diffusion-cont/)
+- [note](https://en.papernotes.org/ECCV2024/autonomous_driving/safe-sim_safety-critical_closed-loop_traffic_simulation_with_diffusion-cont/)
 
 **Fully Sparse 3D Occupancy Prediction**
 
 - Paper: <https://arxiv.org/abs/2312.17118v5>
-- [Chinese](https://papernotes.org/ECCV2024/autonomous_driving/fully_sparse_3d_occupancy_prediction/)
-- [English](https://en.papernotes.org/ECCV2024/autonomous_driving/fully_sparse_3d_occupancy_prediction/)
+- [解读](https://papernotes.org/ECCV2024/autonomous_driving/fully_sparse_3d_occupancy_prediction/)
+- [note](https://en.papernotes.org/ECCV2024/autonomous_driving/fully_sparse_3d_occupancy_prediction/)
 
 **Reliability in Semantic Segmentation: Can We Use Synthetic Data?**
 
 - Paper: <https://arxiv.org/abs/2312.09231v2>
-- [Chinese](https://papernotes.org/ECCV2024/autonomous_driving/reliability_in_semantic_segmentation_can_we_use_synthetic_data/)
-- [English](https://en.papernotes.org/ECCV2024/autonomous_driving/reliability_in_semantic_segmentation_can_we_use_synthetic_data/)
+- [解读](https://papernotes.org/ECCV2024/autonomous_driving/reliability_in_semantic_segmentation_can_we_use_synthetic_data/)
+- [note](https://en.papernotes.org/ECCV2024/autonomous_driving/reliability_in_semantic_segmentation_can_we_use_synthetic_data/)
 
 **Adaptive Human Trajectory Prediction via Latent Corridors**
 
 - Paper: <https://arxiv.org/abs/2312.06653>
-- [Chinese](https://papernotes.org/ECCV2024/autonomous_driving/adaptive_human_trajectory_prediction_via_latent_corridors/)
-- [English](https://en.papernotes.org/ECCV2024/autonomous_driving/adaptive_human_trajectory_prediction_via_latent_corridors/)
+- [解读](https://papernotes.org/ECCV2024/autonomous_driving/adaptive_human_trajectory_prediction_via_latent_corridors/)
+- [note](https://en.papernotes.org/ECCV2024/autonomous_driving/adaptive_human_trajectory_prediction_via_latent_corridors/)
 
 **Reason2Drive: Towards Interpretable and Chain-Based Reasoning for Autonomous Driving**
 
 - Paper: <https://arxiv.org/abs/2312.03661>
-- [Chinese](https://papernotes.org/ECCV2024/autonomous_driving/reason2drive_towards_interpretable_and_chainbased_reasoning/)
-- [English](https://en.papernotes.org/ECCV2024/autonomous_driving/reason2drive_towards_interpretable_and_chainbased_reasoning/)
+- [解读](https://papernotes.org/ECCV2024/autonomous_driving/reason2drive_towards_interpretable_and_chainbased_reasoning/)
+- [note](https://en.papernotes.org/ECCV2024/autonomous_driving/reason2drive_towards_interpretable_and_chainbased_reasoning/)
 
 **ItTakesTwo: Leveraging Peer Representations for Semi-supervised LiDAR Semantic Segmentation**
 
-- [Chinese](https://papernotes.org/ECCV2024/autonomous_driving/ittakestwo_leveraging_peer_representations_for_semi-supervised_lidar_semantic_se/)
-- [English](https://en.papernotes.org/ECCV2024/autonomous_driving/ittakestwo_leveraging_peer_representations_for_semi-supervised_lidar_semantic_se/)
+- [解读](https://papernotes.org/ECCV2024/autonomous_driving/ittakestwo_leveraging_peer_representations_for_semi-supervised_lidar_semantic_se/)
+- [note](https://en.papernotes.org/ECCV2024/autonomous_driving/ittakestwo_leveraging_peer_representations_for_semi-supervised_lidar_semantic_se/)
 
 **H-V2X: A Large Scale Highway Dataset for BEV Perception**
 
-- [Chinese](https://papernotes.org/ECCV2024/autonomous_driving/h-v2x_a_large_scale_highway_dataset_for_bev_perception/)
-- [English](https://en.papernotes.org/ECCV2024/autonomous_driving/h-v2x_a_large_scale_highway_dataset_for_bev_perception/)
+- [解读](https://papernotes.org/ECCV2024/autonomous_driving/h-v2x_a_large_scale_highway_dataset_for_bev_perception/)
+- [note](https://en.papernotes.org/ECCV2024/autonomous_driving/h-v2x_a_large_scale_highway_dataset_for_bev_perception/)
+
+**4D Contrastive Superflows are Dense 3D Representation Learners**
+
+- [解读](https://papernotes.org/ECCV2024/autonomous_driving/4d_contrastive_superflows_are_dense_3d_representation_learners/)
+- [note](https://en.papernotes.org/ECCV2024/autonomous_driving/4d_contrastive_superflows_are_dense_3d_representation_learners/)
+
+**SimPB: A Single Model for 2D and 3D Object Detection from Multiple Cameras**
+
+- [解读](https://papernotes.org/ECCV2024/autonomous_driving/simpb_a_single_model_for_2d_and_3d_object_detection_from_multiple_cameras/)
+- [note](https://en.papernotes.org/ECCV2024/autonomous_driving/simpb_a_single_model_for_2d_and_3d_object_detection_from_multiple_cameras/)
 
 **DySeT: A Dynamic Masked Self-distillation Approach for Robust Trajectory Prediction**
 
-- [Chinese](https://papernotes.org/ECCV2024/autonomous_driving/dyset_a_dynamic_masked_self-distillation_approach_for_robust_trajectory_predicti/)
-- [English](https://en.papernotes.org/ECCV2024/autonomous_driving/dyset_a_dynamic_masked_self-distillation_approach_for_robust_trajectory_predicti/)
+- [解读](https://papernotes.org/ECCV2024/autonomous_driving/dyset_a_dynamic_masked_self-distillation_approach_for_robust_trajectory_predicti/)
+- [note](https://en.papernotes.org/ECCV2024/autonomous_driving/dyset_a_dynamic_masked_self-distillation_approach_for_robust_trajectory_predicti/)
 
 **Random Walk on Pixel Manifolds for Anomaly Segmentation of Complex Driving Scenes**
 
-- [Chinese](https://papernotes.org/ECCV2024/autonomous_driving/random_walk_on_pixel_manifolds_for_anomaly_segmentation_of_complex_driving_scene/)
-- [English](https://en.papernotes.org/ECCV2024/autonomous_driving/random_walk_on_pixel_manifolds_for_anomaly_segmentation_of_complex_driving_scene/)
+- [解读](https://papernotes.org/ECCV2024/autonomous_driving/random_walk_on_pixel_manifolds_for_anomaly_segmentation_of_complex_driving_scene/)
+- [note](https://en.papernotes.org/ECCV2024/autonomous_driving/random_walk_on_pixel_manifolds_for_anomaly_segmentation_of_complex_driving_scene/)
 
 **SLEDGE: Synthesizing Driving Environments with Generative Models and Rule-Based Traffic**
 
-- [Chinese](https://papernotes.org/ECCV2024/autonomous_driving/sledge_synthesizing_driving_environments_with_generative_models_and_rule-based_t/)
-- [English](https://en.papernotes.org/ECCV2024/autonomous_driving/sledge_synthesizing_driving_environments_with_generative_models_and_rule-based_t/)
+- [解读](https://papernotes.org/ECCV2024/autonomous_driving/sledge_synthesizing_driving_environments_with_generative_models_and_rule-based_t/)
+- [note](https://en.papernotes.org/ECCV2024/autonomous_driving/sledge_synthesizing_driving_environments_with_generative_models_and_rule-based_t/)
+
+**Hierarchical Temporal Context Learning for Camera-Based Semantic Scene Completion**
+
+- [解读](https://papernotes.org/ECCV2024/autonomous_driving/hierarchical_temporal_context_learning_for_camera-based_semantic_scene_completio/)
+- [note](https://en.papernotes.org/ECCV2024/autonomous_driving/hierarchical_temporal_context_learning_for_camera-based_semantic_scene_completio/)
 
 **CarFormer: Self-driving with Learned Object-Centric Representations**
 
-- [Chinese](https://papernotes.org/ECCV2024/autonomous_driving/carformer_self-driving_with_learned_object-centric_representations/)
-- [English](https://en.papernotes.org/ECCV2024/autonomous_driving/carformer_self-driving_with_learned_object-centric_representations/)
+- [解读](https://papernotes.org/ECCV2024/autonomous_driving/carformer_self-driving_with_learned_object-centric_representations/)
+- [note](https://en.papernotes.org/ECCV2024/autonomous_driving/carformer_self-driving_with_learned_object-centric_representations/)
 
 **SFPNet: Sparse Focal Point Network for Semantic Segmentation on General LiDAR Point Clouds**
 
-- [Chinese](https://papernotes.org/ECCV2024/autonomous_driving/sfpnet_sparse_focal_point_network_for_semantic_segmentation_on_general_lidar_poi/)
-- [English](https://en.papernotes.org/ECCV2024/autonomous_driving/sfpnet_sparse_focal_point_network_for_semantic_segmentation_on_general_lidar_poi/)
+- [解读](https://papernotes.org/ECCV2024/autonomous_driving/sfpnet_sparse_focal_point_network_for_semantic_segmentation_on_general_lidar_poi/)
+- [note](https://en.papernotes.org/ECCV2024/autonomous_driving/sfpnet_sparse_focal_point_network_for_semantic_segmentation_on_general_lidar_poi/)
+
+**nuCraft: Crafting High Resolution 3D Semantic Occupancy for Unified 3D Scene Understanding**
+
+- [解读](https://papernotes.org/ECCV2024/autonomous_driving/nucraft_crafting_high_resolution_3d_semantic_occupancy_for_unified_3d_scene_unde/)
+- [note](https://en.papernotes.org/ECCV2024/autonomous_driving/nucraft_crafting_high_resolution_3d_semantic_occupancy_for_unified_3d_scene_unde/)
 
 **RAPiD-Seg: Range-Aware Pointwise Distance Distribution Networks for 3D LiDAR Segmentation**
 
-- [Chinese](https://papernotes.org/ECCV2024/autonomous_driving/rapid-seg_range-aware_pointwise_distance_distribution_networks_for_3d_lidar_segm/)
-- [English](https://en.papernotes.org/ECCV2024/autonomous_driving/rapid-seg_range-aware_pointwise_distance_distribution_networks_for_3d_lidar_segm/)
+- [解读](https://papernotes.org/ECCV2024/autonomous_driving/rapid-seg_range-aware_pointwise_distance_distribution_networks_for_3d_lidar_segm/)
+- [note](https://en.papernotes.org/ECCV2024/autonomous_driving/rapid-seg_range-aware_pointwise_distance_distribution_networks_for_3d_lidar_segm/)
 
 **FSD-BEV: Foreground Self-distillation for Multi-view 3D Object Detection**
 
-- [Chinese](https://papernotes.org/ECCV2024/autonomous_driving/fsd-bev_foreground_self-distillation_for_multi-view_3d_object_detection/)
-- [English](https://en.papernotes.org/ECCV2024/autonomous_driving/fsd-bev_foreground_self-distillation_for_multi-view_3d_object_detection/)
+- [解读](https://papernotes.org/ECCV2024/autonomous_driving/fsd-bev_foreground_self-distillation_for_multi-view_3d_object_detection/)
+- [note](https://en.papernotes.org/ECCV2024/autonomous_driving/fsd-bev_foreground_self-distillation_for_multi-view_3d_object_detection/)
+
+**PanoVOS: Bridging Non-panoramic and Panoramic Views with Transformer for Video Segmentation**
+
+- [解读](https://papernotes.org/ECCV2024/autonomous_driving/panovos_bridging_non-panoramic_and_panoramic_views_with_transformer_for_video_se/)
+- [note](https://en.papernotes.org/ECCV2024/autonomous_driving/panovos_bridging_non-panoramic_and_panoramic_views_with_transformer_for_video_se/)
 
 **DVLO: Deep Visual-LiDAR Odometry with Local-to-Global Feature Fusion and Bi-directional Structure Alignment**
 
-- [Chinese](https://papernotes.org/ECCV2024/autonomous_driving/dvlo_deep_visual-lidar_odometry_with_local-to-global_feature_fusion_and_bi-direc/)
-- [English](https://en.papernotes.org/ECCV2024/autonomous_driving/dvlo_deep_visual-lidar_odometry_with_local-to-global_feature_fusion_and_bi-direc/)
+- [解读](https://papernotes.org/ECCV2024/autonomous_driving/dvlo_deep_visual-lidar_odometry_with_local-to-global_feature_fusion_and_bi-direc/)
+- [note](https://en.papernotes.org/ECCV2024/autonomous_driving/dvlo_deep_visual-lidar_odometry_with_local-to-global_feature_fusion_and_bi-direc/)
+
+**MonoWAD: Weather-Adaptive Diffusion Model for Robust Monocular 3D Object Detection**
+
+- [解读](https://papernotes.org/ECCV2024/autonomous_driving/monowad_weather-adaptive_diffusion_model_for_robust_monocular_3d_object_detectio/)
+- [note](https://en.papernotes.org/ECCV2024/autonomous_driving/monowad_weather-adaptive_diffusion_model_for_robust_monocular_3d_object_detectio/)
+
+**SEED: A Simple and Effective 3D DETR in Point Clouds**
+
+- [解读](https://papernotes.org/ECCV2024/autonomous_driving/seed_a_simple_and_effective_3d_detr_in_point_clouds/)
+- [note](https://en.papernotes.org/ECCV2024/autonomous_driving/seed_a_simple_and_effective_3d_detr_in_point_clouds/)
+
+**T-MAE : Temporal Masked Autoencoders for Point Cloud Representation Learning**
+
+- [解读](https://papernotes.org/ECCV2024/autonomous_driving/t-mae_temporal_masked_autoencoders_for_point_cloud_representation_learning/)
+- [note](https://en.papernotes.org/ECCV2024/autonomous_driving/t-mae_temporal_masked_autoencoders_for_point_cloud_representation_learning/)
 
 **UniTraj: A Unified Framework for Scalable Vehicle Trajectory Prediction**
 
-- [Chinese](https://papernotes.org/ECCV2024/autonomous_driving/unitraj_a_unified_framework_for_scalable_vehicle_trajectory_prediction/)
-- [English](https://en.papernotes.org/ECCV2024/autonomous_driving/unitraj_a_unified_framework_for_scalable_vehicle_trajectory_prediction/)
+- [解读](https://papernotes.org/ECCV2024/autonomous_driving/unitraj_a_unified_framework_for_scalable_vehicle_trajectory_prediction/)
+- [note](https://en.papernotes.org/ECCV2024/autonomous_driving/unitraj_a_unified_framework_for_scalable_vehicle_trajectory_prediction/)
 
 **Risk-Aware Self-consistent Imitation Learning for Trajectory Planning in Autonomous Driving**
 
-- [Chinese](https://papernotes.org/ECCV2024/autonomous_driving/risk-aware_self-consistent_imitation_learning_for_trajectory_planning_in_autonom/)
-- [English](https://en.papernotes.org/ECCV2024/autonomous_driving/risk-aware_self-consistent_imitation_learning_for_trajectory_planning_in_autonom/)
+- [解读](https://papernotes.org/ECCV2024/autonomous_driving/risk-aware_self-consistent_imitation_learning_for_trajectory_planning_in_autonom/)
+- [note](https://en.papernotes.org/ECCV2024/autonomous_driving/risk-aware_self-consistent_imitation_learning_for_trajectory_planning_in_autonom/)
 
 **OccWorld: Learning a 3D Occupancy World Model for Autonomous Driving**
 
-- [Chinese](https://papernotes.org/ECCV2024/autonomous_driving/occworld_learning_a_3d_occupancy_world_model_for_autonomous_driving/)
-- [English](https://en.papernotes.org/ECCV2024/autonomous_driving/occworld_learning_a_3d_occupancy_world_model_for_autonomous_driving/)
+- [解读](https://papernotes.org/ECCV2024/autonomous_driving/occworld_learning_a_3d_occupancy_world_model_for_autonomous_driving/)
+- [note](https://en.papernotes.org/ECCV2024/autonomous_driving/occworld_learning_a_3d_occupancy_world_model_for_autonomous_driving/)
 
 **Rethinking Data Augmentation for Robust LiDAR Semantic Segmentation in Adverse Weather**
 
-- [Chinese](https://papernotes.org/ECCV2024/autonomous_driving/rethinking_data_augmentation_for_robust_lidar_semantic_segmentation_in_adverse_w/)
-- [English](https://en.papernotes.org/ECCV2024/autonomous_driving/rethinking_data_augmentation_for_robust_lidar_semantic_segmentation_in_adverse_w/)
+- [解读](https://papernotes.org/ECCV2024/autonomous_driving/rethinking_data_augmentation_for_robust_lidar_semantic_segmentation_in_adverse_w/)
+- [note](https://en.papernotes.org/ECCV2024/autonomous_driving/rethinking_data_augmentation_for_robust_lidar_semantic_segmentation_in_adverse_w/)
 
 **Neural Volumetric World Models for Autonomous Driving**
 
-- [Chinese](https://papernotes.org/ECCV2024/autonomous_driving/neural_volumetric_world_models_for_autonomous_driving/)
-- [English](https://en.papernotes.org/ECCV2024/autonomous_driving/neural_volumetric_world_models_for_autonomous_driving/)
+- [解读](https://papernotes.org/ECCV2024/autonomous_driving/neural_volumetric_world_models_for_autonomous_driving/)
+- [note](https://en.papernotes.org/ECCV2024/autonomous_driving/neural_volumetric_world_models_for_autonomous_driving/)
 
 **CSOT: Cross-scan Object Transfer for Semi-Supervised LiDAR Object Detection**
 
-- [Chinese](https://papernotes.org/ECCV2024/autonomous_driving/csot_cross-scan_object_transfer_for_semi-supervised_lidar_object_detection/)
-- [English](https://en.papernotes.org/ECCV2024/autonomous_driving/csot_cross-scan_object_transfer_for_semi-supervised_lidar_object_detection/)
+- [解读](https://papernotes.org/ECCV2024/autonomous_driving/csot_cross-scan_object_transfer_for_semi-supervised_lidar_object_detection/)
+- [note](https://en.papernotes.org/ECCV2024/autonomous_driving/csot_cross-scan_object_transfer_for_semi-supervised_lidar_object_detection/)
+
+**Enhancing Vectorized Map Perception with Historical Rasterized Maps**
+
+- [解读](https://papernotes.org/ECCV2024/autonomous_driving/enhancing_vectorized_map_perception_with_historical_rasterized_maps/)
+- [note](https://en.papernotes.org/ECCV2024/autonomous_driving/enhancing_vectorized_map_perception_with_historical_rasterized_maps/)
+
+**Interactive 3D Object Detection with Prompts**
+
+- [解读](https://papernotes.org/ECCV2024/autonomous_driving/interactive_3d_object_detection_with_prompts/)
+- [note](https://en.papernotes.org/ECCV2024/autonomous_driving/interactive_3d_object_detection_with_prompts/)
+
+**Stream Query Denoising for Vectorized HD-Map Construction**
+
+- [解读](https://papernotes.org/ECCV2024/autonomous_driving/stream_query_denoising_for_vectorized_hd-map_construction/)
+- [note](https://en.papernotes.org/ECCV2024/autonomous_driving/stream_query_denoising_for_vectorized_hd-map_construction/)
+
+**Train Till You Drop: Towards Stable and Robust Source-Free Unsupervised 3D Domain Adaptation**
+
+- [解读](https://papernotes.org/ECCV2024/autonomous_driving/train_till_you_drop_towards_stable_and_robust_source-free_unsupervised_3d_domain/)
+- [note](https://en.papernotes.org/ECCV2024/autonomous_driving/train_till_you_drop_towards_stable_and_robust_source-free_unsupervised_3d_domain/)
 
 **OccGen: Generative Multi-modal 3D Occupancy Prediction for Autonomous Driving**
 
-- [Chinese](https://papernotes.org/ECCV2024/autonomous_driving/occgen_generative_multi-modal_3d_occupancy_prediction_for_autonomous_driving/)
-- [English](https://en.papernotes.org/ECCV2024/autonomous_driving/occgen_generative_multi-modal_3d_occupancy_prediction_for_autonomous_driving/)
+- [解读](https://papernotes.org/ECCV2024/autonomous_driving/occgen_generative_multi-modal_3d_occupancy_prediction_for_autonomous_driving/)
+- [note](https://en.papernotes.org/ECCV2024/autonomous_driving/occgen_generative_multi-modal_3d_occupancy_prediction_for_autonomous_driving/)
 
 **SAFE-SIM: Safety-Critical Closed-Loop Traffic Simulation with Diffusion-Controllable Adversaries**
 
-- [Chinese](https://papernotes.org/ECCV2024/autonomous_driving/safe-sim_safety-critical_closed-loop_traffic_simulation_with_diffusion-cont/)
-- [English](https://en.papernotes.org/ECCV2024/autonomous_driving/safe-sim_safety-critical_closed-loop_traffic_simulation_with_diffusion-cont/)
+- [解读](https://papernotes.org/ECCV2024/autonomous_driving/safe-sim_safety-critical_closed-loop_traffic_simulation_with_diffusion-cont/)
+- [note](https://en.papernotes.org/ECCV2024/autonomous_driving/safe-sim_safety-critical_closed-loop_traffic_simulation_with_diffusion-cont/)
 
 **Navigation Instruction Generation with BEV Perception and Large Language Models**
 
-- [Chinese](https://papernotes.org/ECCV2024/autonomous_driving/navigation_instruction_generation_with_bev_perception_and_large_language_models/)
-- [English](https://en.papernotes.org/ECCV2024/autonomous_driving/navigation_instruction_generation_with_bev_perception_and_large_language_models/)
+- [解读](https://papernotes.org/ECCV2024/autonomous_driving/navigation_instruction_generation_with_bev_perception_and_large_language_models/)
+- [note](https://en.papernotes.org/ECCV2024/autonomous_driving/navigation_instruction_generation_with_bev_perception_and_large_language_models/)
 
 **UniM2AE: Multi-modal Masked Autoencoders with Unified 3D Representation for 3D Perception in Autonomous Driving**
 
-- [Chinese](https://papernotes.org/ECCV2024/autonomous_driving/unim2ae_multi-modal_masked_autoencoders_with_unified_3d_representation_for_3d_pe/)
-- [English](https://en.papernotes.org/ECCV2024/autonomous_driving/unim2ae_multi-modal_masked_autoencoders_with_unified_3d_representation_for_3d_pe/)
+- [解读](https://papernotes.org/ECCV2024/autonomous_driving/unim2ae_multi-modal_masked_autoencoders_with_unified_3d_representation_for_3d_pe/)
+- [note](https://en.papernotes.org/ECCV2024/autonomous_driving/unim2ae_multi-modal_masked_autoencoders_with_unified_3d_representation_for_3d_pe/)
+
+**Camera Height Doesn&apos;t Change: Unsupervised Training for Metric Monocular Road-Scene Depth Estimation**
+
+- [解读](https://papernotes.org/ECCV2024/autonomous_driving/camera_height_doesnapost_change_unsupervised_training_for_metric_monocular_road-/)
+- [note](https://en.papernotes.org/ECCV2024/autonomous_driving/camera_height_doesnapost_change_unsupervised_training_for_metric_monocular_road-/)
 
 **Improving Agent Behaviors with RL Fine-Tuning for Autonomous Driving**
 
-- [Chinese](https://papernotes.org/ECCV2024/autonomous_driving/improving_agent_behaviors_with_rl_fine-tuning_for_autonomous_driving/)
-- [English](https://en.papernotes.org/ECCV2024/autonomous_driving/improving_agent_behaviors_with_rl_fine-tuning_for_autonomous_driving/)
+- [解读](https://papernotes.org/ECCV2024/autonomous_driving/improving_agent_behaviors_with_rl_fine-tuning_for_autonomous_driving/)
+- [note](https://en.papernotes.org/ECCV2024/autonomous_driving/improving_agent_behaviors_with_rl_fine-tuning_for_autonomous_driving/)
 
 **Equivariant Spatio-temporal Self-supervision for LiDAR Object Detection**
 
-- [Chinese](https://papernotes.org/ECCV2024/autonomous_driving/equivariant_spatio-temporal_self-supervision_for_lidar_object_detection/)
-- [English](https://en.papernotes.org/ECCV2024/autonomous_driving/equivariant_spatio-temporal_self-supervision_for_lidar_object_detection/)
+- [解读](https://papernotes.org/ECCV2024/autonomous_driving/equivariant_spatio-temporal_self-supervision_for_lidar_object_detection/)
+- [note](https://en.papernotes.org/ECCV2024/autonomous_driving/equivariant_spatio-temporal_self-supervision_for_lidar_object_detection/)
+
+**OPEN: Object-Wise Position Embedding for Multi-view 3D Object Detection**
+
+- [解读](https://papernotes.org/ECCV2024/autonomous_driving/open_object-wise_position_embedding_for_multi-view_3d_object_detection/)
+- [note](https://en.papernotes.org/ECCV2024/autonomous_driving/open_object-wise_position_embedding_for_multi-view_3d_object_detection/)
 
 **Reason2Drive: Towards Interpretable and Chain-Based Reasoning for Autonomous Driving**
 
-- [Chinese](https://papernotes.org/ECCV2024/autonomous_driving/reason2drive_towards_interpretable_and_chainbased_reasoning/)
-- [English](https://en.papernotes.org/ECCV2024/autonomous_driving/reason2drive_towards_interpretable_and_chainbased_reasoning/)
+- [解读](https://papernotes.org/ECCV2024/autonomous_driving/reason2drive_towards_interpretable_and_chainbased_reasoning/)
+- [note](https://en.papernotes.org/ECCV2024/autonomous_driving/reason2drive_towards_interpretable_and_chainbased_reasoning/)
+
+**TCC-Det: Temporarily Consistent Cues for Weakly-Supervised 3D Detection**
+
+- [解读](https://papernotes.org/ECCV2024/autonomous_driving/tcc-det_temporarily_consistent_cues_for_weakly-supervised_3d_detection/)
+- [note](https://en.papernotes.org/ECCV2024/autonomous_driving/tcc-det_temporarily_consistent_cues_for_weakly-supervised_3d_detection/)
 
 **GraphBEV: Towards Robust BEV Feature Alignment for Multi-modal 3D Object Detection**
 
-- [Chinese](https://papernotes.org/ECCV2024/autonomous_driving/graphbev_towards_robust_bev_feature_alignment_for_multi-modal_3d_object_detectio/)
-- [English](https://en.papernotes.org/ECCV2024/autonomous_driving/graphbev_towards_robust_bev_feature_alignment_for_multi-modal_3d_object_detectio/)
+- [解读](https://papernotes.org/ECCV2024/autonomous_driving/graphbev_towards_robust_bev_feature_alignment_for_multi-modal_3d_object_detectio/)
+- [note](https://en.papernotes.org/ECCV2024/autonomous_driving/graphbev_towards_robust_bev_feature_alignment_for_multi-modal_3d_object_detectio/)
 
 **GaussianFormer: Scene as Gaussians for Vision-Based 3D Semantic Occupancy Prediction**
 
-- [Chinese](https://papernotes.org/ECCV2024/autonomous_driving/gaussianformer_scene_as_gaussians_for_vision-based_3d_semantic_occupancy_predict/)
-- [English](https://en.papernotes.org/ECCV2024/autonomous_driving/gaussianformer_scene_as_gaussians_for_vision-based_3d_semantic_occupancy_predict/)
+- [解读](https://papernotes.org/ECCV2024/autonomous_driving/gaussianformer_scene_as_gaussians_for_vision-based_3d_semantic_occupancy_predict/)
+- [note](https://en.papernotes.org/ECCV2024/autonomous_driving/gaussianformer_scene_as_gaussians_for_vision-based_3d_semantic_occupancy_predict/)
+
+**Reliable Spatial-Temporal Voxels For Multi-modal Test-Time Adaptation**
+
+- [解读](https://papernotes.org/ECCV2024/autonomous_driving/reliable_spatial-temporal_voxels_for_multi-modal_test-time_adaptation/)
+- [note](https://en.papernotes.org/ECCV2024/autonomous_driving/reliable_spatial-temporal_voxels_for_multi-modal_test-time_adaptation/)
+
+**ScatterFormer: Efficient Voxel Transformer with Scattered Linear Attention**
+
+- [解读](https://papernotes.org/ECCV2024/autonomous_driving/scatterformer_efficient_voxel_transformer_with_scattered_linear_attention/)
+- [note](https://en.papernotes.org/ECCV2024/autonomous_driving/scatterformer_efficient_voxel_transformer_with_scattered_linear_attention/)
+
+**LiveHPS++: Robust and Coherent Motion Capture in Dynamic Free Environment**
+
+- [解读](https://papernotes.org/ECCV2024/autonomous_driving/livehps_robust_and_coherent_motion_capture_in_dynamic_free_environment/)
+- [note](https://en.papernotes.org/ECCV2024/autonomous_driving/livehps_robust_and_coherent_motion_capture_in_dynamic_free_environment/)
 
 **Optimizing Diffusion Models for Joint Trajectory Prediction and Controllable Generation**
 
-- [Chinese](https://papernotes.org/ECCV2024/autonomous_driving/optimizing_diffusion_models_for_joint_trajectory_prediction_and_controllable_gen/)
-- [English](https://en.papernotes.org/ECCV2024/autonomous_driving/optimizing_diffusion_models_for_joint_trajectory_prediction_and_controllable_gen/)
+- [解读](https://papernotes.org/ECCV2024/autonomous_driving/optimizing_diffusion_models_for_joint_trajectory_prediction_and_controllable_gen/)
+- [note](https://en.papernotes.org/ECCV2024/autonomous_driving/optimizing_diffusion_models_for_joint_trajectory_prediction_and_controllable_gen/)
 
 **Progressive Pretext Task Learning for Human Trajectory Prediction**
 
-- [Chinese](https://papernotes.org/ECCV2024/autonomous_driving/progressive_pretext_task_learning_for_human_trajectory_prediction/)
-- [English](https://en.papernotes.org/ECCV2024/autonomous_driving/progressive_pretext_task_learning_for_human_trajectory_prediction/)
+- [解读](https://papernotes.org/ECCV2024/autonomous_driving/progressive_pretext_task_learning_for_human_trajectory_prediction/)
+- [note](https://en.papernotes.org/ECCV2024/autonomous_driving/progressive_pretext_task_learning_for_human_trajectory_prediction/)
 
 **NeuroNCAP: Photorealistic Closed-Loop Safety Testing for Autonomous Driving**
 
-- [Chinese](https://papernotes.org/ECCV2024/autonomous_driving/neuroncap_photorealistic_closed-loop_safety_testing_for_autonomous_driving/)
-- [English](https://en.papernotes.org/ECCV2024/autonomous_driving/neuroncap_photorealistic_closed-loop_safety_testing_for_autonomous_driving/)
+- [解读](https://papernotes.org/ECCV2024/autonomous_driving/neuroncap_photorealistic_closed-loop_safety_testing_for_autonomous_driving/)
+- [note](https://en.papernotes.org/ECCV2024/autonomous_driving/neuroncap_photorealistic_closed-loop_safety_testing_for_autonomous_driving/)
 
 **Monocular Occupancy Prediction for Scalable Indoor Scenes**
 
-- [Chinese](https://papernotes.org/ECCV2024/autonomous_driving/monocular_occupancy_prediction_for_scalable_indoor_scenes/)
-- [English](https://en.papernotes.org/ECCV2024/autonomous_driving/monocular_occupancy_prediction_for_scalable_indoor_scenes/)
+- [解读](https://papernotes.org/ECCV2024/autonomous_driving/monocular_occupancy_prediction_for_scalable_indoor_scenes/)
+- [note](https://en.papernotes.org/ECCV2024/autonomous_driving/monocular_occupancy_prediction_for_scalable_indoor_scenes/)
+
+<p align="right"><a href="#top">⬆ Back to top</a></p>
+
+---
+
+<a id="3d_reconstruction"></a>
+
+## 🧱 3D Reconstruction & Rendering · `3d_reconstruction` · 61 papers
+
+**A Probability-guided Sampler for Neural Implicit Surface Rendering**
+
+- Paper: <https://arxiv.org/abs/2506.08619>
+- [解读](https://papernotes.org/ECCV2024/3d_reconstruction/a_probabilityguided_sampler_for_neural_implicit_surface_rend/)
+- [note](https://en.papernotes.org/ECCV2024/3d_reconstruction/a_probabilityguided_sampler_for_neural_implicit_surface_rend/)
+
+**G3R: Gradient Guided Generalizable Reconstruction**
+
+- Paper: <https://arxiv.org/abs/2409.19405>
+- [解读](https://papernotes.org/ECCV2024/3d_reconstruction/g3r_gradient_guided_generalizable_reconstruction/)
+- [note](https://en.papernotes.org/ECCV2024/3d_reconstruction/g3r_gradient_guided_generalizable_reconstruction/)
+
+**Deblur e-NeRF: NeRF from Motion-Blurred Events under High-speed or Low-light Conditions**
+
+- Paper: <https://arxiv.org/abs/2409.17988v1>
+- [解读](https://papernotes.org/ECCV2024/3d_reconstruction/deblur_e-nerf_nerf_from_motion-blurred_events_under_high-speed_or_low-light_cond/)
+- [note](https://en.papernotes.org/ECCV2024/3d_reconstruction/deblur_e-nerf_nerf_from_motion-blurred_events_under_high-speed_or_low-light_cond/)
+
+**Flash Cache: Reducing Bias in Radiance Cache Based Inverse Rendering**
+
+- Paper: <https://arxiv.org/abs/2409.05867v1>
+- [解读](https://papernotes.org/ECCV2024/3d_reconstruction/flash_cache_reducing_bias_in_radiance_cache_based_inverse_rendering/)
+- [note](https://en.papernotes.org/ECCV2024/3d_reconstruction/flash_cache_reducing_bias_in_radiance_cache_based_inverse_rendering/)
+
+**Differentiable Convex Polyhedra Optimization from Multi-view Images**
+
+- Paper: <https://arxiv.org/abs/2407.15686v1>
+- [解读](https://papernotes.org/ECCV2024/3d_reconstruction/differentiable_convex_polyhedra_optimization_from_multi-view_images/)
+- [note](https://en.papernotes.org/ECCV2024/3d_reconstruction/differentiable_convex_polyhedra_optimization_from_multi-view_images/)
+
+**Implicit Filtering for Learning Neural Signed Distance Functions from 3D Point Clouds**
+
+- Paper: <https://arxiv.org/abs/2407.13342>
+- [解读](https://papernotes.org/ECCV2024/3d_reconstruction/implicit_filtering_for_learning_neural_signed_distance_functions_from_3d_point_c/)
+- [note](https://en.papernotes.org/ECCV2024/3d_reconstruction/implicit_filtering_for_learning_neural_signed_distance_functions_from_3d_point_c/)
+
+**Efficient Depth-Guided Urban View Synthesis**
+
+- Paper: <https://arxiv.org/abs/2407.12395v2>
+- [解读](https://papernotes.org/ECCV2024/3d_reconstruction/efficient_depth-guided_urban_view_synthesis/)
+- [note](https://en.papernotes.org/ECCV2024/3d_reconstruction/efficient_depth-guided_urban_view_synthesis/)
+
+**Dynamic Neural Radiance Field from Defocused Monocular Video**
+
+- Paper: <https://arxiv.org/abs/2407.05586v2>
+- [解读](https://papernotes.org/ECCV2024/3d_reconstruction/dynamic_neural_radiance_field_from_defocused_monocular_video/)
+- [note](https://en.papernotes.org/ECCV2024/3d_reconstruction/dynamic_neural_radiance_field_from_defocused_monocular_video/)
+
+**LaRa: Efficient Large-Baseline Radiance Fields**
+
+- Paper: <https://arxiv.org/abs/2407.04699v2>
+- Project: <https://apchenstu.github.io/LaRa/>
+- [解读](https://papernotes.org/ECCV2024/3d_reconstruction/lara_efficient_large-baseline_radiance_fields/)
+- [note](https://en.papernotes.org/ECCV2024/3d_reconstruction/lara_efficient_large-baseline_radiance_fields/)
+
+**MegaScenes: Scene-Level View Synthesis at Scale**
+
+- Paper: <https://arxiv.org/abs/2406.11819v2>
+- Project: <https://megascenes.github.io>
+- [解读](https://papernotes.org/ECCV2024/3d_reconstruction/megascenes_scene-level_view_synthesis_at_scale/)
+- [note](https://en.papernotes.org/ECCV2024/3d_reconstruction/megascenes_scene-level_view_synthesis_at_scale/)
+
+**MVSGaussian: Fast Generalizable Gaussian Splatting Reconstruction from Multi-View Stereo**
+
+- Paper: <https://arxiv.org/abs/2405.12218v3>
+- [解读](https://papernotes.org/ECCV2024/3d_reconstruction/mvsgaussian_fast_generalizable_gaussian_splatting_reconstruction_from_multi-view/)
+- [note](https://en.papernotes.org/ECCV2024/3d_reconstruction/mvsgaussian_fast_generalizable_gaussian_splatting_reconstruction_from_multi-view/)
+
+**CoR-GS: Sparse-View 3D Gaussian Splatting via Co-regularization**
+
+- Paper: <https://arxiv.org/abs/2405.12110v2>
+- [解读](https://papernotes.org/ECCV2024/3d_reconstruction/cor-gs_sparse-view_3d_gaussian_splatting_via_co-regularization/)
+- [note](https://en.papernotes.org/ECCV2024/3d_reconstruction/cor-gs_sparse-view_3d_gaussian_splatting_via_co-regularization/)
+
+**SAGS: Structure-Aware 3D Gaussian Splatting**
+
+- Paper: <https://arxiv.org/abs/2404.19149v1>
+- Project: <https://eververas.github.io/SAGS/>
+- [解读](https://papernotes.org/ECCV2024/3d_reconstruction/sags_structure-aware_3d_gaussian_splatting/)
+- [note](https://en.papernotes.org/ECCV2024/3d_reconstruction/sags_structure-aware_3d_gaussian_splatting/)
+
+**DATENeRF: Depth-Aware Text-Based Editing of NeRFs**
+
+- Paper: <https://arxiv.org/abs/2404.04526v2>
+- [解读](https://papernotes.org/ECCV2024/3d_reconstruction/datenerf_depth-aware_text-based_editing_of_nerfs/)
+- [note](https://en.papernotes.org/ECCV2024/3d_reconstruction/datenerf_depth-aware_text-based_editing_of_nerfs/)
+
+**Zero-Shot Multi-object Scene Completion**
+
+- Paper: <https://arxiv.org/abs/2403.14628v2>
+- [解读](https://papernotes.org/ECCV2024/3d_reconstruction/zero-shot_multi-object_scene_completion/)
+- [note](https://en.papernotes.org/ECCV2024/3d_reconstruction/zero-shot_multi-object_scene_completion/)
+
+**MVSplat: Efficient 3D Gaussian Splatting from Sparse Multi-view Images**
+
+- Paper: <https://arxiv.org/abs/2403.14627v2>
+- [解读](https://papernotes.org/ECCV2024/3d_reconstruction/mvsplat_efficient_3d_gaussian_splatting_from_sparse_multi-view_images/)
+- [note](https://en.papernotes.org/ECCV2024/3d_reconstruction/mvsplat_efficient_3d_gaussian_splatting_from_sparse_multi-view_images/)
+
+**BAD-Gaussians: Bundle Adjusted Deblur Gaussian Splatting**
+
+- Paper: <https://arxiv.org/abs/2403.11831v2>
+- Project: <https://lingzhezhao.github.io/BAD-Gaussians/>
+- [解读](https://papernotes.org/ECCV2024/3d_reconstruction/bad-gaussians_bundle_adjusted_deblur_gaussian_splatting/)
+- [note](https://en.papernotes.org/ECCV2024/3d_reconstruction/bad-gaussians_bundle_adjusted_deblur_gaussian_splatting/)
+
+**Analytic-Splatting: Anti-Aliased 3D Gaussian Splatting via Analytic Integration**
+
+- Paper: <https://arxiv.org/abs/2403.11056v2>
+- [解读](https://papernotes.org/ECCV2024/3d_reconstruction/analytic-splatting_anti-aliased_3d_gaussian_splatting_via_analytic_integration/)
+- [note](https://en.papernotes.org/ECCV2024/3d_reconstruction/analytic-splatting_anti-aliased_3d_gaussian_splatting_via_analytic_integration/)
+
+**CaesarNeRF: Calibrated Semantic Representation for Few-Shot Generalizable Neural Rendering**
+
+- Paper: <https://arxiv.org/abs/2311.15510>
+- [解读](https://papernotes.org/ECCV2024/3d_reconstruction/caesarnerf_calibrated_semantic_representation_for_few-shot_generalizable_neural_/)
+- [note](https://en.papernotes.org/ECCV2024/3d_reconstruction/caesarnerf_calibrated_semantic_representation_for_few-shot_generalizable_neural_/)
+
+**A Compact Dynamic 3D Gaussian Representation for Real-Time Dynamic View Synthesis**
+
+- Paper: <https://arxiv.org/abs/2311.12897>
+- [解读](https://papernotes.org/ECCV2024/3d_reconstruction/a_compact_dynamic_3d_gaussian_representation_for_realtime_dy/)
+- [note](https://en.papernotes.org/ECCV2024/3d_reconstruction/a_compact_dynamic_3d_gaussian_representation_for_realtime_dy/)
+
+**3D Reconstruction of Objects in Hands without Real World 3D Supervision**
+
+- Paper: <https://arxiv.org/abs/2305.03036>
+- [解读](https://papernotes.org/ECCV2024/3d_reconstruction/3d_reconstruction_of_objects_in_hands_without_real_world_3d/)
+- [note](https://en.papernotes.org/ECCV2024/3d_reconstruction/3d_reconstruction_of_objects_in_hands_without_real_world_3d/)
+
+**SplatFields: Neural Gaussian Splats for Sparse 3D and 4D Reconstruction**
+
+- [解读](https://papernotes.org/ECCV2024/3d_reconstruction/splatfields_neural_gaussian_splats_for_sparse_3d_and_4d_reconstruction/)
+- [note](https://en.papernotes.org/ECCV2024/3d_reconstruction/splatfields_neural_gaussian_splats_for_sparse_3d_and_4d_reconstruction/)
+
+**Surface Reconstruction from 3D Gaussian Splatting via Local Structural Hints**
+
+- [解读](https://papernotes.org/ECCV2024/3d_reconstruction/surface_reconstruction_from_3d_gaussian_splatting_via_local_structural_hints/)
+- [note](https://en.papernotes.org/ECCV2024/3d_reconstruction/surface_reconstruction_from_3d_gaussian_splatting_via_local_structural_hints/)
+
+**Reconstruction and Simulation of Elastic Objects with Spring-Mass 3D Gaussians**
+
+- [解读](https://papernotes.org/ECCV2024/3d_reconstruction/reconstruction_and_simulation_of_elastic_objects_with_spring-mass_3d_gaussians/)
+- [note](https://en.papernotes.org/ECCV2024/3d_reconstruction/reconstruction_and_simulation_of_elastic_objects_with_spring-mass_3d_gaussians/)
+
+**Taming Latent Diffusion Model for Neural Radiance Field Inpainting**
+
+- [解读](https://papernotes.org/ECCV2024/3d_reconstruction/taming_latent_diffusion_model_for_neural_radiance_field_inpainting/)
+- [note](https://en.papernotes.org/ECCV2024/3d_reconstruction/taming_latent_diffusion_model_for_neural_radiance_field_inpainting/)
+
+**Learning 3D Geometry and Feature Consistent Gaussian Splatting for Object Removal**
+
+- [解读](https://papernotes.org/ECCV2024/3d_reconstruction/learning_3d_geometry_and_feature_consistent_gaussian_splatting_for_object_remova/)
+- [note](https://en.papernotes.org/ECCV2024/3d_reconstruction/learning_3d_geometry_and_feature_consistent_gaussian_splatting_for_object_remova/)
+
+**High-Resolution and Few-Shot View Synthesis from Asymmetric Dual-Lens Inputs**
+
+- [解读](https://papernotes.org/ECCV2024/3d_reconstruction/high-resolution_and_few-shot_view_synthesis_from_asymmetric_dual-lens_inputs/)
+- [note](https://en.papernotes.org/ECCV2024/3d_reconstruction/high-resolution_and_few-shot_view_synthesis_from_asymmetric_dual-lens_inputs/)
+
+**HAC: Hash-Grid Assisted Context for 3D Gaussian Splatting Compression**
+
+- [解读](https://papernotes.org/ECCV2024/3d_reconstruction/hac_hash-grid_assisted_context_for_3d_gaussian_splatting_compression/)
+- [note](https://en.papernotes.org/ECCV2024/3d_reconstruction/hac_hash-grid_assisted_context_for_3d_gaussian_splatting_compression/)
+
+**PISR: Polarimetric Neural Implicit Surface Reconstruction for Textureless and Specular Objects**
+
+- [解读](https://papernotes.org/ECCV2024/3d_reconstruction/pisr_polarimetric_neural_implicit_surface_reconstruction_for_textureless_and_spe/)
+- [note](https://en.papernotes.org/ECCV2024/3d_reconstruction/pisr_polarimetric_neural_implicit_surface_reconstruction_for_textureless_and_spe/)
+
+**MaRINeR: Enhancing Novel Views by Matching Rendered Images with Nearby References**
+
+- [解读](https://papernotes.org/ECCV2024/3d_reconstruction/mariner_enhancing_novel_views_by_matching_rendered_images_with_nearby_references/)
+- [note](https://en.papernotes.org/ECCV2024/3d_reconstruction/mariner_enhancing_novel_views_by_matching_rendered_images_with_nearby_references/)
+
+**Mesh2NeRF: Direct Mesh Supervision for Neural Radiance Field Representation and Generation**
+
+- [解读](https://papernotes.org/ECCV2024/3d_reconstruction/mesh2nerf_direct_mesh_supervision_for_neural_radiance_field_representation_and_g/)
+- [note](https://en.papernotes.org/ECCV2024/3d_reconstruction/mesh2nerf_direct_mesh_supervision_for_neural_radiance_field_representation_and_g/)
+
+**SlotLifter: Slot-Guided Feature Lifting for Learning Object-Centric Radiance Fields**
+
+- [解读](https://papernotes.org/ECCV2024/3d_reconstruction/slotlifter_slot-guided_feature_lifting_for_learning_object-centric_radiance_fiel/)
+- [note](https://en.papernotes.org/ECCV2024/3d_reconstruction/slotlifter_slot-guided_feature_lifting_for_learning_object-centric_radiance_fiel/)
+
+**RoGUENeRF: A Robust Geometry-Consistent Universal Enhancer for NeRF**
+
+- [解读](https://papernotes.org/ECCV2024/3d_reconstruction/roguenerf_a_robust_geometry-consistent_universal_enhancer_for_nerf/)
+- [note](https://en.papernotes.org/ECCV2024/3d_reconstruction/roguenerf_a_robust_geometry-consistent_universal_enhancer_for_nerf/)
+
+**TrackNeRF: Bundle Adjusting NeRF from Sparse and Noisy Views via Feature Tracks**
+
+- [解读](https://papernotes.org/ECCV2024/3d_reconstruction/tracknerf_bundle_adjusting_nerf_from_sparse_and_noisy_views_via_feature_tracks/)
+- [note](https://en.papernotes.org/ECCV2024/3d_reconstruction/tracknerf_bundle_adjusting_nerf_from_sparse_and_noisy_views_via_feature_tracks/)
+
+**Explicitly Guided Information Interaction Network for Cross-Modal Point Cloud Completion**
+
+- [解读](https://papernotes.org/ECCV2024/3d_reconstruction/explicitly_guided_information_interaction_network_for_cross-modal_point_cloud_co/)
+- [note](https://en.papernotes.org/ECCV2024/3d_reconstruction/explicitly_guided_information_interaction_network_for_cross-modal_point_cloud_co/)
+
+**GAURA: Generalizable Approach for Unified Restoration and Rendering of Arbitrary Views**
+
+- [解读](https://papernotes.org/ECCV2024/3d_reconstruction/gaura_generalizable_approach_for_unified_restoration_and_rendering_of_arbitrary_/)
+- [note](https://en.papernotes.org/ECCV2024/3d_reconstruction/gaura_generalizable_approach_for_unified_restoration_and_rendering_of_arbitrary_/)
+
+**3iGS: Factorised Tensorial Illumination for 3D Gaussian Splatting**
+
+- [解读](https://papernotes.org/ECCV2024/3d_reconstruction/3igs_factorised_tensorial_illumination_for_3d_gaussian_splatting/)
+- [note](https://en.papernotes.org/ECCV2024/3d_reconstruction/3igs_factorised_tensorial_illumination_for_3d_gaussian_splatting/)
+
+**Ray-Distance Volume Rendering for Neural Scene Reconstruction**
+
+- [解读](https://papernotes.org/ECCV2024/3d_reconstruction/ray-distance_volume_rendering_for_neural_scene_reconstruction/)
+- [note](https://en.papernotes.org/ECCV2024/3d_reconstruction/ray-distance_volume_rendering_for_neural_scene_reconstruction/)
+
+**Per-Gaussian Embedding-Based Deformation for Deformable 3D Gaussian Splatting**
+
+- [解读](https://papernotes.org/ECCV2024/3d_reconstruction/per-gaussian_embedding-based_deformation_for_deformable_3d_gaussian_splatting/)
+- [note](https://en.papernotes.org/ECCV2024/3d_reconstruction/per-gaussian_embedding-based_deformation_for_deformable_3d_gaussian_splatting/)
+
+**GRM: Large Gaussian Reconstruction Model for Efficient 3D Reconstruction and Generation**
+
+- [解读](https://papernotes.org/ECCV2024/3d_reconstruction/grm_large_gaussian_reconstruction_model_for_efficient_3d_reconstruction_and_gene/)
+- [note](https://en.papernotes.org/ECCV2024/3d_reconstruction/grm_large_gaussian_reconstruction_model_for_efficient_3d_reconstruction_and_gene/)
+
+**Omni-Recon: Harnessing Image-Based Rendering for General-Purpose Neural Radiance Fields**
+
+- [解读](https://papernotes.org/ECCV2024/3d_reconstruction/omni-recon_harnessing_image-based_rendering_for_general-purpose_neural_radiance_/)
+- [note](https://en.papernotes.org/ECCV2024/3d_reconstruction/omni-recon_harnessing_image-based_rendering_for_general-purpose_neural_radiance_/)
+
+**Deceptive-NeRF/3DGS: Diffusion-Generated Pseudo-observations for High-Quality Sparse-View Reconstruction**
+
+- [解读](https://papernotes.org/ECCV2024/3d_reconstruction/deceptive-nerf3dgs_diffusion-generated_pseudo-observations_for_high-quality_spar/)
+- [note](https://en.papernotes.org/ECCV2024/3d_reconstruction/deceptive-nerf3dgs_diffusion-generated_pseudo-observations_for_high-quality_spar/)
+
+**CityGaussian: Real-Time High-Quality Large-Scale Scene Rendering with Gaussians**
+
+- [解读](https://papernotes.org/ECCV2024/3d_reconstruction/citygaussian_real-time_high-quality_large-scale_scene_rendering_with_gaussians/)
+- [note](https://en.papernotes.org/ECCV2024/3d_reconstruction/citygaussian_real-time_high-quality_large-scale_scene_rendering_with_gaussians/)
+
+**LEIA: Latent View-Invariant Embeddings for Implicit 3D Articulation**
+
+- [解读](https://papernotes.org/ECCV2024/3d_reconstruction/leia_latent_view-invariant_embeddings_for_implicit_3d_articulation/)
+- [note](https://en.papernotes.org/ECCV2024/3d_reconstruction/leia_latent_view-invariant_embeddings_for_implicit_3d_articulation/)
+
+**MVDiffusion++: A Dense High-Resolution Multi-view Diffusion Model for Single or Sparse-View 3D Object Reconstruction**
+
+- [解读](https://papernotes.org/ECCV2024/3d_reconstruction/mvdiffusion_a_dense_high-resolution_multi-view_diffusion_model_for_single_or_spa/)
+- [note](https://en.papernotes.org/ECCV2024/3d_reconstruction/mvdiffusion_a_dense_high-resolution_multi-view_diffusion_model_for_single_or_spa/)
+
+**Invertible Neural Warp for NeRF**
+
+- [解读](https://papernotes.org/ECCV2024/3d_reconstruction/invertible_neural_warp_for_nerf/)
+- [note](https://en.papernotes.org/ECCV2024/3d_reconstruction/invertible_neural_warp_for_nerf/)
+
+**On the Error Analysis of 3D Gaussian Splatting and an Optimal Projection Strategy**
+
+- [解读](https://papernotes.org/ECCV2024/3d_reconstruction/on_the_error_analysis_of_3d_gaussian_splatting_and_an_optimal_projection_strateg/)
+- [note](https://en.papernotes.org/ECCV2024/3d_reconstruction/on_the_error_analysis_of_3d_gaussian_splatting_and_an_optimal_projection_strateg/)
+
+**Pixel-GS: Density Control with Pixel-Aware Gradient for 3D Gaussian Splatting**
+
+- [解读](https://papernotes.org/ECCV2024/3d_reconstruction/pixel-gs_density_control_with_pixel-aware_gradient_for_3d_gaussian_splatting/)
+- [note](https://en.papernotes.org/ECCV2024/3d_reconstruction/pixel-gs_density_control_with_pixel-aware_gradient_for_3d_gaussian_splatting/)
+
+**Analysis-by-Synthesis Transformer for Single-View 3D Reconstruction**
+
+- [解读](https://papernotes.org/ECCV2024/3d_reconstruction/analysis-by-synthesis_transformer_for_single-view_3d_reconstruction/)
+- [note](https://en.papernotes.org/ECCV2024/3d_reconstruction/analysis-by-synthesis_transformer_for_single-view_3d_reconstruction/)
+
+**Flying with Photons: Rendering Novel Views of Propagating Light**
+
+- [解读](https://papernotes.org/ECCV2024/3d_reconstruction/flying_with_photons_rendering_novel_views_of_propagating_light/)
+- [note](https://en.papernotes.org/ECCV2024/3d_reconstruction/flying_with_photons_rendering_novel_views_of_propagating_light/)
+
+**NGP-RT: Fusing Multi-level Hash Features with Lightweight Attention for Real-Time Novel View Synthesis**
+
+- [解读](https://papernotes.org/ECCV2024/3d_reconstruction/ngp-rt_fusing_multi-level_hash_features_with_lightweight_attention_for_real-time/)
+- [note](https://en.papernotes.org/ECCV2024/3d_reconstruction/ngp-rt_fusing_multi-level_hash_features_with_lightweight_attention_for_real-time/)
+
+**Vista3D: Unravel the 3D Darkside of a Single Image**
+
+- [解读](https://papernotes.org/ECCV2024/3d_reconstruction/vista3d_unravel_the_3d_darkside_of_a_single_image/)
+- [note](https://en.papernotes.org/ECCV2024/3d_reconstruction/vista3d_unravel_the_3d_darkside_of_a_single_image/)
+
+**G2fR: Frequency Regularization in Grid-Based Feature Encoding Neural Radiance Fields**
+
+- [解读](https://papernotes.org/ECCV2024/3d_reconstruction/g2fr_frequency_regularization_in_grid-based_feature_encoding_neural_radiance_fie/)
+- [note](https://en.papernotes.org/ECCV2024/3d_reconstruction/g2fr_frequency_regularization_in_grid-based_feature_encoding_neural_radiance_fie/)
+
+**GS-LRM: Large Reconstruction Model for 3D Gaussian Splatting**
+
+- [解读](https://papernotes.org/ECCV2024/3d_reconstruction/gs-lrm_large_reconstruction_model_for_3d_gaussian_splatting/)
+- [note](https://en.papernotes.org/ECCV2024/3d_reconstruction/gs-lrm_large_reconstruction_model_for_3d_gaussian_splatting/)
+
+**Texture-GS: Disentangling the Geometry and Texture for 3D Gaussian Splatting Editing**
+
+- [解读](https://papernotes.org/ECCV2024/3d_reconstruction/texture-gs_disentangling_the_geometry_and_texture_for_3d_gaussian_splatting_edit/)
+- [note](https://en.papernotes.org/ECCV2024/3d_reconstruction/texture-gs_disentangling_the_geometry_and_texture_for_3d_gaussian_splatting_edit/)
+
+**Thermal3D-GS: Physics-Induced 3D Gaussians for Thermal Infrared Novel-View Synthesis**
+
+- [解读](https://papernotes.org/ECCV2024/3d_reconstruction/thermal3d-gs_physics-induced_3d_gaussians_for_thermal_infrared_novel-view_synthe/)
+- [note](https://en.papernotes.org/ECCV2024/3d_reconstruction/thermal3d-gs_physics-induced_3d_gaussians_for_thermal_infrared_novel-view_synthe/)
+
+**Lagrangian Hashing for Compressed Neural Field Representations**
+
+- [解读](https://papernotes.org/ECCV2024/3d_reconstruction/lagrangian_hashing_for_compressed_neural_field_representations/)
+- [note](https://en.papernotes.org/ECCV2024/3d_reconstruction/lagrangian_hashing_for_compressed_neural_field_representations/)
+
+**MeshFeat: Multi-resolution Features for Neural Fields on Meshes**
+
+- [解读](https://papernotes.org/ECCV2024/3d_reconstruction/meshfeat_multi-resolution_features_for_neural_fields_on_meshes/)
+- [note](https://en.papernotes.org/ECCV2024/3d_reconstruction/meshfeat_multi-resolution_features_for_neural_fields_on_meshes/)
+
+**3DEgo: 3D Editing on the Go!**
+
+- [解读](https://papernotes.org/ECCV2024/3d_reconstruction/3dego_3d_editing_on_the_go/)
+- [note](https://en.papernotes.org/ECCV2024/3d_reconstruction/3dego_3d_editing_on_the_go/)
+
+**CoherentGS: Sparse Novel View Synthesis with Coherent 3D Gaussians**
+
+- [解读](https://papernotes.org/ECCV2024/3d_reconstruction/coherentgs_sparse_novel_view_synthesis_with_coherent_3d_gaussians/)
+- [note](https://en.papernotes.org/ECCV2024/3d_reconstruction/coherentgs_sparse_novel_view_synthesis_with_coherent_3d_gaussians/)
+
+**BeNeRF: Neural Radiance Fields from a Single Blurry Image and Event Stream**
+
+- [解读](https://papernotes.org/ECCV2024/3d_reconstruction/benerf_neural_radiance_fields_from_a_single_blurry_image_and_event_stream/)
+- [note](https://en.papernotes.org/ECCV2024/3d_reconstruction/benerf_neural_radiance_fields_from_a_single_blurry_image_and_event_stream/)
 
 <p align="right"><a href="#top">⬆ Back to top</a></p>
 
@@ -2213,232 +1820,294 @@
 
 <a id="segmentation"></a>
 
-## ✂️ Segmentation · `segmentation` · 42 papers
+## ✂️ Segmentation · `segmentation` · 54 papers
 
-**Plain-Det: A Plain Multi-dataset Object Detector**
+**VISA: Reasoning Video Object Segmentation via Large Language Models**
 
-- Paper: <https://arxiv.org/abs/2407.10083v1>
-- Code: <https://github.com/ChengShiest/Plain-Det>
-- [Chinese](https://papernotes.org/ECCV2024/object_detection/plain-det_a_plain_multi-dataset_object_detector/)
-- [English](https://en.papernotes.org/ECCV2024/object_detection/plain-det_a_plain_multi-dataset_object_detector/)
+- Paper: <https://arxiv.org/abs/2407.11325v1>
+- Code: <https://github.com/cilinyan/VISA>
+- [解读](https://papernotes.org/ECCV2024/segmentation/visa_reasoning_video_object_segmentation_via_large_language_models/)
+- [note](https://en.papernotes.org/ECCV2024/segmentation/visa_reasoning_video_object_segmentation_via_large_language_models/)
+
+**Part2Object: Hierarchical Unsupervised 3D Instance Segmentation**
+
+- Paper: <https://arxiv.org/abs/2407.10084v1>
+- Code: <https://github.com/ChengShiest/Part2Object>
+- [解读](https://papernotes.org/ECCV2024/segmentation/part2object_hierarchical_unsupervised_3d_instance_segmentation/)
+- [note](https://en.papernotes.org/ECCV2024/segmentation/part2object_hierarchical_unsupervised_3d_instance_segmentation/)
 
 **Occlusion-Aware Seamless Segmentation**
 
 - Paper: <https://arxiv.org/abs/2407.02182v3>
 - Code: <https://github.com/yihong-97/OASS>
-- [Chinese](https://papernotes.org/ECCV2024/segmentation/occlusion-aware_seamless_segmentation/)
-- [English](https://en.papernotes.org/ECCV2024/segmentation/occlusion-aware_seamless_segmentation/)
+- [解读](https://papernotes.org/ECCV2024/segmentation/occlusion-aware_seamless_segmentation/)
+- [note](https://en.papernotes.org/ECCV2024/segmentation/occlusion-aware_seamless_segmentation/)
 
 **SeiT++: Masked Token Modeling Improves Storage-Efficient Training**
 
 - Paper: <https://arxiv.org/abs/2312.10105v5>
 - Code: <https://github.com/naver-ai/seit>
-- [Chinese](https://papernotes.org/ECCV2024/segmentation/seit_masked_token_modeling_improves_storage-efficient_training/)
-- [English](https://en.papernotes.org/ECCV2024/segmentation/seit_masked_token_modeling_improves_storage-efficient_training/)
+- [解读](https://papernotes.org/ECCV2024/segmentation/seit_masked_token_modeling_improves_storage-efficient_training/)
+- [note](https://en.papernotes.org/ECCV2024/segmentation/seit_masked_token_modeling_improves_storage-efficient_training/)
 
 **Frequency-Spatial Entanglement Learning for Camouflaged Object Detection**
 
 - Paper: <https://arxiv.org/abs/2409.01686>
-- [Chinese](https://papernotes.org/ECCV2024/segmentation/frequency-spatial_entanglement_learning_for_camouflaged_object_detection/)
-- [English](https://en.papernotes.org/ECCV2024/segmentation/frequency-spatial_entanglement_learning_for_camouflaged_object_detection/)
+- [解读](https://papernotes.org/ECCV2024/segmentation/frequency-spatial_entanglement_learning_for_camouflaged_object_detection/)
+- [note](https://en.papernotes.org/ECCV2024/segmentation/frequency-spatial_entanglement_learning_for_camouflaged_object_detection/)
 
 **Learning Camouflaged Object Detection from Noisy Pseudo Label**
 
 - Paper: <https://arxiv.org/abs/2407.13157v1>
-- [Chinese](https://papernotes.org/ECCV2024/segmentation/learning_camouflaged_object_detection_from_noisy_pseudo_label/)
-- [English](https://en.papernotes.org/ECCV2024/segmentation/learning_camouflaged_object_detection_from_noisy_pseudo_label/)
+- [解读](https://papernotes.org/ECCV2024/segmentation/learning_camouflaged_object_detection_from_noisy_pseudo_label/)
+- [note](https://en.papernotes.org/ECCV2024/segmentation/learning_camouflaged_object_detection_from_noisy_pseudo_label/)
 
 **ColorMAE: Exploring Data-Independent Masking Strategies in Masked AutoEncoders**
 
 - Paper: <https://arxiv.org/abs/2407.13036v1>
-- [Chinese](https://papernotes.org/ECCV2024/segmentation/colormae_exploring_data-independent_masking_strategies_in_masked_autoencoders/)
-- [English](https://en.papernotes.org/ECCV2024/segmentation/colormae_exploring_data-independent_masking_strategies_in_masked_autoencoders/)
+- [解读](https://papernotes.org/ECCV2024/segmentation/colormae_exploring_data-independent_masking_strategies_in_masked_autoencoders/)
+- [note](https://en.papernotes.org/ECCV2024/segmentation/colormae_exploring_data-independent_masking_strategies_in_masked_autoencoders/)
 
 **OpenPSG: Open-Set Panoptic Scene Graph Generation via Large Multimodal Models**
 
 - Paper: <https://arxiv.org/abs/2407.11213v1>
-- [Chinese](https://papernotes.org/ECCV2024/segmentation/openpsg_open-set_panoptic_scene_graph_generation_via_large_multimodal_models/)
-- [English](https://en.papernotes.org/ECCV2024/segmentation/openpsg_open-set_panoptic_scene_graph_generation_via_large_multimodal_models/)
+- [解读](https://papernotes.org/ECCV2024/segmentation/openpsg_open-set_panoptic_scene_graph_generation_via_large_multimodal_models/)
+- [note](https://en.papernotes.org/ECCV2024/segmentation/openpsg_open-set_panoptic_scene_graph_generation_via_large_multimodal_models/)
 
 **GiT: Towards Generalist Vision Transformer Through Universal Language Interface**
 
 - Paper: <https://arxiv.org/abs/2403.09394v1>
-- [Chinese](https://papernotes.org/ECCV2024/segmentation/git_towards_generalist_vision_transformer_through_universal_language_interface/)
-- [English](https://en.papernotes.org/ECCV2024/segmentation/git_towards_generalist_vision_transformer_through_universal_language_interface/)
+- [解读](https://papernotes.org/ECCV2024/segmentation/git_towards_generalist_vision_transformer_through_universal_language_interface/)
+- [note](https://en.papernotes.org/ECCV2024/segmentation/git_towards_generalist_vision_transformer_through_universal_language_interface/)
 
 **PartSTAD: 2D-to-3D Part Segmentation Task Adaptation**
 
 - Paper: <https://arxiv.org/abs/2401.05906v3>
-- [Chinese](https://papernotes.org/ECCV2024/segmentation/partstad_2d-to-3d_part_segmentation_task_adaptation/)
-- [English](https://en.papernotes.org/ECCV2024/segmentation/partstad_2d-to-3d_part_segmentation_task_adaptation/)
+- [解读](https://papernotes.org/ECCV2024/segmentation/partstad_2d-to-3d_part_segmentation_task_adaptation/)
+- [note](https://en.papernotes.org/ECCV2024/segmentation/partstad_2d-to-3d_part_segmentation_task_adaptation/)
 
 **A Semantic Space is Worth 256 Language Descriptions: Make Stronger Segmentation Models with Descriptive Properties**
 
 - Paper: <https://arxiv.org/abs/2312.13764>
-- [Chinese](https://papernotes.org/ECCV2024/segmentation/a_semantic_space_is_worth_256_language_descriptions_make_str/)
-- [English](https://en.papernotes.org/ECCV2024/segmentation/a_semantic_space_is_worth_256_language_descriptions_make_str/)
+- [解读](https://papernotes.org/ECCV2024/segmentation/a_semantic_space_is_worth_256_language_descriptions_make_str/)
+- [note](https://en.papernotes.org/ECCV2024/segmentation/a_semantic_space_is_worth_256_language_descriptions_make_str/)
 
 **Un-EVIMO: Unsupervised Event-Based Independent Motion Segmentation**
 
 - Paper: <https://arxiv.org/abs/2312.00114v2>
-- [Chinese](https://papernotes.org/ECCV2024/segmentation/un-evimo_unsupervised_event-based_independent_motion_segmentation/)
-- [English](https://en.papernotes.org/ECCV2024/segmentation/un-evimo_unsupervised_event-based_independent_motion_segmentation/)
+- [解读](https://papernotes.org/ECCV2024/segmentation/un-evimo_unsupervised_event-based_independent_motion_segmentation/)
+- [note](https://en.papernotes.org/ECCV2024/segmentation/un-evimo_unsupervised_event-based_independent_motion_segmentation/)
 
 **Active Coarse-to-Fine Segmentation of Moveable Parts from Real Images**
 
 - Paper: <https://arxiv.org/abs/2303.11530>
-- [Chinese](https://papernotes.org/ECCV2024/segmentation/active_coarsetofine_segmentation_of_moveable_parts_from_real/)
-- [English](https://en.papernotes.org/ECCV2024/segmentation/active_coarsetofine_segmentation_of_moveable_parts_from_real/)
+- [解读](https://papernotes.org/ECCV2024/segmentation/active_coarsetofine_segmentation_of_moveable_parts_from_real/)
+- [note](https://en.papernotes.org/ECCV2024/segmentation/active_coarsetofine_segmentation_of_moveable_parts_from_real/)
+
+**DenseNets Reloaded: Paradigm Shift Beyond ResNets and ViTs**
+
+- [解读](https://papernotes.org/ECCV2024/segmentation/densenets_reloaded_paradigm_shift_beyond_resnets_and_vits/)
+- [note](https://en.papernotes.org/ECCV2024/segmentation/densenets_reloaded_paradigm_shift_beyond_resnets_and_vits/)
 
 **LASS3D: Language-Assisted Semi-Supervised 3D Semantic Segmentation with Progressive Unreliable Data Exploitation**
 
-- [Chinese](https://papernotes.org/ECCV2024/segmentation/lass3d_language-assisted_semi-supervised_3d_semantic_segmentation_with_progressi/)
-- [English](https://en.papernotes.org/ECCV2024/segmentation/lass3d_language-assisted_semi-supervised_3d_semantic_segmentation_with_progressi/)
+- [解读](https://papernotes.org/ECCV2024/segmentation/lass3d_language-assisted_semi-supervised_3d_semantic_segmentation_with_progressi/)
+- [note](https://en.papernotes.org/ECCV2024/segmentation/lass3d_language-assisted_semi-supervised_3d_semantic_segmentation_with_progressi/)
 
 **Eliminating Feature Ambiguity for Few-Shot Segmentation**
 
-- [Chinese](https://papernotes.org/ECCV2024/segmentation/eliminating_feature_ambiguity_for_few-shot_segmentation/)
-- [English](https://en.papernotes.org/ECCV2024/segmentation/eliminating_feature_ambiguity_for_few-shot_segmentation/)
+- [解读](https://papernotes.org/ECCV2024/segmentation/eliminating_feature_ambiguity_for_few-shot_segmentation/)
+- [note](https://en.papernotes.org/ECCV2024/segmentation/eliminating_feature_ambiguity_for_few-shot_segmentation/)
 
 **Cs2K: Class-Specific and Class-Shared Knowledge Guidance for Incremental Semantic Segmentation**
 
-- [Chinese](https://papernotes.org/ECCV2024/segmentation/cs2k_class-specific_and_class-shared_knowledge_guidance_for_incremental_semantic/)
-- [English](https://en.papernotes.org/ECCV2024/segmentation/cs2k_class-specific_and_class-shared_knowledge_guidance_for_incremental_semantic/)
+- [解读](https://papernotes.org/ECCV2024/segmentation/cs2k_class-specific_and_class-shared_knowledge_guidance_for_incremental_semantic/)
+- [note](https://en.papernotes.org/ECCV2024/segmentation/cs2k_class-specific_and_class-shared_knowledge_guidance_for_incremental_semantic/)
 
 **Diffusion Models for Open-Vocabulary Segmentation**
 
-- [Chinese](https://papernotes.org/ECCV2024/segmentation/diffusion_models_for_open-vocabulary_segmentation/)
-- [English](https://en.papernotes.org/ECCV2024/segmentation/diffusion_models_for_open-vocabulary_segmentation/)
+- [解读](https://papernotes.org/ECCV2024/segmentation/diffusion_models_for_open-vocabulary_segmentation/)
+- [note](https://en.papernotes.org/ECCV2024/segmentation/diffusion_models_for_open-vocabulary_segmentation/)
 
 **Unsupervised Moving Object Segmentation with Atmospheric Turbulence**
 
-- [Chinese](https://papernotes.org/ECCV2024/segmentation/unsupervised_moving_object_segmentation_with_atmospheric_turbulence/)
-- [English](https://en.papernotes.org/ECCV2024/segmentation/unsupervised_moving_object_segmentation_with_atmospheric_turbulence/)
+- [解读](https://papernotes.org/ECCV2024/segmentation/unsupervised_moving_object_segmentation_with_atmospheric_turbulence/)
+- [note](https://en.papernotes.org/ECCV2024/segmentation/unsupervised_moving_object_segmentation_with_atmospheric_turbulence/)
 
 **General and Task-Oriented Video Segmentation**
 
-- [Chinese](https://papernotes.org/ECCV2024/segmentation/general_and_task-oriented_video_segmentation/)
-- [English](https://en.papernotes.org/ECCV2024/segmentation/general_and_task-oriented_video_segmentation/)
+- [解读](https://papernotes.org/ECCV2024/segmentation/general_and_task-oriented_video_segmentation/)
+- [note](https://en.papernotes.org/ECCV2024/segmentation/general_and_task-oriented_video_segmentation/)
 
 **VISAGE: Video Instance Segmentation with Appearance-Guided Enhancement**
 
-- [Chinese](https://papernotes.org/ECCV2024/segmentation/visage_video_instance_segmentation_with_appearance-guided_enhancement/)
-- [English](https://en.papernotes.org/ECCV2024/segmentation/visage_video_instance_segmentation_with_appearance-guided_enhancement/)
+- [解读](https://papernotes.org/ECCV2024/segmentation/visage_video_instance_segmentation_with_appearance-guided_enhancement/)
+- [note](https://en.papernotes.org/ECCV2024/segmentation/visage_video_instance_segmentation_with_appearance-guided_enhancement/)
+
+**ControlNet++: Improving Conditional Controls with Efficient Consistency Feedback**
+
+- [解读](https://papernotes.org/ECCV2024/segmentation/controlnet_improving_conditional_controls_with_efficient_consistency_feedback/)
+- [note](https://en.papernotes.org/ECCV2024/segmentation/controlnet_improving_conditional_controls_with_efficient_consistency_feedback/)
+
+**LiFT: A Surprisingly Simple Lightweight Feature Transform for Dense ViT Descriptors**
+
+- [解读](https://papernotes.org/ECCV2024/segmentation/lift_a_surprisingly_simple_lightweight_feature_transform_for_dense_vit_descripto/)
+- [note](https://en.papernotes.org/ECCV2024/segmentation/lift_a_surprisingly_simple_lightweight_feature_transform_for_dense_vit_descripto/)
 
 **SegGen: Supercharging Segmentation Models with Text2Mask and Mask2Img Synthesis**
 
-- [Chinese](https://papernotes.org/ECCV2024/segmentation/seggen_supercharging_segmentation_models_with_text2mask_and_mask2img_synthesis/)
-- [English](https://en.papernotes.org/ECCV2024/segmentation/seggen_supercharging_segmentation_models_with_text2mask_and_mask2img_synthesis/)
+- [解读](https://papernotes.org/ECCV2024/segmentation/seggen_supercharging_segmentation_models_with_text2mask_and_mask2img_synthesis/)
+- [note](https://en.papernotes.org/ECCV2024/segmentation/seggen_supercharging_segmentation_models_with_text2mask_and_mask2img_synthesis/)
 
 **Self-supervised Co-salient Object Detection via Feature Correspondences at Multiple Scales**
 
-- [Chinese](https://papernotes.org/ECCV2024/segmentation/self-supervised_co-salient_object_detection_via_feature_correspondences_at_multi/)
-- [English](https://en.papernotes.org/ECCV2024/segmentation/self-supervised_co-salient_object_detection_via_feature_correspondences_at_multi/)
-
-**PanoVOS: Bridging Non-panoramic and Panoramic Views with Transformer for Video Segmentation**
-
-- [Chinese](https://papernotes.org/ECCV2024/autonomous_driving/panovos_bridging_non-panoramic_and_panoramic_views_with_transformer_for_video_se/)
-- [English](https://en.papernotes.org/ECCV2024/autonomous_driving/panovos_bridging_non-panoramic_and_panoramic_views_with_transformer_for_video_se/)
+- [解读](https://papernotes.org/ECCV2024/segmentation/self-supervised_co-salient_object_detection_via_feature_correspondences_at_multi/)
+- [note](https://en.papernotes.org/ECCV2024/segmentation/self-supervised_co-salient_object_detection_via_feature_correspondences_at_multi/)
 
 **CPM: Class-Conditional Prompting Machine for Audio-Visual Segmentation**
 
-- [Chinese](https://papernotes.org/ECCV2024/segmentation/cpm_class-conditional_prompting_machine_for_audio-visual_segmentation/)
-- [English](https://en.papernotes.org/ECCV2024/segmentation/cpm_class-conditional_prompting_machine_for_audio-visual_segmentation/)
+- [解读](https://papernotes.org/ECCV2024/segmentation/cpm_class-conditional_prompting_machine_for_audio-visual_segmentation/)
+- [note](https://en.papernotes.org/ECCV2024/segmentation/cpm_class-conditional_prompting_machine_for_audio-visual_segmentation/)
+
+**Rotary Position Embedding for Vision Transformer**
+
+- [解读](https://papernotes.org/ECCV2024/segmentation/rotary_position_embedding_for_vision_transformer/)
+- [note](https://en.papernotes.org/ECCV2024/segmentation/rotary_position_embedding_for_vision_transformer/)
 
 **ActionVOS: Actions as Prompts for Video Object Segmentation**
 
-- [Chinese](https://papernotes.org/ECCV2024/segmentation/actionvos_actions_as_prompts_for_video_object_segmentation/)
-- [English](https://en.papernotes.org/ECCV2024/segmentation/actionvos_actions_as_prompts_for_video_object_segmentation/)
+- [解读](https://papernotes.org/ECCV2024/segmentation/actionvos_actions_as_prompts_for_video_object_segmentation/)
+- [note](https://en.papernotes.org/ECCV2024/segmentation/actionvos_actions_as_prompts_for_video_object_segmentation/)
 
 **ReMamber: Referring Image Segmentation with Mamba Twister**
 
-- [Chinese](https://papernotes.org/ECCV2024/segmentation/remamber_referring_image_segmentation_with_mamba_twister/)
-- [English](https://en.papernotes.org/ECCV2024/segmentation/remamber_referring_image_segmentation_with_mamba_twister/)
+- [解读](https://papernotes.org/ECCV2024/segmentation/remamber_referring_image_segmentation_with_mamba_twister/)
+- [note](https://en.papernotes.org/ECCV2024/segmentation/remamber_referring_image_segmentation_with_mamba_twister/)
 
 **Segmentation-Guided Layer-Wise Image Vectorization with Gradient Fills**
 
-- [Chinese](https://papernotes.org/ECCV2024/segmentation/segmentation-guided_layer-wise_image_vectorization_with_gradient_fills/)
-- [English](https://en.papernotes.org/ECCV2024/segmentation/segmentation-guided_layer-wise_image_vectorization_with_gradient_fills/)
+- [解读](https://papernotes.org/ECCV2024/segmentation/segmentation-guided_layer-wise_image_vectorization_with_gradient_fills/)
+- [note](https://en.papernotes.org/ECCV2024/segmentation/segmentation-guided_layer-wise_image_vectorization_with_gradient_fills/)
 
 **Attention Decomposition for Cross-Domain Semantic Segmentation**
 
-- [Chinese](https://papernotes.org/ECCV2024/segmentation/attention_decomposition_for_cross-domain_semantic_segmentation/)
-- [English](https://en.papernotes.org/ECCV2024/segmentation/attention_decomposition_for_cross-domain_semantic_segmentation/)
+- [解读](https://papernotes.org/ECCV2024/segmentation/attention_decomposition_for_cross-domain_semantic_segmentation/)
+- [note](https://en.papernotes.org/ECCV2024/segmentation/attention_decomposition_for_cross-domain_semantic_segmentation/)
 
 **ProMerge: Prompt and Merge for Unsupervised Instance Segmentation**
 
-- [Chinese](https://papernotes.org/ECCV2024/segmentation/promerge_prompt_and_merge_for_unsupervised_instance_segmentation/)
-- [English](https://en.papernotes.org/ECCV2024/segmentation/promerge_prompt_and_merge_for_unsupervised_instance_segmentation/)
+- [解读](https://papernotes.org/ECCV2024/segmentation/promerge_prompt_and_merge_for_unsupervised_instance_segmentation/)
+- [note](https://en.papernotes.org/ECCV2024/segmentation/promerge_prompt_and_merge_for_unsupervised_instance_segmentation/)
 
 **A Simple Latent Diffusion Approach for Panoptic Segmentation and Mask Inpainting**
 
-- [Chinese](https://papernotes.org/ECCV2024/segmentation/a_simple_latent_diffusion_approach_for_panoptic_segmentation_and_mask_inpainting/)
-- [English](https://en.papernotes.org/ECCV2024/segmentation/a_simple_latent_diffusion_approach_for_panoptic_segmentation_and_mask_inpainting/)
+- [解读](https://papernotes.org/ECCV2024/segmentation/a_simple_latent_diffusion_approach_for_panoptic_segmentation_and_mask_inpainting/)
+- [note](https://en.papernotes.org/ECCV2024/segmentation/a_simple_latent_diffusion_approach_for_panoptic_segmentation_and_mask_inpainting/)
 
 **CoLA: Conditional Dropout and Language-Driven Robust Dual-Modal Salient Object Detection**
 
-- [Chinese](https://papernotes.org/ECCV2024/segmentation/cola_conditional_dropout_and_language-driven_robust_dual-modal_salient_object_de/)
-- [English](https://en.papernotes.org/ECCV2024/segmentation/cola_conditional_dropout_and_language-driven_robust_dual-modal_salient_object_de/)
+- [解读](https://papernotes.org/ECCV2024/segmentation/cola_conditional_dropout_and_language-driven_robust_dual-modal_salient_object_de/)
+- [note](https://en.papernotes.org/ECCV2024/segmentation/cola_conditional_dropout_and_language-driven_robust_dual-modal_salient_object_de/)
 
 **Point-Supervised Panoptic Segmentation via Estimating Pseudo Labels from Learnable Distance**
 
-- [Chinese](https://papernotes.org/ECCV2024/segmentation/point-supervised_panoptic_segmentation_via_estimating_pseudo_labels_from_learnab/)
-- [English](https://en.papernotes.org/ECCV2024/segmentation/point-supervised_panoptic_segmentation_via_estimating_pseudo_labels_from_learnab/)
+- [解读](https://papernotes.org/ECCV2024/segmentation/point-supervised_panoptic_segmentation_via_estimating_pseudo_labels_from_learnab/)
+- [note](https://en.papernotes.org/ECCV2024/segmentation/point-supervised_panoptic_segmentation_via_estimating_pseudo_labels_from_learnab/)
+
+**Efficient and Versatile Robust Fine-Tuning of Zero-Shot Models**
+
+- [解读](https://papernotes.org/ECCV2024/segmentation/efficient_and_versatile_robust_fine-tuning_of_zero-shot_models/)
+- [note](https://en.papernotes.org/ECCV2024/segmentation/efficient_and_versatile_robust_fine-tuning_of_zero-shot_models/)
 
 **Learning from the Web: Language Drives Weakly-Supervised Incremental Learning for Semantic Segmentation**
 
-- [Chinese](https://papernotes.org/ECCV2024/segmentation/learning_from_the_web_language_drives_weakly-supervised_incremental_learning_for/)
-- [English](https://en.papernotes.org/ECCV2024/segmentation/learning_from_the_web_language_drives_weakly-supervised_incremental_learning_for/)
+- [解读](https://papernotes.org/ECCV2024/segmentation/learning_from_the_web_language_drives_weakly-supervised_incremental_learning_for/)
+- [note](https://en.papernotes.org/ECCV2024/segmentation/learning_from_the_web_language_drives_weakly-supervised_incremental_learning_for/)
 
 **CoReS: Orchestrating the Dance of Reasoning and Segmentation**
 
-- [Chinese](https://papernotes.org/ECCV2024/segmentation/cores_orchestrating_the_dance_of_reasoning_and_segmentation/)
-- [English](https://en.papernotes.org/ECCV2024/segmentation/cores_orchestrating_the_dance_of_reasoning_and_segmentation/)
+- [解读](https://papernotes.org/ECCV2024/segmentation/cores_orchestrating_the_dance_of_reasoning_and_segmentation/)
+- [note](https://en.papernotes.org/ECCV2024/segmentation/cores_orchestrating_the_dance_of_reasoning_and_segmentation/)
+
+**You Only Learn One Query: Learning Unified Human Query for Single-Stage Multi-person Multi-task Human-Centric Perception**
+
+- [解读](https://papernotes.org/ECCV2024/segmentation/you_only_learn_one_query_learning_unified_human_query_for_single-stage_multi-per/)
+- [note](https://en.papernotes.org/ECCV2024/segmentation/you_only_learn_one_query_learning_unified_human_query_for_single-stage_multi-per/)
+
+**DreamLIP: Language-Image Pre-training with Long Captions**
+
+- [解读](https://papernotes.org/ECCV2024/segmentation/dreamlip_language-image_pre-training_with_long_captions/)
+- [note](https://en.papernotes.org/ECCV2024/segmentation/dreamlip_language-image_pre-training_with_long_captions/)
+
+**SILC: Improving Vision Language Pretraining with Self-distillation**
+
+- [解读](https://papernotes.org/ECCV2024/segmentation/silc_improving_vision_language_pretraining_with_self-distillation/)
+- [note](https://en.papernotes.org/ECCV2024/segmentation/silc_improving_vision_language_pretraining_with_self-distillation/)
+
+**SCLIP: Rethinking Self-Attention for Dense Vision-Language Inference**
+
+- [解读](https://papernotes.org/ECCV2024/segmentation/sclip_rethinking_self-attention_for_dense_vision-language_inference/)
+- [note](https://en.papernotes.org/ECCV2024/segmentation/sclip_rethinking_self-attention_for_dense_vision-language_inference/)
+
+**Deep Nets with Subsampling Layers Unwittingly Discard Useful Activations at Test-Time**
+
+- [解读](https://papernotes.org/ECCV2024/segmentation/deep_nets_with_subsampling_layers_unwittingly_discard_useful_activations_at_test/)
+- [note](https://en.papernotes.org/ECCV2024/segmentation/deep_nets_with_subsampling_layers_unwittingly_discard_useful_activations_at_test/)
 
 **VP-SAM: Taming Segment Anything Model for Video Polyp Segmentation via Disentanglement and Spatio-Temporal Side Network**
 
-- [Chinese](https://papernotes.org/ECCV2024/segmentation/vp-sam_taming_segment_anything_model_for_video_polyp_segmentation_via_disentangl/)
-- [English](https://en.papernotes.org/ECCV2024/segmentation/vp-sam_taming_segment_anything_model_for_video_polyp_segmentation_via_disentangl/)
+- [解读](https://papernotes.org/ECCV2024/segmentation/vp-sam_taming_segment_anything_model_for_video_polyp_segmentation_via_disentangl/)
+- [note](https://en.papernotes.org/ECCV2024/segmentation/vp-sam_taming_segment_anything_model_for_video_polyp_segmentation_via_disentangl/)
+
+**Dataset Enhancement with Instance-Level Augmentations**
+
+- [解读](https://papernotes.org/ECCV2024/segmentation/dataset_enhancement_with_instance-level_augmentations/)
+- [note](https://en.papernotes.org/ECCV2024/segmentation/dataset_enhancement_with_instance-level_augmentations/)
 
 **SPIN: Hierarchical Segmentation with Subpart Granularity in Natural Images**
 
-- [Chinese](https://papernotes.org/ECCV2024/segmentation/spin_hierarchical_segmentation_with_subpart_granularity_in_natural_images/)
-- [English](https://en.papernotes.org/ECCV2024/segmentation/spin_hierarchical_segmentation_with_subpart_granularity_in_natural_images/)
+- [解读](https://papernotes.org/ECCV2024/segmentation/spin_hierarchical_segmentation_with_subpart_granularity_in_natural_images/)
+- [note](https://en.papernotes.org/ECCV2024/segmentation/spin_hierarchical_segmentation_with_subpart_granularity_in_natural_images/)
 
 **EAFormer: Scene Text Segmentation with Edge-Aware Transformers**
 
-- [Chinese](https://papernotes.org/ECCV2024/segmentation/eaformer_scene_text_segmentation_with_edge-aware_transformers/)
-- [English](https://en.papernotes.org/ECCV2024/segmentation/eaformer_scene_text_segmentation_with_edge-aware_transformers/)
+- [解读](https://papernotes.org/ECCV2024/segmentation/eaformer_scene_text_segmentation_with_edge-aware_transformers/)
+- [note](https://en.papernotes.org/ECCV2024/segmentation/eaformer_scene_text_segmentation_with_edge-aware_transformers/)
 
 **Early Preparation Pays Off: New Classifier Pre-tuning for Class Incremental Semantic Segmentation**
 
-- [Chinese](https://papernotes.org/ECCV2024/segmentation/early_preparation_pays_off_new_classifier_pre-tuning_for_class_incremental_seman/)
-- [English](https://en.papernotes.org/ECCV2024/segmentation/early_preparation_pays_off_new_classifier_pre-tuning_for_class_incremental_seman/)
-
-**Unleashing the Power of Prompt-Driven Nucleus Instance Segmentation**
-
-- [Chinese](https://papernotes.org/ECCV2024/medical_imaging/unleashing_the_power_of_prompt-driven_nucleus_instance_segmentation/)
-- [English](https://en.papernotes.org/ECCV2024/medical_imaging/unleashing_the_power_of_prompt-driven_nucleus_instance_segmentation/)
+- [解读](https://papernotes.org/ECCV2024/segmentation/early_preparation_pays_off_new_classifier_pre-tuning_for_class_incremental_seman/)
+- [note](https://en.papernotes.org/ECCV2024/segmentation/early_preparation_pays_off_new_classifier_pre-tuning_for_class_incremental_seman/)
 
 **SOS: Segment Object System for Open-World Instance Segmentation with Object Priors**
 
-- [Chinese](https://papernotes.org/ECCV2024/segmentation/sos_segment_object_system_for_open-world_instance_segmentation_with_object_prior/)
-- [English](https://en.papernotes.org/ECCV2024/segmentation/sos_segment_object_system_for_open-world_instance_segmentation_with_object_prior/)
+- [解读](https://papernotes.org/ECCV2024/segmentation/sos_segment_object_system_for_open-world_instance_segmentation_with_object_prior/)
+- [note](https://en.papernotes.org/ECCV2024/segmentation/sos_segment_object_system_for_open-world_instance_segmentation_with_object_prior/)
+
+**UniFS: Universal Few-Shot Instance Perception with Point Representations**
+
+- [解读](https://papernotes.org/ECCV2024/segmentation/unifs_universal_few-shot_instance_perception_with_point_representations/)
+- [note](https://en.papernotes.org/ECCV2024/segmentation/unifs_universal_few-shot_instance_perception_with_point_representations/)
 
 **FREST: Feature RESToration for Semantic Segmentation Under Multiple Adverse Conditions**
 
-- [Chinese](https://papernotes.org/ECCV2024/segmentation/frest_feature_restoration_for_semantic_segmentation_under_multiple_adverse_condi/)
-- [English](https://en.papernotes.org/ECCV2024/segmentation/frest_feature_restoration_for_semantic_segmentation_under_multiple_adverse_condi/)
+- [解读](https://papernotes.org/ECCV2024/segmentation/frest_feature_restoration_for_semantic_segmentation_under_multiple_adverse_condi/)
+- [note](https://en.papernotes.org/ECCV2024/segmentation/frest_feature_restoration_for_semantic_segmentation_under_multiple_adverse_condi/)
+
+**OLAF: A Plug-and-Play Framework for Enhanced Multi-object Multi-part Scene Parsing**
+
+- [解读](https://papernotes.org/ECCV2024/segmentation/olaf_a_plug-and-play_framework_for_enhanced_multi-object_multi-part_scene_parsin/)
+- [note](https://en.papernotes.org/ECCV2024/segmentation/olaf_a_plug-and-play_framework_for_enhanced_multi-object_multi-part_scene_parsin/)
 
 **Representing Topological Self-similarity Using Fractal Feature Maps for Accurate Segmentation of Tubular Structures**
 
-- [Chinese](https://papernotes.org/ECCV2024/segmentation/representing_topological_self-similarity_using_fractal_feature_maps_for_accurate/)
-- [English](https://en.papernotes.org/ECCV2024/segmentation/representing_topological_self-similarity_using_fractal_feature_maps_for_accurate/)
+- [解读](https://papernotes.org/ECCV2024/segmentation/representing_topological_self-similarity_using_fractal_feature_maps_for_accurate/)
+- [note](https://en.papernotes.org/ECCV2024/segmentation/representing_topological_self-similarity_using_fractal_feature_maps_for_accurate/)
 
 **Long-Tail Temporal Action Segmentation with Group-Wise Temporal Logit Adjustment**
 
-- [Chinese](https://papernotes.org/ECCV2024/segmentation/long-tail_temporal_action_segmentation_with_group-wise_temporal_logit_adjustment/)
-- [English](https://en.papernotes.org/ECCV2024/segmentation/long-tail_temporal_action_segmentation_with_group-wise_temporal_logit_adjustment/)
+- [解读](https://papernotes.org/ECCV2024/segmentation/long-tail_temporal_action_segmentation_with_group-wise_temporal_logit_adjustment/)
+- [note](https://en.papernotes.org/ECCV2024/segmentation/long-tail_temporal_action_segmentation_with_group-wise_temporal_logit_adjustment/)
 
 <p align="right"><a href="#top">⬆ Back to top</a></p>
 
@@ -2446,231 +2115,571 @@
 
 <a id="video_understanding"></a>
 
-## 📹 Video Understanding · `video_understanding` · 41 papers
+## 📹 Video Understanding · `video_understanding` · 51 papers
+
+**Towards Model-Agnostic Dataset Condensation by Heterogeneous Models**
+
+- Paper: <https://arxiv.org/abs/2409.14538v1>
+- Code: <https://github.com/KHU-AGI/HMDC>
+- [解读](https://papernotes.org/ECCV2024/video_understanding/towards_model-agnostic_dataset_condensation_by_heterogeneous_models/)
+- [note](https://en.papernotes.org/ECCV2024/video_understanding/towards_model-agnostic_dataset_condensation_by_heterogeneous_models/)
 
 **SA-DVAE: Improving Zero-Shot Skeleton-Based Action Recognition by Disentangled Variational Autoencoders**
 
 - Paper: <https://arxiv.org/abs/2407.13460v1>
 - Code: <https://github.com/pha123661/SA-DVAE>
-- [Chinese](https://papernotes.org/ECCV2024/video_understanding/sa-dvae_improving_zero-shot_skeleton-based_action_recognition_by_disentangled_va/)
-- [English](https://en.papernotes.org/ECCV2024/video_understanding/sa-dvae_improving_zero-shot_skeleton-based_action_recognition_by_disentangled_va/)
+- [解读](https://papernotes.org/ECCV2024/video_understanding/sa-dvae_improving_zero-shot_skeleton-based_action_recognition_by_disentangled_va/)
+- [note](https://en.papernotes.org/ECCV2024/video_understanding/sa-dvae_improving_zero-shot_skeleton-based_action_recognition_by_disentangled_va/)
 
 **Referring Atomic Video Action Recognition**
 
 - Paper: <https://arxiv.org/abs/2407.01872v2>
 - Code: <https://github.com/KPeng9510/RAVAR>
-- [Chinese](https://papernotes.org/ECCV2024/video_understanding/referring_atomic_video_action_recognition/)
-- [English](https://en.papernotes.org/ECCV2024/video_understanding/referring_atomic_video_action_recognition/)
+- [解读](https://papernotes.org/ECCV2024/video_understanding/referring_atomic_video_action_recognition/)
+- [note](https://en.papernotes.org/ECCV2024/video_understanding/referring_atomic_video_action_recognition/)
+
+**Tracking Meets LoRA: Faster Training, Larger Model, Stronger Performance**
+
+- Paper: <https://arxiv.org/abs/2403.05231v2>
+- Code: <https://github.com/LitingLin/LoRAT>
+- [解读](https://papernotes.org/ECCV2024/video_understanding/tracking_meets_lora_faster_training_larger_model_stronger_performance/)
+- [note](https://en.papernotes.org/ECCV2024/video_understanding/tracking_meets_lora_faster_training_larger_model_stronger_performance/)
 
 **Self-supervised Any-Point Tracking by Contrastive Random Walks**
 
 - Paper: <https://arxiv.org/abs/2409.16288v1>
-- [Chinese](https://papernotes.org/ECCV2024/video_understanding/self-supervised_any-point_tracking_by_contrastive_random_walks/)
-- [English](https://en.papernotes.org/ECCV2024/video_understanding/self-supervised_any-point_tracking_by_contrastive_random_walks/)
+- [解读](https://papernotes.org/ECCV2024/video_understanding/self-supervised_any-point_tracking_by_contrastive_random_walks/)
+- [note](https://en.papernotes.org/ECCV2024/video_understanding/self-supervised_any-point_tracking_by_contrastive_random_walks/)
 
 **AMEGO: Active Memory from Long EGOcentric Videos**
 
 - Paper: <https://arxiv.org/abs/2409.10917v1>
-- [Chinese](https://papernotes.org/ECCV2024/video_understanding/amego_active_memory_from_long_egocentric_videos/)
-- [English](https://en.papernotes.org/ECCV2024/video_understanding/amego_active_memory_from_long_egocentric_videos/)
+- [解读](https://papernotes.org/ECCV2024/video_understanding/amego_active_memory_from_long_egocentric_videos/)
+- [note](https://en.papernotes.org/ECCV2024/video_understanding/amego_active_memory_from_long_egocentric_videos/)
 
 **Data Collection-Free Masked Video Modeling**
 
 - Paper: <https://arxiv.org/abs/2409.06665v1>
-- [Chinese](https://papernotes.org/ECCV2024/video_understanding/data_collection-free_masked_video_modeling/)
-- [English](https://en.papernotes.org/ECCV2024/video_understanding/data_collection-free_masked_video_modeling/)
+- [解读](https://papernotes.org/ECCV2024/video_understanding/data_collection-free_masked_video_modeling/)
+- [note](https://en.papernotes.org/ECCV2024/video_understanding/data_collection-free_masked_video_modeling/)
 
 **Text-Guided Video Masked Autoencoder**
 
 - Paper: <https://arxiv.org/abs/2408.00759v1>
-- [Chinese](https://papernotes.org/ECCV2024/video_understanding/text-guided_video_masked_autoencoder/)
-- [English](https://en.papernotes.org/ECCV2024/video_understanding/text-guided_video_masked_autoencoder/)
+- [解读](https://papernotes.org/ECCV2024/video_understanding/text-guided_video_masked_autoencoder/)
+- [note](https://en.papernotes.org/ECCV2024/video_understanding/text-guided_video_masked_autoencoder/)
 
 **Adapt2Reward: Adapting Video-Language Models to Generalizable Robotic Rewards via Failure Prompts**
 
 - Paper: <https://arxiv.org/abs/2407.14872>
-- [Chinese](https://papernotes.org/ECCV2024/video_understanding/adapt2reward_adapting_videolanguage_models_to_generalizable/)
-- [English](https://en.papernotes.org/ECCV2024/video_understanding/adapt2reward_adapting_videolanguage_models_to_generalizable/)
+- [解读](https://papernotes.org/ECCV2024/video_understanding/adapt2reward_adapting_videolanguage_models_to_generalizable/)
+- [note](https://en.papernotes.org/ECCV2024/video_understanding/adapt2reward_adapting_videolanguage_models_to_generalizable/)
 
 **Rethinking Video-Text Understanding: Retrieval from Counterfactually Augmented Data**
 
 - Paper: <https://arxiv.org/abs/2407.13094v1>
 - Project: <https://feint6k.github.io>
-- [Chinese](https://papernotes.org/ECCV2024/video_understanding/rethinking_video-text_understanding_retrieval_from_counterfactually_augmented_da/)
-- [English](https://en.papernotes.org/ECCV2024/video_understanding/rethinking_video-text_understanding_retrieval_from_counterfactually_augmented_da/)
+- [解读](https://papernotes.org/ECCV2024/video_understanding/rethinking_video-text_understanding_retrieval_from_counterfactually_augmented_da/)
+- [note](https://en.papernotes.org/ECCV2024/video_understanding/rethinking_video-text_understanding_retrieval_from_counterfactually_augmented_da/)
 
 **ActionSwitch: Class-Agnostic Detection of Simultaneous Actions in Streaming Videos**
 
 - Paper: <https://arxiv.org/abs/2407.12987v1>
-- [Chinese](https://papernotes.org/ECCV2024/video_understanding/actionswitch_class-agnostic_detection_of_simultaneous_actions_in_streaming_video/)
-- [English](https://en.papernotes.org/ECCV2024/video_understanding/actionswitch_class-agnostic_detection_of_simultaneous_actions_in_streaming_video/)
+- [解读](https://papernotes.org/ECCV2024/video_understanding/actionswitch_class-agnostic_detection_of_simultaneous_actions_in_streaming_video/)
+- [note](https://en.papernotes.org/ECCV2024/video_understanding/actionswitch_class-agnostic_detection_of_simultaneous_actions_in_streaming_video/)
 
 **Goldfish: Vision-Language Understanding of Arbitrarily Long Videos**
 
 - Paper: <https://arxiv.org/abs/2407.12679v1>
 - Project: <https://vision-cair.github.io/Goldfish_website/>
-- [Chinese](https://papernotes.org/ECCV2024/video_understanding/goldfish_vision-language_understanding_of_arbitrarily_long_videos/)
-- [English](https://en.papernotes.org/ECCV2024/video_understanding/goldfish_vision-language_understanding_of_arbitrarily_long_videos/)
+- [解读](https://papernotes.org/ECCV2024/video_understanding/goldfish_vision-language_understanding_of_arbitrarily_long_videos/)
+- [note](https://en.papernotes.org/ECCV2024/video_understanding/goldfish_vision-language_understanding_of_arbitrarily_long_videos/)
 
 **VideoMamba: Spatio-Temporal Selective State Space Model**
 
 - Paper: <https://arxiv.org/abs/2407.08476v1>
-- [Chinese](https://papernotes.org/ECCV2024/video_understanding/videomamba_spatio-temporal_selective_state_space_model/)
-- [English](https://en.papernotes.org/ECCV2024/video_understanding/videomamba_spatio-temporal_selective_state_space_model/)
+- [解读](https://papernotes.org/ECCV2024/video_understanding/videomamba_spatio-temporal_selective_state_space_model/)
+- [note](https://en.papernotes.org/ECCV2024/video_understanding/videomamba_spatio-temporal_selective_state_space_model/)
 
 **R²-Tuning: Efficient Image-to-Video Transfer Learning for Video Temporal Grounding**
 
 - Paper: <https://arxiv.org/abs/2404.00801>
-- [Chinese](https://papernotes.org/ECCV2024/video_understanding/r2tuning_efficient_imagetovideo_transfer_learning_for_video/)
-- [English](https://en.papernotes.org/ECCV2024/video_understanding/r2tuning_efficient_imagetovideo_transfer_learning_for_video/)
+- [解读](https://papernotes.org/ECCV2024/video_understanding/r2tuning_efficient_imagetovideo_transfer_learning_for_video/)
+- [note](https://en.papernotes.org/ECCV2024/video_understanding/r2tuning_efficient_imagetovideo_transfer_learning_for_video/)
 
 **CrossGLG: LLM Guides One-Shot Skeleton-Based 3D Action Recognition in a Cross-Level Manner**
 
 - Paper: <https://arxiv.org/abs/2403.10082v1>
-- [Chinese](https://papernotes.org/ECCV2024/video_understanding/crossglg_llm_guides_one-shot_skeleton-based_3d_action_recognition_in_a_cross-lev/)
-- [English](https://en.papernotes.org/ECCV2024/video_understanding/crossglg_llm_guides_one-shot_skeleton-based_3d_action_recognition_in_a_cross-lev/)
+- [解读](https://papernotes.org/ECCV2024/video_understanding/crossglg_llm_guides_one-shot_skeleton-based_3d_action_recognition_in_a_cross-lev/)
+- [note](https://en.papernotes.org/ECCV2024/video_understanding/crossglg_llm_guides_one-shot_skeleton-based_3d_action_recognition_in_a_cross-lev/)
 
 **On the Utility of 3D Hand Poses for Action Recognition**
 
 - Paper: <https://arxiv.org/abs/2403.09805>
-- [Chinese](https://papernotes.org/ECCV2024/video_understanding/on_the_utility_of_3d_hand_poses_for_action_recognition/)
-- [English](https://en.papernotes.org/ECCV2024/video_understanding/on_the_utility_of_3d_hand_poses_for_action_recognition/)
+- [解读](https://papernotes.org/ECCV2024/video_understanding/on_the_utility_of_3d_hand_poses_for_action_recognition/)
+- [note](https://en.papernotes.org/ECCV2024/video_understanding/on_the_utility_of_3d_hand_poses_for_action_recognition/)
 
-**🐱 FunQA: Towards Surprising Video Comprehension**
+**EgoPoser: Robust Real-Time Egocentric Pose Estimation from Sparse and Intermittent Observations Everywhere**
 
-- Paper: <https://arxiv.org/abs/2306.14899v2>
-- [Chinese](https://papernotes.org/ECCV2024/llm_nlp/funqa_towards_surprising_video_comprehension/)
-- [English](https://en.papernotes.org/ECCV2024/llm_nlp/funqa_towards_surprising_video_comprehension/)
+- [解读](https://papernotes.org/ECCV2024/video_understanding/egoposer_robust_real-time_egocentric_pose_estimation_from_sparse_and_intermitten/)
+- [note](https://en.papernotes.org/ECCV2024/video_understanding/egoposer_robust_real-time_egocentric_pose_estimation_from_sparse_and_intermitten/)
 
 **LayeredFlow: A Real-World Benchmark for Non-Lambertian Multi-layer Optical Flow**
 
-- [Chinese](https://papernotes.org/ECCV2024/video_understanding/layeredflow_a_real-world_benchmark_for_non-lambertian_multi-layer_optical_flow/)
-- [English](https://en.papernotes.org/ECCV2024/video_understanding/layeredflow_a_real-world_benchmark_for_non-lambertian_multi-layer_optical_flow/)
+- [解读](https://papernotes.org/ECCV2024/video_understanding/layeredflow_a_real-world_benchmark_for_non-lambertian_multi-layer_optical_flow/)
+- [note](https://en.papernotes.org/ECCV2024/video_understanding/layeredflow_a_real-world_benchmark_for_non-lambertian_multi-layer_optical_flow/)
+
+**Motion-Prior Contrast Maximization for Dense Continuous-Time Motion Estimation**
+
+- [解读](https://papernotes.org/ECCV2024/video_understanding/motion-prior_contrast_maximization_for_dense_continuous-time_motion_estimation/)
+- [note](https://en.papernotes.org/ECCV2024/video_understanding/motion-prior_contrast_maximization_for_dense_continuous-time_motion_estimation/)
 
 **Efficient Few-Shot Action Recognition via Multi-level Post-reasoning**
 
-- [Chinese](https://papernotes.org/ECCV2024/video_understanding/efficient_few-shot_action_recognition_via_multi-level_post-reasoning/)
-- [English](https://en.papernotes.org/ECCV2024/video_understanding/efficient_few-shot_action_recognition_via_multi-level_post-reasoning/)
+- [解读](https://papernotes.org/ECCV2024/video_understanding/efficient_few-shot_action_recognition_via_multi-level_post-reasoning/)
+- [note](https://en.papernotes.org/ECCV2024/video_understanding/efficient_few-shot_action_recognition_via_multi-level_post-reasoning/)
 
 **PiTe: Pixel-Temporal Alignment for Large Video-Language Model**
 
-- [Chinese](https://papernotes.org/ECCV2024/video_understanding/pite_pixel-temporal_alignment_for_large_video-language_model/)
-- [English](https://en.papernotes.org/ECCV2024/video_understanding/pite_pixel-temporal_alignment_for_large_video-language_model/)
+- [解读](https://papernotes.org/ECCV2024/video_understanding/pite_pixel-temporal_alignment_for_large_video-language_model/)
+- [note](https://en.papernotes.org/ECCV2024/video_understanding/pite_pixel-temporal_alignment_for_large_video-language_model/)
 
-**Stepwise Multi-grained Boundary Detector for Point-Supervised Temporal Action Localization**
+**TimeCraft: Navigate Weakly-Supervised Temporal Grounded Video Question Answering via Bi-directional Reasoning**
 
-- [Chinese](https://papernotes.org/ECCV2024/object_detection/stepwise_multi-grained_boundary_detector_for_point-supervised_temporal_action_lo/)
-- [English](https://en.papernotes.org/ECCV2024/object_detection/stepwise_multi-grained_boundary_detector_for_point-supervised_temporal_action_lo/)
+- [解读](https://papernotes.org/ECCV2024/video_understanding/timecraft_navigate_weakly-supervised_temporal_grounded_video_question_answering_/)
+- [note](https://en.papernotes.org/ECCV2024/video_understanding/timecraft_navigate_weakly-supervised_temporal_grounded_video_question_answering_/)
+
+**OneTrack: Demystifying the Conflict Between Detection and Tracking in End-to-End 3D Trackers**
+
+- [解读](https://papernotes.org/ECCV2024/video_understanding/onetrack_demystifying_the_conflict_between_detection_and_tracking_in_end-to-end_/)
+- [note](https://en.papernotes.org/ECCV2024/video_understanding/onetrack_demystifying_the_conflict_between_detection_and_tracking_in_end-to-end_/)
 
 **SEA-RAFT: Simple, Efficient, Accurate RAFT for Optical Flow**
 
-- [Chinese](https://papernotes.org/ECCV2024/video_understanding/sea-raft_simple_efficient_accurate_raft_for_optical_flow/)
-- [English](https://en.papernotes.org/ECCV2024/video_understanding/sea-raft_simple_efficient_accurate_raft_for_optical_flow/)
+- [解读](https://papernotes.org/ECCV2024/video_understanding/sea-raft_simple_efficient_accurate_raft_for_optical_flow/)
+- [note](https://en.papernotes.org/ECCV2024/video_understanding/sea-raft_simple_efficient_accurate_raft_for_optical_flow/)
 
 **FinePseudo: Improving Pseudo-labelling Through Temporal-Alignablity for Semi-supervised Fine-Grained Action Recognition**
 
-- [Chinese](https://papernotes.org/ECCV2024/video_understanding/finepseudo_improving_pseudo-labelling_through_temporal-alignablity_for_semi-supe/)
-- [English](https://en.papernotes.org/ECCV2024/video_understanding/finepseudo_improving_pseudo-labelling_through_temporal-alignablity_for_semi-supe/)
+- [解读](https://papernotes.org/ECCV2024/video_understanding/finepseudo_improving_pseudo-labelling_through_temporal-alignablity_for_semi-supe/)
+- [note](https://en.papernotes.org/ECCV2024/video_understanding/finepseudo_improving_pseudo-labelling_through_temporal-alignablity_for_semi-supe/)
 
 **Spatio-Temporal Proximity-Aware Dual-Path Model for Panoramic Activity Recognition**
 
-- [Chinese](https://papernotes.org/ECCV2024/video_understanding/spatio-temporal_proximity-aware_dual-path_model_for_panoramic_activity_recogniti/)
-- [English](https://en.papernotes.org/ECCV2024/video_understanding/spatio-temporal_proximity-aware_dual-path_model_for_panoramic_activity_recogniti/)
+- [解读](https://papernotes.org/ECCV2024/video_understanding/spatio-temporal_proximity-aware_dual-path_model_for_panoramic_activity_recogniti/)
+- [note](https://en.papernotes.org/ECCV2024/video_understanding/spatio-temporal_proximity-aware_dual-path_model_for_panoramic_activity_recogniti/)
+
+**UniINR: Event-Guided Unified Rolling Shutter Correction, Deblurring, and Interpolation**
+
+- [解读](https://papernotes.org/ECCV2024/video_understanding/uniinr_event-guided_unified_rolling_shutter_correction_deblurring_and_interpolat/)
+- [note](https://en.papernotes.org/ECCV2024/video_understanding/uniinr_event-guided_unified_rolling_shutter_correction_deblurring_and_interpolat/)
 
 **Local All-Pair Correspondence for Point Tracking**
 
-- [Chinese](https://papernotes.org/ECCV2024/video_understanding/local_all-pair_correspondence_for_point_tracking/)
-- [English](https://en.papernotes.org/ECCV2024/video_understanding/local_all-pair_correspondence_for_point_tracking/)
+- [解读](https://papernotes.org/ECCV2024/video_understanding/local_all-pair_correspondence_for_point_tracking/)
+- [note](https://en.papernotes.org/ECCV2024/video_understanding/local_all-pair_correspondence_for_point_tracking/)
 
 **Optimizing Factorized Encoder Models: Time and Memory Reduction for Scalable and Efficient Action Recognition**
 
-- [Chinese](https://papernotes.org/ECCV2024/video_understanding/optimizing_factorized_encoder_models_time_and_memory_reduction_for_scalable_and_/)
-- [English](https://en.papernotes.org/ECCV2024/video_understanding/optimizing_factorized_encoder_models_time_and_memory_reduction_for_scalable_and_/)
+- [解读](https://papernotes.org/ECCV2024/video_understanding/optimizing_factorized_encoder_models_time_and_memory_reduction_for_scalable_and_/)
+- [note](https://en.papernotes.org/ECCV2024/video_understanding/optimizing_factorized_encoder_models_time_and_memory_reduction_for_scalable_and_/)
+
+**SPAMming Labels: Efficient Annotations for the Trackers of Tomorrow**
+
+- [解读](https://papernotes.org/ECCV2024/video_understanding/spamming_labels_efficient_annotations_for_the_trackers_of_tomorrow/)
+- [note](https://en.papernotes.org/ECCV2024/video_understanding/spamming_labels_efficient_annotations_for_the_trackers_of_tomorrow/)
 
 **Vamos: Versatile Action Models for Video Understanding**
 
-- [Chinese](https://papernotes.org/ECCV2024/video_understanding/vamos_versatile_action_models_for_video_understanding/)
-- [English](https://en.papernotes.org/ECCV2024/video_understanding/vamos_versatile_action_models_for_video_understanding/)
+- [解读](https://papernotes.org/ECCV2024/video_understanding/vamos_versatile_action_models_for_video_understanding/)
+- [note](https://en.papernotes.org/ECCV2024/video_understanding/vamos_versatile_action_models_for_video_understanding/)
 
 **Boosting 3D Single Object Tracking with 2D Matching Distillation and 3D Pre-training**
 
-- [Chinese](https://papernotes.org/ECCV2024/video_understanding/boosting_3d_single_object_tracking_with_2d_matching_distillation_and_3d_pre-trai/)
-- [English](https://en.papernotes.org/ECCV2024/video_understanding/boosting_3d_single_object_tracking_with_2d_matching_distillation_and_3d_pre-trai/)
+- [解读](https://papernotes.org/ECCV2024/video_understanding/boosting_3d_single_object_tracking_with_2d_matching_distillation_and_3d_pre-trai/)
+- [note](https://en.papernotes.org/ECCV2024/video_understanding/boosting_3d_single_object_tracking_with_2d_matching_distillation_and_3d_pre-trai/)
 
 **IAM-VFI : Interpolate Any Motion for Video Frame Interpolation with Motion Complexity Map**
 
-- [Chinese](https://papernotes.org/ECCV2024/video_understanding/iam-vfi_interpolate_any_motion_for_video_frame_interpolation_with_motion_complex/)
-- [English](https://en.papernotes.org/ECCV2024/video_understanding/iam-vfi_interpolate_any_motion_for_video_frame_interpolation_with_motion_complex/)
+- [解读](https://papernotes.org/ECCV2024/video_understanding/iam-vfi_interpolate_any_motion_for_video_frame_interpolation_with_motion_complex/)
+- [note](https://en.papernotes.org/ECCV2024/video_understanding/iam-vfi_interpolate_any_motion_for_video_frame_interpolation_with_motion_complex/)
 
 **Bayesian Evidential Deep Learning for Online Action Detection**
 
-- [Chinese](https://papernotes.org/ECCV2024/video_understanding/bayesian_evidential_deep_learning_for_online_action_detection/)
-- [English](https://en.papernotes.org/ECCV2024/video_understanding/bayesian_evidential_deep_learning_for_online_action_detection/)
+- [解读](https://papernotes.org/ECCV2024/video_understanding/bayesian_evidential_deep_learning_for_online_action_detection/)
+- [note](https://en.papernotes.org/ECCV2024/video_understanding/bayesian_evidential_deep_learning_for_online_action_detection/)
 
 **Masked Video and Body-Worn IMU Autoencoder for Egocentric Action Recognition**
 
-- [Chinese](https://papernotes.org/ECCV2024/video_understanding/masked_video_and_body-worn_imu_autoencoder_for_egocentric_action_recognition/)
-- [English](https://en.papernotes.org/ECCV2024/video_understanding/masked_video_and_body-worn_imu_autoencoder_for_egocentric_action_recognition/)
-
-**SHINE: Saliency-Aware Hierarchical Negative Ranking for Compositional Temporal Grounding**
-
-- [Chinese](https://papernotes.org/ECCV2024/object_detection/shine_saliency-aware_hierarchical_negative_ranking_for_compositional_temporal_gr/)
-- [English](https://en.papernotes.org/ECCV2024/object_detection/shine_saliency-aware_hierarchical_negative_ranking_for_compositional_temporal_gr/)
+- [解读](https://papernotes.org/ECCV2024/video_understanding/masked_video_and_body-worn_imu_autoencoder_for_egocentric_action_recognition/)
+- [note](https://en.papernotes.org/ECCV2024/video_understanding/masked_video_and_body-worn_imu_autoencoder_for_egocentric_action_recognition/)
 
 **Online Temporal Action Localization with Memory-Augmented Transformer**
 
-- [Chinese](https://papernotes.org/ECCV2024/video_understanding/online_temporal_action_localization_with_memory-augmented_transformer/)
-- [English](https://en.papernotes.org/ECCV2024/video_understanding/online_temporal_action_localization_with_memory-augmented_transformer/)
+- [解读](https://papernotes.org/ECCV2024/video_understanding/online_temporal_action_localization_with_memory-augmented_transformer/)
+- [note](https://en.papernotes.org/ECCV2024/video_understanding/online_temporal_action_localization_with_memory-augmented_transformer/)
 
 **Classification Matters: Improving Video Action Detection with Class-Specific Attention**
 
-- [Chinese](https://papernotes.org/ECCV2024/video_understanding/classification_matters_improving_video_action_detection_with_class-specific_atte/)
-- [English](https://en.papernotes.org/ECCV2024/video_understanding/classification_matters_improving_video_action_detection_with_class-specific_atte/)
+- [解读](https://papernotes.org/ECCV2024/video_understanding/classification_matters_improving_video_action_detection_with_class-specific_atte/)
+- [note](https://en.papernotes.org/ECCV2024/video_understanding/classification_matters_improving_video_action_detection_with_class-specific_atte/)
+
+**RGNet: A Unified Clip Retrieval and Grounding Network for Long Videos**
+
+- [解读](https://papernotes.org/ECCV2024/video_understanding/rgnet_a_unified_clip_retrieval_and_grounding_network_for_long_videos/)
+- [note](https://en.papernotes.org/ECCV2024/video_understanding/rgnet_a_unified_clip_retrieval_and_grounding_network_for_long_videos/)
 
 **Leveraging Temporal Contextualization for Video Action Recognition**
 
-- [Chinese](https://papernotes.org/ECCV2024/video_understanding/leveraging_temporal_contextualization_for_video_action_recognition/)
-- [English](https://en.papernotes.org/ECCV2024/video_understanding/leveraging_temporal_contextualization_for_video_action_recognition/)
+- [解读](https://papernotes.org/ECCV2024/video_understanding/leveraging_temporal_contextualization_for_video_action_recognition/)
+- [note](https://en.papernotes.org/ECCV2024/video_understanding/leveraging_temporal_contextualization_for_video_action_recognition/)
 
 **HAT: History-Augmented Anchor Transformer for Online Temporal Action Localization**
 
-- [Chinese](https://papernotes.org/ECCV2024/video_understanding/hat_history-augmented_anchor_transformer_for_online_temporal_action_localization/)
-- [English](https://en.papernotes.org/ECCV2024/video_understanding/hat_history-augmented_anchor_transformer_for_online_temporal_action_localization/)
+- [解读](https://papernotes.org/ECCV2024/video_understanding/hat_history-augmented_anchor_transformer_for_online_temporal_action_localization/)
+- [note](https://en.papernotes.org/ECCV2024/video_understanding/hat_history-augmented_anchor_transformer_for_online_temporal_action_localization/)
+
+**SemTrack: A Large-Scale Dataset for Semantic Tracking in the Wild**
+
+- [解读](https://papernotes.org/ECCV2024/video_understanding/semtrack_a_large-scale_dataset_for_semantic_tracking_in_the_wild/)
+- [note](https://en.papernotes.org/ECCV2024/video_understanding/semtrack_a_large-scale_dataset_for_semantic_tracking_in_the_wild/)
+
+**Spherical World-Locking for Audio-Visual Localization in Egocentric Videos**
+
+- [解读](https://papernotes.org/ECCV2024/video_understanding/spherical_world-locking_for_audio-visual_localization_in_egocentric_videos/)
+- [note](https://en.papernotes.org/ECCV2024/video_understanding/spherical_world-locking_for_audio-visual_localization_in_egocentric_videos/)
+
+**Benchmarks and Challenges in Pose Estimation for Egocentric Hand Interactions with Objects**
+
+- [解读](https://papernotes.org/ECCV2024/video_understanding/benchmarks_and_challenges_in_pose_estimation_for_egocentric_hand_interactions_wi/)
+- [note](https://en.papernotes.org/ECCV2024/video_understanding/benchmarks_and_challenges_in_pose_estimation_for_egocentric_hand_interactions_wi/)
+
+**SAFNet: Selective Alignment Fusion Network for Efficient HDR Imaging**
+
+- [解读](https://papernotes.org/ECCV2024/video_understanding/safnet_selective_alignment_fusion_network_for_efficient_hdr_imaging/)
+- [note](https://en.papernotes.org/ECCV2024/video_understanding/safnet_selective_alignment_fusion_network_for_efficient_hdr_imaging/)
 
 **VideoMamba: State Space Model for Efficient Video Understanding**
 
-- [Chinese](https://papernotes.org/ECCV2024/video_understanding/videomamba_state_space_model_for_efficient_video_understanding/)
-- [English](https://en.papernotes.org/ECCV2024/video_understanding/videomamba_state_space_model_for_efficient_video_understanding/)
-
-**Idempotent Unsupervised Representation Learning for Skeleton-Based Action Recognition**
-
-- [Chinese](https://papernotes.org/ECCV2024/image_generation/idempotent_unsupervised_representation_learning_for_skeleton-based_action_recogn/)
-- [English](https://en.papernotes.org/ECCV2024/image_generation/idempotent_unsupervised_representation_learning_for_skeleton-based_action_recogn/)
+- [解读](https://papernotes.org/ECCV2024/video_understanding/videomamba_state_space_model_for_efficient_video_understanding/)
+- [note](https://en.papernotes.org/ECCV2024/video_understanding/videomamba_state_space_model_for_efficient_video_understanding/)
 
 **DINO-Tracker: Taming DINO for Self-supervised Point Tracking in a Single Video**
 
-- [Chinese](https://papernotes.org/ECCV2024/video_understanding/dino-tracker_taming_dino_for_self-supervised_point_tracking_in_a_single_video/)
-- [English](https://en.papernotes.org/ECCV2024/video_understanding/dino-tracker_taming_dino_for_self-supervised_point_tracking_in_a_single_video/)
+- [解读](https://papernotes.org/ECCV2024/video_understanding/dino-tracker_taming_dino_for_self-supervised_point_tracking_in_a_single_video/)
+- [note](https://en.papernotes.org/ECCV2024/video_understanding/dino-tracker_taming_dino_for_self-supervised_point_tracking_in_a_single_video/)
 
-**Cross-Domain Learning for Video Anomaly Detection with Limited Supervision**
+**SLAck: Semantic, Location, and Appearance Aware Open-Vocabulary Tracking**
 
-- [Chinese](https://papernotes.org/ECCV2024/llm_pretraining/cross-domain_learning_for_video_anomaly_detection_with_limited_supervision/)
-- [English](https://en.papernotes.org/ECCV2024/llm_pretraining/cross-domain_learning_for_video_anomaly_detection_with_limited_supervision/)
+- [解读](https://papernotes.org/ECCV2024/video_understanding/slack_semantic_location_and_appearance_aware_open-vocabulary_tracking/)
+- [note](https://en.papernotes.org/ECCV2024/video_understanding/slack_semantic_location_and_appearance_aware_open-vocabulary_tracking/)
+
+**Exploring the Feature Extraction and Relation Modeling For Light-Weight Transformer Tracking**
+
+- [解读](https://papernotes.org/ECCV2024/video_understanding/exploring_the_feature_extraction_and_relation_modeling_for_light-weight_transfor/)
+- [note](https://en.papernotes.org/ECCV2024/video_understanding/exploring_the_feature_extraction_and_relation_modeling_for_light-weight_transfor/)
 
 **Interleaving One-Class and Weakly-Supervised Models with Adaptive Thresholding for Unsupervised Video Anomaly Detection**
 
-- [Chinese](https://papernotes.org/ECCV2024/video_understanding/interleaving_one-class_and_weakly-supervised_models_with_adaptive_thresholding_f/)
-- [English](https://en.papernotes.org/ECCV2024/video_understanding/interleaving_one-class_and_weakly-supervised_models_with_adaptive_thresholding_f/)
+- [解读](https://papernotes.org/ECCV2024/video_understanding/interleaving_one-class_and_weakly-supervised_models_with_adaptive_thresholding_f/)
+- [note](https://en.papernotes.org/ECCV2024/video_understanding/interleaving_one-class_and_weakly-supervised_models_with_adaptive_thresholding_f/)
 
 **Learning Anomalies with Normality Prior for Unsupervised Video Anomaly Detection**
 
-- [Chinese](https://papernotes.org/ECCV2024/video_understanding/learning_anomalies_with_normality_prior_for_unsupervised_video_anomaly_detection/)
-- [English](https://en.papernotes.org/ECCV2024/video_understanding/learning_anomalies_with_normality_prior_for_unsupervised_video_anomaly_detection/)
+- [解读](https://papernotes.org/ECCV2024/video_understanding/learning_anomalies_with_normality_prior_for_unsupervised_video_anomaly_detection/)
+- [note](https://en.papernotes.org/ECCV2024/video_understanding/learning_anomalies_with_normality_prior_for_unsupervised_video_anomaly_detection/)
 
 **Occluded Gait Recognition with Mixture of Experts: An Action Detection Perspective**
 
-- [Chinese](https://papernotes.org/ECCV2024/video_understanding/occluded_gait_recognition_with_mixture_of_experts_an_action_detection_perspectiv/)
-- [English](https://en.papernotes.org/ECCV2024/video_understanding/occluded_gait_recognition_with_mixture_of_experts_an_action_detection_perspectiv/)
+- [解读](https://papernotes.org/ECCV2024/video_understanding/occluded_gait_recognition_with_mixture_of_experts_an_action_detection_perspectiv/)
+- [note](https://en.papernotes.org/ECCV2024/video_understanding/occluded_gait_recognition_with_mixture_of_experts_an_action_detection_perspectiv/)
+
+<p align="right"><a href="#top">⬆ Back to top</a></p>
+
+---
+
+<a id="multimodal_vlm"></a>
+
+## 🧩 Multimodal VLM · `multimodal_vlm` · 51 papers
+
+**Robust Calibration of Large Vision-Language Adapters**
+
+- Paper: <https://arxiv.org/abs/2407.13588v1>
+- Code: <https://github.com/Bala93/CLIPCalib>
+- [解读](https://papernotes.org/ECCV2024/multimodal_vlm/robust_calibration_of_large_vision-language_adapters/)
+- [note](https://en.papernotes.org/ECCV2024/multimodal_vlm/robust_calibration_of_large_vision-language_adapters/)
+
+**Elysium: Exploring Object-Level Perception in Videos via MLLM**
+
+- Paper: <https://arxiv.org/abs/2403.16558v2>
+- Code: <https://github.com/Hon-Wong/Elysium>
+- [解读](https://papernotes.org/ECCV2024/multimodal_vlm/elysium_exploring_object-level_perception_in_videos_via_mllm/)
+- [note](https://en.papernotes.org/ECCV2024/multimodal_vlm/elysium_exploring_object-level_perception_in_videos_via_mllm/)
+
+**AdaShield : Safeguarding Multimodal Large Language Models from Structure-Based Attack via Adaptive Shield Prompting**
+
+- Paper: <https://arxiv.org/abs/2403.09513v1>
+- Code: <https://github.com/rain305f/AdaShield>
+- [解读](https://papernotes.org/ECCV2024/multimodal_vlm/adashield_safeguarding_multimodal_large_language_models_from_structure-based_att/)
+- [note](https://en.papernotes.org/ECCV2024/multimodal_vlm/adashield_safeguarding_multimodal_large_language_models_from_structure-based_att/)
+
+**CAT: Enhancing Multimodal Large Language Model to Answer Questions in Dynamic Audio-Visual Scenarios**
+
+- Paper: <https://arxiv.org/abs/2403.04640v1>
+- Code: <https://github.com/rikeilong/Bay-CAT>
+- [解读](https://papernotes.org/ECCV2024/multimodal_vlm/cat_enhancing_multimodal_large_language_model_to_answer_questions_in_dynamic_aud/)
+- [note](https://en.papernotes.org/ECCV2024/multimodal_vlm/cat_enhancing_multimodal_large_language_model_to_answer_questions_in_dynamic_aud/)
+
+**A Multimodal Benchmark Dataset and Model for Crop Disease Diagnosis**
+
+- Paper: <https://arxiv.org/abs/2503.06973>
+- [解读](https://papernotes.org/ECCV2024/multimodal_vlm/a_multimodal_benchmark_dataset_and_model_for_crop_disease_di/)
+- [note](https://en.papernotes.org/ECCV2024/multimodal_vlm/a_multimodal_benchmark_dataset_and_model_for_crop_disease_di/)
+
+**The Hard Positive Truth About Vision-Language Compositionality**
+
+- Paper: <https://arxiv.org/abs/2409.17958>
+- [解读](https://papernotes.org/ECCV2024/multimodal_vlm/the_hard_positive_truth_about_visionlanguage_compositionalit/)
+- [note](https://en.papernotes.org/ECCV2024/multimodal_vlm/the_hard_positive_truth_about_visionlanguage_compositionalit/)
+
+**Attention Prompting on Image for Large Vision-Language Models**
+
+- Paper: <https://arxiv.org/abs/2409.17143>
+- [解读](https://papernotes.org/ECCV2024/multimodal_vlm/attention_prompting_on_image_for_large_visionlanguage_models/)
+- [note](https://en.papernotes.org/ECCV2024/multimodal_vlm/attention_prompting_on_image_for_large_visionlanguage_models/)
+
+**ArtVLM: Attribute Recognition Through Vision-Based Prefix Language Modeling**
+
+- Paper: <https://arxiv.org/abs/2408.04102v3>
+- [解读](https://papernotes.org/ECCV2024/multimodal_vlm/artvlm_attribute_recognition_through_vision-based_prefix_language_modeling/)
+- [note](https://en.papernotes.org/ECCV2024/multimodal_vlm/artvlm_attribute_recognition_through_vision-based_prefix_language_modeling/)
+
+**REVISION: Rendering Tools Enable Spatial Fidelity in Vision-Language Models**
+
+- Paper: <https://arxiv.org/abs/2408.02231v1>
+- [解读](https://papernotes.org/ECCV2024/multimodal_vlm/revision_rendering_tools_enable_spatial_fidelity_in_vision-language_models/)
+- [note](https://en.papernotes.org/ECCV2024/multimodal_vlm/revision_rendering_tools_enable_spatial_fidelity_in_vision-language_models/)
+
+**X-Former: Unifying Contrastive and Reconstruction Learning for MLLMs**
+
+- Paper: <https://arxiv.org/abs/2407.13851>
+- [解读](https://papernotes.org/ECCV2024/multimodal_vlm/x-former_unifying_contrastive_and_reconstruction_learning_for_mllms/)
+- [note](https://en.papernotes.org/ECCV2024/multimodal_vlm/x-former_unifying_contrastive_and_reconstruction_learning_for_mllms/)
+
+**FALIP: Visual Prompt as Foveal Attention Boosts CLIP Zero-Shot Performance**
+
+- Paper: <https://arxiv.org/abs/2407.05578v2>
+- [解读](https://papernotes.org/ECCV2024/multimodal_vlm/falip_visual_prompt_as_foveal_attention_boosts_clip_zero-shot_performance/)
+- [note](https://en.papernotes.org/ECCV2024/multimodal_vlm/falip_visual_prompt_as_foveal_attention_boosts_clip_zero-shot_performance/)
+
+**Zero-Shot Object Counting with Good Exemplars (VA-Count)**
+
+- Paper: <https://arxiv.org/abs/2407.04948>
+- [解读](https://papernotes.org/ECCV2024/multimodal_vlm/zero-shot_object_counting_with_good_exemplars/)
+- [note](https://en.papernotes.org/ECCV2024/multimodal_vlm/zero-shot_object_counting_with_good_exemplars/)
+
+**Elevating All Zero-Shot Sketch-Based Image Retrieval Through Multimodal Prompt Learning**
+
+- Paper: <https://arxiv.org/abs/2407.04207v2>
+- Project: <https://mainaksingha01.github.io/SpLIP/>
+- [解读](https://papernotes.org/ECCV2024/multimodal_vlm/elevating_all_zero-shot_sketch-based_image_retrieval_through_multimodal_prompt_l/)
+- [note](https://en.papernotes.org/ECCV2024/multimodal_vlm/elevating_all_zero-shot_sketch-based_image_retrieval_through_multimodal_prompt_l/)
+
+**Dataset Growth**
+
+- Paper: <https://arxiv.org/abs/2405.18347v2>
+- [解读](https://papernotes.org/ECCV2024/multimodal_vlm/dataset_growth/)
+- [note](https://en.papernotes.org/ECCV2024/multimodal_vlm/dataset_growth/)
+
+**Omniview-Tuning: Boosting Viewpoint Invariance of Vision-Language Pre-training Models**
+
+- Paper: <https://arxiv.org/abs/2404.12139v1>
+- [解读](https://papernotes.org/ECCV2024/multimodal_vlm/omniview-tuning_boosting_viewpoint_invariance_of_vision-language_pre-training_mo/)
+- [note](https://en.papernotes.org/ECCV2024/multimodal_vlm/omniview-tuning_boosting_viewpoint_invariance_of_vision-language_pre-training_mo/)
+
+**MyVLM: Personalizing VLMs for User-Specific Queries**
+
+- Paper: <https://arxiv.org/abs/2403.14599>
+- [解读](https://papernotes.org/ECCV2024/multimodal_vlm/myvlm_personalizing_vlms_for_userspecific_queries/)
+- [note](https://en.papernotes.org/ECCV2024/multimodal_vlm/myvlm_personalizing_vlms_for_userspecific_queries/)
+
+**Eyes Closed, Safety on: Protecting Multimodal LLMs via Image-to-Text Transformation**
+
+- Paper: <https://arxiv.org/abs/2403.09572v4>
+- [解读](https://papernotes.org/ECCV2024/multimodal_vlm/eyes_closed_safety_on_protecting_multimodal_llms_via_image-to-text_transformatio/)
+- [note](https://en.papernotes.org/ECCV2024/multimodal_vlm/eyes_closed_safety_on_protecting_multimodal_llms_via_image-to-text_transformatio/)
+
+**Self-adapting Large Visual-Language Models to Edge Devices Across Visual Modalities**
+
+- Paper: <https://arxiv.org/abs/2403.04908v3>
+- [解读](https://papernotes.org/ECCV2024/multimodal_vlm/self-adapting_large_visual-language_models_to_edge_devices_across_visual_modalit/)
+- [note](https://en.papernotes.org/ECCV2024/multimodal_vlm/self-adapting_large_visual-language_models_to_edge_devices_across_visual_modalit/)
+
+**Towards Open-Ended Visual Quality Comparison**
+
+- Paper: <https://arxiv.org/abs/2402.16641v2>
+- [解读](https://papernotes.org/ECCV2024/multimodal_vlm/towards_open-ended_visual_quality_comparison/)
+- [note](https://en.papernotes.org/ECCV2024/multimodal_vlm/towards_open-ended_visual_quality_comparison/)
+
+**Vary: Scaling up the Vision Vocabulary for Large Vision-Language Models**
+
+- Paper: <https://arxiv.org/abs/2312.06109>
+- [解读](https://papernotes.org/ECCV2024/multimodal_vlm/vary_scaling_up_the_vision_vocabulary_for_large_visionlanguag/)
+- [note](https://en.papernotes.org/ECCV2024/multimodal_vlm/vary_scaling_up_the_vision_vocabulary_for_large_visionlanguag/)
+
+**MMBench: Is Your Multi-modal Model an All-Around Player?**
+
+- Paper: <https://arxiv.org/abs/2307.06281>
+- [解读](https://papernotes.org/ECCV2024/multimodal_vlm/mmbench_is_your_multi-modal_model_an_all-around_player/)
+- [note](https://en.papernotes.org/ECCV2024/multimodal_vlm/mmbench_is_your_multi-modal_model_an_all-around_player/)
+
+**Meta-prompting for Automating Zero-Shot Visual Recognition with LLMs**
+
+- [解读](https://papernotes.org/ECCV2024/multimodal_vlm/meta-prompting_for_automating_zero-shot_visual_recognition_with_llms/)
+- [note](https://en.papernotes.org/ECCV2024/multimodal_vlm/meta-prompting_for_automating_zero-shot_visual_recognition_with_llms/)
+
+**Vary: Scaling up the Vision Vocabulary for Large Vision-Language Model**
+
+
+**Merlin: Empowering Multimodal LLMs with Foresight Minds**
+
+- [解读](https://papernotes.org/ECCV2024/multimodal_vlm/merlin_empowering_multimodal_llms_with_foresight_minds/)
+- [note](https://en.papernotes.org/ECCV2024/multimodal_vlm/merlin_empowering_multimodal_llms_with_foresight_minds/)
+
+**Zero-Shot Object Counting with Good Exemplars**
+
+- [解读](https://papernotes.org/ECCV2024/multimodal_vlm/zero-shot_object_counting_with_good_exemplars/)
+- [note](https://en.papernotes.org/ECCV2024/multimodal_vlm/zero-shot_object_counting_with_good_exemplars/)
+
+**LoA-Trans: Enhancing Visual Grounding by Location-Aware Transformers**
+
+- [解读](https://papernotes.org/ECCV2024/multimodal_vlm/loa-trans_enhancing_visual_grounding_by_location-aware_transformers/)
+- [note](https://en.papernotes.org/ECCV2024/multimodal_vlm/loa-trans_enhancing_visual_grounding_by_location-aware_transformers/)
+
+**MATHVERSE: Does Your Multi-modal LLM Truly See the Diagrams in Visual Math Problems?**
+
+- [解读](https://papernotes.org/ECCV2024/multimodal_vlm/mathverse_does_your_multi-modal_llm_truly_see_the_diagrams_in_visual_math_proble/)
+- [note](https://en.papernotes.org/ECCV2024/multimodal_vlm/mathverse_does_your_multi-modal_llm_truly_see_the_diagrams_in_visual_math_proble/)
+
+**UniCode: Learning a Unified Codebook for Multimodal Large Language Models**
+
+- [解读](https://papernotes.org/ECCV2024/multimodal_vlm/unicode_learning_a_unified_codebook_for_multimodal_large_language_models/)
+- [note](https://en.papernotes.org/ECCV2024/multimodal_vlm/unicode_learning_a_unified_codebook_for_multimodal_large_language_models/)
+
+**SQ-LLaVA: Self-Questioning for Large Vision-Language Assistant**
+
+- [解读](https://papernotes.org/ECCV2024/multimodal_vlm/sq-llava_self-questioning_for_large_vision-language_assistant/)
+- [note](https://en.papernotes.org/ECCV2024/multimodal_vlm/sq-llava_self-questioning_for_large_vision-language_assistant/)
+
+**m &amp;m&apos;s: A Benchmark to Evaluate Tool-Use for multi-step multi-modal Tasks**
+
+- [解读](https://papernotes.org/ECCV2024/multimodal_vlm/m_ampmaposs_a_benchmark_to_evaluate_tool-use_for_multi-step_multi-modal_tasks/)
+- [note](https://en.papernotes.org/ECCV2024/multimodal_vlm/m_ampmaposs_a_benchmark_to_evaluate_tool-use_for_multi-step_multi-modal_tasks/)
+
+**Grounding Language Models for Visual Entity Recognition**
+
+- [解读](https://papernotes.org/ECCV2024/multimodal_vlm/grounding_language_models_for_visual_entity_recognition/)
+- [note](https://en.papernotes.org/ECCV2024/multimodal_vlm/grounding_language_models_for_visual_entity_recognition/)
+
+**MyVLM: Personalizing VLMs for User-Specific Queries**
+
+- [解读](https://papernotes.org/ECCV2024/multimodal_vlm/myvlm_personalizing_vlms_for_userspecific_queries/)
+- [note](https://en.papernotes.org/ECCV2024/multimodal_vlm/myvlm_personalizing_vlms_for_userspecific_queries/)
+
+**The Hard Positive Truth About Vision-Language Compositionality**
+
+- [解读](https://papernotes.org/ECCV2024/multimodal_vlm/the_hard_positive_truth_about_visionlanguage_compositionalit/)
+- [note](https://en.papernotes.org/ECCV2024/multimodal_vlm/the_hard_positive_truth_about_visionlanguage_compositionalit/)
+
+**BRAVE: Broadening the Visual Encoding of Vision-Language Models**
+
+- [解读](https://papernotes.org/ECCV2024/multimodal_vlm/brave_broadening_the_visual_encoding_of_vision-language_models/)
+- [note](https://en.papernotes.org/ECCV2024/multimodal_vlm/brave_broadening_the_visual_encoding_of_vision-language_models/)
+
+**ShareGPT4V: Improving Large Multi-modal Models with Better Captions**
+
+- [解读](https://papernotes.org/ECCV2024/multimodal_vlm/sharegpt4v_improving_large_multi-modal_models_with_better_captions/)
+- [note](https://en.papernotes.org/ECCV2024/multimodal_vlm/sharegpt4v_improving_large_multi-modal_models_with_better_captions/)
+
+**Efficient Inference of Vision Instruction-Following Models with Elastic Cache**
+
+- [解读](https://papernotes.org/ECCV2024/multimodal_vlm/efficient_inference_of_vision_instruction-following_models_with_elastic_cache/)
+- [note](https://en.papernotes.org/ECCV2024/multimodal_vlm/efficient_inference_of_vision_instruction-following_models_with_elastic_cache/)
+
+**MarvelOVD: Marrying Object Recognition and Vision-Language Models for Robust Open-Vocabulary Object Detection**
+
+- [解读](https://papernotes.org/ECCV2024/multimodal_vlm/marvelovd_marrying_object_recognition_and_vision-language_models_for_robust_open/)
+- [note](https://en.papernotes.org/ECCV2024/multimodal_vlm/marvelovd_marrying_object_recognition_and_vision-language_models_for_robust_open/)
+
+**Towards Real-World Adverse Weather Image Restoration: Enhancing Clearness and Semantics with Vision-Language Models**
+
+- [解读](https://papernotes.org/ECCV2024/multimodal_vlm/towards_real-world_adverse_weather_image_restoration_enhancing_clearness_and_sem/)
+- [note](https://en.papernotes.org/ECCV2024/multimodal_vlm/towards_real-world_adverse_weather_image_restoration_enhancing_clearness_and_sem/)
+
+**CLAP: Isolating Content from Style Through Contrastive Learning with Augmented Prompts**
+
+- [解读](https://papernotes.org/ECCV2024/multimodal_vlm/clap_isolating_content_from_style_through_contrastive_learning_with_augmented_pr/)
+- [note](https://en.papernotes.org/ECCV2024/multimodal_vlm/clap_isolating_content_from_style_through_contrastive_learning_with_augmented_pr/)
+
+**BLINK: Multimodal Large Language Models Can See but Not Perceive**
+
+- [解读](https://papernotes.org/ECCV2024/multimodal_vlm/blink_multimodal_large_language_models_can_see_but_not_perceive/)
+- [note](https://en.papernotes.org/ECCV2024/multimodal_vlm/blink_multimodal_large_language_models_can_see_but_not_perceive/)
+
+**Uni3DL: A Unified Model for 3D Vision-Language Understanding**
+
+- [解读](https://papernotes.org/ECCV2024/multimodal_vlm/uni3dl_a_unified_model_for_3d_vision-language_understanding/)
+- [note](https://en.papernotes.org/ECCV2024/multimodal_vlm/uni3dl_a_unified_model_for_3d_vision-language_understanding/)
+
+**FreeMotion: MoCap-Free Human Motion Synthesis with Multimodal Large Language Models**
+
+- [解读](https://papernotes.org/ECCV2024/multimodal_vlm/freemotion_mocap-free_human_motion_synthesis_with_multimodal_large_language_mode/)
+- [note](https://en.papernotes.org/ECCV2024/multimodal_vlm/freemotion_mocap-free_human_motion_synthesis_with_multimodal_large_language_mode/)
+
+**GENIXER: Empowering Multimodal Large Language Model as a Powerful Data Generator**
+
+- [解读](https://papernotes.org/ECCV2024/multimodal_vlm/genixer_empowering_multimodal_large_language_model_as_a_powerful_data_generator/)
+- [note](https://en.papernotes.org/ECCV2024/multimodal_vlm/genixer_empowering_multimodal_large_language_model_as_a_powerful_data_generator/)
+
+**Nymeria: A Massive Collection of Multimodal Egocentric Daily Motion in the Wild**
+
+- [解读](https://papernotes.org/ECCV2024/multimodal_vlm/nymeria_a_massive_collection_of_multimodal_egocentric_daily_motion_in_the_wild/)
+- [note](https://en.papernotes.org/ECCV2024/multimodal_vlm/nymeria_a_massive_collection_of_multimodal_egocentric_daily_motion_in_the_wild/)
+
+**FlexAttention for Efficient High-Resolution Vision-Language Models**
+
+- [解读](https://papernotes.org/ECCV2024/multimodal_vlm/flexattention_for_efficient_high-resolution_vision-language_models/)
+- [note](https://en.papernotes.org/ECCV2024/multimodal_vlm/flexattention_for_efficient_high-resolution_vision-language_models/)
+
+**Select and Distill: Selective Dual-Teacher Knowledge Transfer for Continual Learning on Vision-Language Models**
+
+- [解读](https://papernotes.org/ECCV2024/multimodal_vlm/select_and_distill_selective_dual-teacher_knowledge_transfer_for_continual_learn/)
+- [note](https://en.papernotes.org/ECCV2024/multimodal_vlm/select_and_distill_selective_dual-teacher_knowledge_transfer_for_continual_learn/)
+
+**AddressCLIP: Empowering Vision-Language Models for City-Wide Image Address Localization**
+
+- [解读](https://papernotes.org/ECCV2024/multimodal_vlm/addressclip_empowering_vision-language_models_for_city-wide_image_address_locali/)
+- [note](https://en.papernotes.org/ECCV2024/multimodal_vlm/addressclip_empowering_vision-language_models_for_city-wide_image_address_locali/)
+
+**MM1: Methods, Analysis and Insights from Multimodal LLM Pre-training**
+
+- [解读](https://papernotes.org/ECCV2024/multimodal_vlm/mm1_methods_analysis_and_insights_from_multimodal_llm_pre-training/)
+- [note](https://en.papernotes.org/ECCV2024/multimodal_vlm/mm1_methods_analysis_and_insights_from_multimodal_llm_pre-training/)
+
+**Decoupling Common and Unique Representations for Multimodal Self-supervised Learning**
+
+- [解读](https://papernotes.org/ECCV2024/multimodal_vlm/decoupling_common_and_unique_representations_for_multimodal_self-supervised_lear/)
+- [note](https://en.papernotes.org/ECCV2024/multimodal_vlm/decoupling_common_and_unique_representations_for_multimodal_self-supervised_lear/)
+
+**Attention Prompting on Image for Large Vision-Language Models**
+
+- [解读](https://papernotes.org/ECCV2024/multimodal_vlm/attention_prompting_on_image_for_large_visionlanguage_models/)
+- [note](https://en.papernotes.org/ECCV2024/multimodal_vlm/attention_prompting_on_image_for_large_visionlanguage_models/)
+
+**View Selection for 3D Captioning via Diffusion Ranking**
+
+- [解读](https://papernotes.org/ECCV2024/multimodal_vlm/view_selection_for_3d_captioning_via_diffusion_ranking/)
+- [note](https://en.papernotes.org/ECCV2024/multimodal_vlm/view_selection_for_3d_captioning_via_diffusion_ranking/)
 
 <p align="right"><a href="#top">⬆ Back to top</a></p>
 
@@ -2678,600 +2687,211 @@
 
 <a id="image_restoration"></a>
 
-## 🖼️ Image Restoration · `image_restoration` · 36 papers
+## 🖼️ Image Restoration · `image_restoration` · 38 papers
 
 **Domain-Adaptive Video Deblurring via Test-Time Blurring**
 
 - Paper: <https://arxiv.org/abs/2407.09059v1>
 - Code: <https://github.com/Jin-Ting-He/DADeblur>
-- [Chinese](https://papernotes.org/ECCV2024/image_restoration/domain-adaptive_video_deblurring_via_test-time_blurring/)
-- [English](https://en.papernotes.org/ECCV2024/image_restoration/domain-adaptive_video_deblurring_via_test-time_blurring/)
+- [解读](https://papernotes.org/ECCV2024/image_restoration/domain-adaptive_video_deblurring_via_test-time_blurring/)
+- [note](https://en.papernotes.org/ECCV2024/image_restoration/domain-adaptive_video_deblurring_via_test-time_blurring/)
+
+**Unsupervised Exposure Correction**
+
+- Paper: <https://arxiv.org/abs/2507.17252>
+- [解读](https://papernotes.org/ECCV2024/image_restoration/unsupervised_exposure_correction/)
+- [note](https://en.papernotes.org/ECCV2024/image_restoration/unsupervised_exposure_correction/)
 
 **Intrinsic Single-Image HDR Reconstruction**
 
 - Paper: <https://arxiv.org/abs/2409.13803v1>
-- [Chinese](https://papernotes.org/ECCV2024/image_restoration/intrinsic_single-image_hdr_reconstruction/)
-- [English](https://en.papernotes.org/ECCV2024/image_restoration/intrinsic_single-image_hdr_reconstruction/)
+- [解读](https://papernotes.org/ECCV2024/image_restoration/intrinsic_single-image_hdr_reconstruction/)
+- [note](https://en.papernotes.org/ECCV2024/image_restoration/intrinsic_single-image_hdr_reconstruction/)
 
 **Rethinking Image Super-Resolution from Training Data Perspectives**
 
 - Paper: <https://arxiv.org/abs/2409.00768v1>
-- [Chinese](https://papernotes.org/ECCV2024/image_restoration/rethinking_image_super-resolution_from_training_data_perspectives/)
-- [English](https://en.papernotes.org/ECCV2024/image_restoration/rethinking_image_super-resolution_from_training_data_perspectives/)
+- [解读](https://papernotes.org/ECCV2024/image_restoration/rethinking_image_super-resolution_from_training_data_perspectives/)
+- [note](https://en.papernotes.org/ECCV2024/image_restoration/rethinking_image_super-resolution_from_training_data_perspectives/)
+
+**RAW-Adapter: Adapting Pre-trained Visual Model to Camera RAW Images**
+
+- Paper: <https://arxiv.org/abs/2408.14802v1>
+- [解读](https://papernotes.org/ECCV2024/image_restoration/raw-adapter_adapting_pre-trained_visual_model_to_camera_raw_images/)
+- [note](https://en.papernotes.org/ECCV2024/image_restoration/raw-adapter_adapting_pre-trained_visual_model_to_camera_raw_images/)
 
 **Joint RGB-Spectral Decomposition Model Guided Image Enhancement in Mobile Photography**
 
 - Paper: <https://arxiv.org/abs/2407.17996v2>
-- [Chinese](https://papernotes.org/ECCV2024/image_restoration/joint_rgb-spectral_decomposition_model_guided_image_enhancement_in_mobile_photog/)
-- [English](https://en.papernotes.org/ECCV2024/image_restoration/joint_rgb-spectral_decomposition_model_guided_image_enhancement_in_mobile_photog/)
+- [解读](https://papernotes.org/ECCV2024/image_restoration/joint_rgb-spectral_decomposition_model_guided_image_enhancement_in_mobile_photog/)
+- [note](https://en.papernotes.org/ECCV2024/image_restoration/joint_rgb-spectral_decomposition_model_guided_image_enhancement_in_mobile_photog/)
 
 **Raindrop Clarity: A Dual-Focused Dataset for Day and Night Raindrop Removal**
 
 - Paper: <https://arxiv.org/abs/2407.16957>
-- [Chinese](https://papernotes.org/ECCV2024/image_restoration/raindrop_clarity_a_dual-focused_dataset_for_day_and_night_raindrop_removal/)
-- [English](https://en.papernotes.org/ECCV2024/image_restoration/raindrop_clarity_a_dual-focused_dataset_for_day_and_night_raindrop_removal/)
+- [解读](https://papernotes.org/ECCV2024/image_restoration/raindrop_clarity_a_dual-focused_dataset_for_day_and_night_raindrop_removal/)
+- [note](https://en.papernotes.org/ECCV2024/image_restoration/raindrop_clarity_a_dual-focused_dataset_for_day_and_night_raindrop_removal/)
 
 **Restoring Images in Adverse Weather Conditions via Histogram Transformer**
 
 - Paper: <https://arxiv.org/abs/2407.10172v2>
-- [Chinese](https://papernotes.org/ECCV2024/image_restoration/restoring_images_in_adverse_weather_conditions_via_histogram_transformer/)
-- [English](https://en.papernotes.org/ECCV2024/image_restoration/restoring_images_in_adverse_weather_conditions_via_histogram_transformer/)
+- [解读](https://papernotes.org/ECCV2024/image_restoration/restoring_images_in_adverse_weather_conditions_via_histogram_transformer/)
+- [note](https://en.papernotes.org/ECCV2024/image_restoration/restoring_images_in_adverse_weather_conditions_via_histogram_transformer/)
 
 **BAMM: Bidirectional Autoregressive Motion Model**
 
 - Paper: <https://arxiv.org/abs/2403.19435v3>
 - Project: <https://exitudio.github.io/BAMM-page>
-- [Chinese](https://papernotes.org/ECCV2024/image_restoration/bamm_bidirectional_autoregressive_motion_model/)
-- [English](https://en.papernotes.org/ECCV2024/image_restoration/bamm_bidirectional_autoregressive_motion_model/)
+- [解读](https://papernotes.org/ECCV2024/image_restoration/bamm_bidirectional_autoregressive_motion_model/)
+- [note](https://en.papernotes.org/ECCV2024/image_restoration/bamm_bidirectional_autoregressive_motion_model/)
 
-**XPSR: Cross-modal Priors for Diffusion-based Image Super-Resolution**
+**Optimizing Illuminant Estimation in Dual-Exposure HDR Imaging**
 
-- Paper: <https://arxiv.org/abs/2403.05049>
-- [Chinese](https://papernotes.org/ECCV2024/image_generation/xpsr_crossmodal_priors_for_diffusionbased_image_superresolut/)
-- [English](https://en.papernotes.org/ECCV2024/image_generation/xpsr_crossmodal_priors_for_diffusionbased_image_superresolut/)
+- Paper: <https://arxiv.org/abs/2403.02449v2>
+- [解读](https://papernotes.org/ECCV2024/image_restoration/optimizing_illuminant_estimation_in_dual-exposure_hdr_imaging/)
+- [note](https://en.papernotes.org/ECCV2024/image_restoration/optimizing_illuminant_estimation_in_dual-exposure_hdr_imaging/)
 
 **Learning to Robustly Reconstruct Dynamic Scenes from Low-Light Spike Streams**
 
 - Paper: <https://arxiv.org/abs/2401.10461v2>
-- [Chinese](https://papernotes.org/ECCV2024/image_restoration/learning_to_robustly_reconstruct_dynamic_scenes_from_low-light_spike_streams/)
-- [English](https://en.papernotes.org/ECCV2024/image_restoration/learning_to_robustly_reconstruct_dynamic_scenes_from_low-light_spike_streams/)
+- [解读](https://papernotes.org/ECCV2024/image_restoration/learning_to_robustly_reconstruct_dynamic_scenes_from_low-light_spike_streams/)
+- [note](https://en.papernotes.org/ECCV2024/image_restoration/learning_to_robustly_reconstruct_dynamic_scenes_from_low-light_spike_streams/)
+
+**Overcoming Distribution Mismatch in Quantizing Image Super-Resolution Networks**
+
+- Paper: <https://arxiv.org/abs/2307.13337v2>
+- [解读](https://papernotes.org/ECCV2024/image_restoration/overcoming_distribution_mismatch_in_quantizing_image_super-resolution_networks/)
+- [note](https://en.papernotes.org/ECCV2024/image_restoration/overcoming_distribution_mismatch_in_quantizing_image_super-resolution_networks/)
+
+**Accelerating Image Super-Resolution Networks with Pixel-Level Classification**
+
+- [解读](https://papernotes.org/ECCV2024/image_restoration/accelerating_image_super-resolution_networks_with_pixel-level_classification/)
+- [note](https://en.papernotes.org/ECCV2024/image_restoration/accelerating_image_super-resolution_networks_with_pixel-level_classification/)
 
 **Contourlet Residual for Prompt Learning Enhanced Infrared Image Super-Resolution**
 
-- [Chinese](https://papernotes.org/ECCV2024/image_restoration/contourlet_residual_for_prompt_learning_enhanced_infrared_image_super-resolution/)
-- [English](https://en.papernotes.org/ECCV2024/image_restoration/contourlet_residual_for_prompt_learning_enhanced_infrared_image_super-resolution/)
+- [解读](https://papernotes.org/ECCV2024/image_restoration/contourlet_residual_for_prompt_learning_enhanced_infrared_image_super-resolution/)
+- [note](https://en.papernotes.org/ECCV2024/image_restoration/contourlet_residual_for_prompt_learning_enhanced_infrared_image_super-resolution/)
 
 **Image Demoiréing in RAW and sRGB Domains**
 
-- [Chinese](https://papernotes.org/ECCV2024/image_restoration/image_demoiréing_in_raw_and_srgb_domains/)
-- [English](https://en.papernotes.org/ECCV2024/image_restoration/image_demoiréing_in_raw_and_srgb_domains/)
+- [解读](https://papernotes.org/ECCV2024/image_restoration/image_demoiréing_in_raw_and_srgb_domains/)
+- [note](https://en.papernotes.org/ECCV2024/image_restoration/image_demoiréing_in_raw_and_srgb_domains/)
 
-**Unveiling Advanced Frequency Disentanglement Paradigm for Low-Light Image Enhancement**
+**Defect Spectrum: A Granular Look of Large-Scale Defect Datasets with Rich Semantics**
 
-- [Chinese](https://papernotes.org/ECCV2024/image_generation/unveiling_advanced_frequency_disentanglement_paradigm_for_low-light_image_enhanc/)
-- [English](https://en.papernotes.org/ECCV2024/image_generation/unveiling_advanced_frequency_disentanglement_paradigm_for_low-light_image_enhanc/)
+- [解读](https://papernotes.org/ECCV2024/image_restoration/defect_spectrum_a_granular_look_of_large-scale_defect_datasets_with_rich_semanti/)
+- [note](https://en.papernotes.org/ECCV2024/image_restoration/defect_spectrum_a_granular_look_of_large-scale_defect_datasets_with_rich_semanti/)
 
 **Teaching Tailored to Talent: Adverse Weather Restoration via Prompt Pool and Depth-Anything Constraint**
 
-- [Chinese](https://papernotes.org/ECCV2024/image_restoration/teaching_tailored_to_talent_adverse_weather_restoration_via_prompt_pool_and_dept/)
-- [English](https://en.papernotes.org/ECCV2024/image_restoration/teaching_tailored_to_talent_adverse_weather_restoration_via_prompt_pool_and_dept/)
-
-**UniINR: Event-Guided Unified Rolling Shutter Correction, Deblurring, and Interpolation**
-
-- [Chinese](https://papernotes.org/ECCV2024/video_understanding/uniinr_event-guided_unified_rolling_shutter_correction_deblurring_and_interpolat/)
-- [English](https://en.papernotes.org/ECCV2024/video_understanding/uniinr_event-guided_unified_rolling_shutter_correction_deblurring_and_interpolat/)
+- [解读](https://papernotes.org/ECCV2024/image_restoration/teaching_tailored_to_talent_adverse_weather_restoration_via_prompt_pool_and_dept/)
+- [note](https://en.papernotes.org/ECCV2024/image_restoration/teaching_tailored_to_talent_adverse_weather_restoration_via_prompt_pool_and_dept/)
 
 **MoE-DiffIR: Task-Customized Diffusion Priors for Universal Compressed Image Restoration**
 
-- [Chinese](https://papernotes.org/ECCV2024/image_restoration/moe-diffir_task-customized_diffusion_priors_for_universal_compressed_image_resto/)
-- [English](https://en.papernotes.org/ECCV2024/image_restoration/moe-diffir_task-customized_diffusion_priors_for_universal_compressed_image_resto/)
+- [解读](https://papernotes.org/ECCV2024/image_restoration/moe-diffir_task-customized_diffusion_priors_for_universal_compressed_image_resto/)
+- [note](https://en.papernotes.org/ECCV2024/image_restoration/moe-diffir_task-customized_diffusion_priors_for_universal_compressed_image_resto/)
 
-**XPSR: Cross-Modal Priors for Diffusion-Based Image Super-Resolution**
+**GaussianImage: 1000 FPS Image Representation and Compression by 2D Gaussian Splatting**
 
-- [Chinese](https://papernotes.org/ECCV2024/image_generation/xpsr_crossmodal_priors_for_diffusionbased_image_superresolut/)
-- [English](https://en.papernotes.org/ECCV2024/image_generation/xpsr_crossmodal_priors_for_diffusionbased_image_superresolut/)
-
-**Pixel-Aware Stable Diffusion for Realistic Image Super-Resolution and Personalized Stylization**
-
-- [Chinese](https://papernotes.org/ECCV2024/image_generation/pixel-aware_stable_diffusion_for_realistic_image_super-resolution_and_personaliz/)
-- [English](https://en.papernotes.org/ECCV2024/image_generation/pixel-aware_stable_diffusion_for_realistic_image_super-resolution_and_personaliz/)
+- [解读](https://papernotes.org/ECCV2024/image_restoration/gaussianimage_1000_fps_image_representation_and_compression_by_2d_gaussian_splat/)
+- [note](https://en.papernotes.org/ECCV2024/image_restoration/gaussianimage_1000_fps_image_representation_and_compression_by_2d_gaussian_splat/)
 
 **Towards Real-World Event-Guided Low-Light Video Enhancement and Deblurring**
 
-- [Chinese](https://papernotes.org/ECCV2024/image_restoration/towards_real-world_event-guided_low-light_video_enhancement_and_deblurring/)
-- [English](https://en.papernotes.org/ECCV2024/image_restoration/towards_real-world_event-guided_low-light_video_enhancement_and_deblurring/)
+- [解读](https://papernotes.org/ECCV2024/image_restoration/towards_real-world_event-guided_low-light_video_enhancement_and_deblurring/)
+- [note](https://en.papernotes.org/ECCV2024/image_restoration/towards_real-world_event-guided_low-light_video_enhancement_and_deblurring/)
 
 **TTT-MIM: Test-Time Training with Masked Image Modeling for Denoising Distribution Shifts**
 
-- [Chinese](https://papernotes.org/ECCV2024/image_restoration/ttt-mim_test-time_training_with_masked_image_modeling_for_denoising_distribution/)
-- [English](https://en.papernotes.org/ECCV2024/image_restoration/ttt-mim_test-time_training_with_masked_image_modeling_for_denoising_distribution/)
+- [解读](https://papernotes.org/ECCV2024/image_restoration/ttt-mim_test-time_training_with_masked_image_modeling_for_denoising_distribution/)
+- [note](https://en.papernotes.org/ECCV2024/image_restoration/ttt-mim_test-time_training_with_masked_image_modeling_for_denoising_distribution/)
 
-**VCD-Texture: Variance Alignment Based 3D-2D Co-denoising for Text-Guided Texturing**
+**QueryCDR: Query-Based Controllable Distortion Rectification Network for Fisheye Images**
 
-- [Chinese](https://papernotes.org/ECCV2024/3d_vision/vcd-texture_variance_alignment_based_3d-2d_co-denoising_for_text-guided_texturin/)
-- [English](https://en.papernotes.org/ECCV2024/3d_vision/vcd-texture_variance_alignment_based_3d-2d_co-denoising_for_text-guided_texturin/)
+- [解读](https://papernotes.org/ECCV2024/image_restoration/querycdr_query-based_controllable_distortion_rectification_network_for_fisheye_i/)
+- [note](https://en.papernotes.org/ECCV2024/image_restoration/querycdr_query-based_controllable_distortion_rectification_network_for_fisheye_i/)
+
+**Efficient Diffusion Transformer with Step-Wise Dynamic Attention Mediators**
+
+- [解读](https://papernotes.org/ECCV2024/image_restoration/efficient_diffusion_transformer_with_step-wise_dynamic_attention_mediators/)
+- [note](https://en.papernotes.org/ECCV2024/image_restoration/efficient_diffusion_transformer_with_step-wise_dynamic_attention_mediators/)
 
 **Seeing the Unseen: A Frequency Prompt Guided Transformer for Image Restoration**
 
-- [Chinese](https://papernotes.org/ECCV2024/image_restoration/seeing_the_unseen_a_frequency_prompt_guided_transformer_for_image_restoration/)
-- [English](https://en.papernotes.org/ECCV2024/image_restoration/seeing_the_unseen_a_frequency_prompt_guided_transformer_for_image_restoration/)
+- [解读](https://papernotes.org/ECCV2024/image_restoration/seeing_the_unseen_a_frequency_prompt_guided_transformer_for_image_restoration/)
+- [note](https://en.papernotes.org/ECCV2024/image_restoration/seeing_the_unseen_a_frequency_prompt_guided_transformer_for_image_restoration/)
 
 **MambaIR: A Simple Baseline for Image Restoration with State-Space Model**
 
-- [Chinese](https://papernotes.org/ECCV2024/image_restoration/mambair_a_simple_baseline_for_image_restoration_with_state-space_model/)
-- [English](https://en.papernotes.org/ECCV2024/image_restoration/mambair_a_simple_baseline_for_image_restoration_with_state-space_model/)
-
-**Stream Query Denoising for Vectorized HD-Map Construction**
-
-- [Chinese](https://papernotes.org/ECCV2024/autonomous_driving/stream_query_denoising_for_vectorized_hd-map_construction/)
-- [English](https://en.papernotes.org/ECCV2024/autonomous_driving/stream_query_denoising_for_vectorized_hd-map_construction/)
+- [解读](https://papernotes.org/ECCV2024/image_restoration/mambair_a_simple_baseline_for_image_restoration_with_state-space_model/)
+- [note](https://en.papernotes.org/ECCV2024/image_restoration/mambair_a_simple_baseline_for_image_restoration_with_state-space_model/)
 
 **Efficient Cascaded Multiscale Adaptive Network for Image Restoration**
 
-- [Chinese](https://papernotes.org/ECCV2024/image_restoration/efficient_cascaded_multiscale_adaptive_network_for_image_restoration/)
-- [English](https://en.papernotes.org/ECCV2024/image_restoration/efficient_cascaded_multiscale_adaptive_network_for_image_restoration/)
+- [解读](https://papernotes.org/ECCV2024/image_restoration/efficient_cascaded_multiscale_adaptive_network_for_image_restoration/)
+- [note](https://en.papernotes.org/ECCV2024/image_restoration/efficient_cascaded_multiscale_adaptive_network_for_image_restoration/)
+
+**BrushNet: A Plug-and-Play Image Inpainting Model with Decomposed Dual-Branch Diffusion**
+
+- [解读](https://papernotes.org/ECCV2024/image_restoration/brushnet_a_plug-and-play_image_inpainting_model_with_decomposed_dual-branch_diff/)
+- [note](https://en.papernotes.org/ECCV2024/image_restoration/brushnet_a_plug-and-play_image_inpainting_model_with_decomposed_dual-branch_diff/)
 
 **Blind Image Deblurring with Noise-Robust Kernel Estimation**
 
-- [Chinese](https://papernotes.org/ECCV2024/image_restoration/blind_image_deblurring_with_noise-robust_kernel_estimation/)
-- [English](https://en.papernotes.org/ECCV2024/image_restoration/blind_image_deblurring_with_noise-robust_kernel_estimation/)
+- [解读](https://papernotes.org/ECCV2024/image_restoration/blind_image_deblurring_with_noise-robust_kernel_estimation/)
+- [note](https://en.papernotes.org/ECCV2024/image_restoration/blind_image_deblurring_with_noise-robust_kernel_estimation/)
 
 **Exploiting Dual-Correlation for Multi-frame Time-of-Flight Denoising**
 
-- [Chinese](https://papernotes.org/ECCV2024/image_restoration/exploiting_dual-correlation_for_multi-frame_time-of-flight_denoising/)
-- [English](https://en.papernotes.org/ECCV2024/image_restoration/exploiting_dual-correlation_for_multi-frame_time-of-flight_denoising/)
+- [解读](https://papernotes.org/ECCV2024/image_restoration/exploiting_dual-correlation_for_multi-frame_time-of-flight_denoising/)
+- [note](https://en.papernotes.org/ECCV2024/image_restoration/exploiting_dual-correlation_for_multi-frame_time-of-flight_denoising/)
+
+**OAPT: Offset-Aware Partition Transformer for Double JPEG Artifacts Removal**
+
+- [解读](https://papernotes.org/ECCV2024/image_restoration/oapt_offset-aware_partition_transformer_for_double_jpeg_artifacts_removal/)
+- [note](https://en.papernotes.org/ECCV2024/image_restoration/oapt_offset-aware_partition_transformer_for_double_jpeg_artifacts_removal/)
 
 **Unrolled Decomposed Unpaired Learning for Controllable Low-Light Video Enhancement**
 
-- [Chinese](https://papernotes.org/ECCV2024/image_restoration/unrolled_decomposed_unpaired_learning_for_controllable_low-light_video_enhanceme/)
-- [English](https://en.papernotes.org/ECCV2024/image_restoration/unrolled_decomposed_unpaired_learning_for_controllable_low-light_video_enhanceme/)
+- [解读](https://papernotes.org/ECCV2024/image_restoration/unrolled_decomposed_unpaired_learning_for_controllable_low-light_video_enhanceme/)
+- [note](https://en.papernotes.org/ECCV2024/image_restoration/unrolled_decomposed_unpaired_learning_for_controllable_low-light_video_enhanceme/)
 
 **denoiSplit: A Method for Joint Microscopy Image Splitting and Unsupervised Denoising**
 
-- [Chinese](https://papernotes.org/ECCV2024/image_restoration/denoisplit_a_method_for_joint_microscopy_image_splitting_and_unsupervised_denois/)
-- [English](https://en.papernotes.org/ECCV2024/image_restoration/denoisplit_a_method_for_joint_microscopy_image_splitting_and_unsupervised_denois/)
+- [解读](https://papernotes.org/ECCV2024/image_restoration/denoisplit_a_method_for_joint_microscopy_image_splitting_and_unsupervised_denois/)
+- [note](https://en.papernotes.org/ECCV2024/image_restoration/denoisplit_a_method_for_joint_microscopy_image_splitting_and_unsupervised_denois/)
 
 **Spatially-Variant Degradation Model for Dataset-Free Super-Resolution**
 
-- [Chinese](https://papernotes.org/ECCV2024/image_restoration/spatially-variant_degradation_model_for_dataset-free_super-resolution/)
-- [English](https://en.papernotes.org/ECCV2024/image_restoration/spatially-variant_degradation_model_for_dataset-free_super-resolution/)
+- [解读](https://papernotes.org/ECCV2024/image_restoration/spatially-variant_degradation_model_for_dataset-free_super-resolution/)
+- [note](https://en.papernotes.org/ECCV2024/image_restoration/spatially-variant_degradation_model_for_dataset-free_super-resolution/)
 
 **Asymmetric Mask Scheme for Self-supervised Real Image Denoising**
 
-- [Chinese](https://papernotes.org/ECCV2024/image_restoration/asymmetric_mask_scheme_for_self-supervised_real_image_denoising/)
-- [English](https://en.papernotes.org/ECCV2024/image_restoration/asymmetric_mask_scheme_for_self-supervised_real_image_denoising/)
+- [解读](https://papernotes.org/ECCV2024/image_restoration/asymmetric_mask_scheme_for_self-supervised_real_image_denoising/)
+- [note](https://en.papernotes.org/ECCV2024/image_restoration/asymmetric_mask_scheme_for_self-supervised_real_image_denoising/)
 
 **Learning Exhaustive Correlation for Spectral Super-Resolution: Where Spatial-Spectral Attention Meets Linear Dependence**
 
-- [Chinese](https://papernotes.org/ECCV2024/image_restoration/learning_exhaustive_correlation_for_spectral_super-resolution_where_spatial-spec/)
-- [English](https://en.papernotes.org/ECCV2024/image_restoration/learning_exhaustive_correlation_for_spectral_super-resolution_where_spatial-spec/)
-
-**Kalman-Inspired Feature Propagation for Video Face Super-Resolution**
-
-- [Chinese](https://papernotes.org/ECCV2024/video_generation/kalman-inspired_feature_propagation_for_video_face_super-resolution/)
-- [English](https://en.papernotes.org/ECCV2024/video_generation/kalman-inspired_feature_propagation_for_video_face_super-resolution/)
+- [解读](https://papernotes.org/ECCV2024/image_restoration/learning_exhaustive_correlation_for_spectral_super-resolution_where_spatial-spec/)
+- [note](https://en.papernotes.org/ECCV2024/image_restoration/learning_exhaustive_correlation_for_spectral_super-resolution_where_spatial-spec/)
 
 **EDformer: Transformer-Based Event Denoising Across Varied Noise Levels**
 
-- [Chinese](https://papernotes.org/ECCV2024/image_restoration/edformer_transformer-based_event_denoising_across_varied_noise_levels/)
-- [English](https://en.papernotes.org/ECCV2024/image_restoration/edformer_transformer-based_event_denoising_across_varied_noise_levels/)
+- [解读](https://papernotes.org/ECCV2024/image_restoration/edformer_transformer-based_event_denoising_across_varied_noise_levels/)
+- [note](https://en.papernotes.org/ECCV2024/image_restoration/edformer_transformer-based_event_denoising_across_varied_noise_levels/)
 
 **A New Dataset and Framework for Real-World Blurred Images Super-Resolution**
 
-- [Chinese](https://papernotes.org/ECCV2024/image_restoration/a_new_dataset_and_framework_for_real-world_blurred_images_super-resolution/)
-- [English](https://en.papernotes.org/ECCV2024/image_restoration/a_new_dataset_and_framework_for_real-world_blurred_images_super-resolution/)
-
-**You Only Need One Step: Fast Super-Resolution with Stable Diffusion via Scale Distillation**
-
-- [Chinese](https://papernotes.org/ECCV2024/image_generation/you_only_need_one_step_fast_super-resolution_with_stable_diffusion_via_scale_dis/)
-- [English](https://en.papernotes.org/ECCV2024/image_generation/you_only_need_one_step_fast_super-resolution_with_stable_diffusion_via_scale_dis/)
+- [解读](https://papernotes.org/ECCV2024/image_restoration/a_new_dataset_and_framework_for_real-world_blurred_images_super-resolution/)
+- [note](https://en.papernotes.org/ECCV2024/image_restoration/a_new_dataset_and_framework_for_real-world_blurred_images_super-resolution/)
 
 **Pairwise Distance Distillation for Unsupervised Real-World Image Super-Resolution**
 
-- [Chinese](https://papernotes.org/ECCV2024/image_restoration/pairwise_distance_distillation_for_unsupervised_real-world_image_super-resolutio/)
-- [English](https://en.papernotes.org/ECCV2024/image_restoration/pairwise_distance_distillation_for_unsupervised_real-world_image_super-resolutio/)
-
-<p align="right"><a href="#top">⬆ Back to top</a></p>
-
----
-
-<a id="model_compression"></a>
-
-## 📦 Model Compression · `model_compression` · 27 papers
-
-**Towards Model-Agnostic Dataset Condensation by Heterogeneous Models**
-
-- Paper: <https://arxiv.org/abs/2409.14538v1>
-- Code: <https://github.com/KHU-AGI/HMDC>
-- [Chinese](https://papernotes.org/ECCV2024/video_understanding/towards_model-agnostic_dataset_condensation_by_heterogeneous_models/)
-- [English](https://en.papernotes.org/ECCV2024/video_understanding/towards_model-agnostic_dataset_condensation_by_heterogeneous_models/)
-
-**Token Compensator: Altering Inference Cost of Vision Transformer Without Re-tuning**
-
-- Paper: <https://arxiv.org/abs/2408.06798v1>
-- Code: <https://github.com/JieShibo/ToCom>
-- [Chinese](https://papernotes.org/ECCV2024/model_compression/token_compensator_altering_inference_cost_of_vision_transformer_without_re-tunin/)
-- [English](https://en.papernotes.org/ECCV2024/model_compression/token_compensator_altering_inference_cost_of_vision_transformer_without_re-tunin/)
-
-**Category Adaptation Meets Projected Distillation in Generalized Continual Category Discovery**
-
-- Paper: <https://arxiv.org/abs/2308.12112v4>
-- Code: <https://github.com/grypesc/CAMP>
-- [Chinese](https://papernotes.org/ECCV2024/model_compression/category_adaptation_meets_projected_distillation_in_generalized_continual_catego/)
-- [English](https://en.papernotes.org/ECCV2024/model_compression/category_adaptation_meets_projected_distillation_in_generalized_continual_catego/)
-
-**Adaptive Selection of Sampling-Reconstruction in Fourier Compressed Sensing**
-
-- Paper: <https://arxiv.org/abs/2409.11738>
-- [Chinese](https://papernotes.org/ECCV2024/model_compression/adaptive_selection_of_samplingreconstruction_in_fourier_comp/)
-- [English](https://en.papernotes.org/ECCV2024/model_compression/adaptive_selection_of_samplingreconstruction_in_fourier_comp/)
-
-**UNIC: Universal Classification Models via Multi-teacher Distillation**
-
-- Paper: <https://arxiv.org/abs/2408.05088v1>
-- [Chinese](https://papernotes.org/ECCV2024/model_compression/unic_universal_classification_models_via_multi-teacher_distillation/)
-- [English](https://en.papernotes.org/ECCV2024/model_compression/unic_universal_classification_models_via_multi-teacher_distillation/)
-
-**Adaptive Compressed Sensing with Diffusion-Based Posterior Sampling**
-
-- Paper: <https://arxiv.org/abs/2407.08256>
-- [Chinese](https://papernotes.org/ECCV2024/model_compression/adaptive_compressed_sensing_with_diffusionbased_posterior_sa/)
-- [English](https://en.papernotes.org/ECCV2024/model_compression/adaptive_compressed_sensing_with_diffusionbased_posterior_sa/)
-
-**AdaDistill: Adaptive Knowledge Distillation for Deep Face Recognition**
-
-- Paper: <https://arxiv.org/abs/2407.01332>
-- [Chinese](https://papernotes.org/ECCV2024/human_understanding/adadistill_adaptive_knowledge_distillation_for_deep_face_rec/)
-- [English](https://en.papernotes.org/ECCV2024/human_understanding/adadistill_adaptive_knowledge_distillation_for_deep_face_rec/)
-
-**Is Retain Set All You Need in Machine Unlearning? Restoring Performance of Unlearned Models with Out-of-Distribution Images**
-
-- Paper: <https://arxiv.org/abs/2404.12922v1>
-- [Chinese](https://papernotes.org/ECCV2024/model_compression/is_retain_set_all_you_need_in_machine_unlearning_restoring_performance_of_unlear/)
-- [English](https://en.papernotes.org/ECCV2024/model_compression/is_retain_set_all_you_need_in_machine_unlearning_restoring_performance_of_unlear/)
-
-**Simple Unsupervised Knowledge Distillation With Space Similarity**
-
-- [Chinese](https://papernotes.org/ECCV2024/model_compression/simple_unsupervised_knowledge_distillation_with_space_similarity/)
-- [English](https://en.papernotes.org/ECCV2024/model_compression/simple_unsupervised_knowledge_distillation_with_space_similarity/)
-
-**Adversarially Robust Distillation by Reducing the Student-Teacher Variance Gap**
-
-- [Chinese](https://papernotes.org/ECCV2024/model_compression/adversarially_robust_distillation_by_reducing_the_student-teacher_variance_gap/)
-- [English](https://en.papernotes.org/ECCV2024/model_compression/adversarially_robust_distillation_by_reducing_the_student-teacher_variance_gap/)
-
-**Auto-DAS: Automated Proxy Discovery for Training-Free Distillation-Aware Architecture Search**
-
-- [Chinese](https://papernotes.org/ECCV2024/model_compression/auto-das_automated_proxy_discovery_for_training-free_distillation-aware_architec/)
-- [English](https://en.papernotes.org/ECCV2024/model_compression/auto-das_automated_proxy_discovery_for_training-free_distillation-aware_architec/)
-
-**Uncertainty-Driven Spectral Compressive Imaging with Spatial-Frequency Transformer**
-
-- [Chinese](https://papernotes.org/ECCV2024/model_compression/uncertainty-driven_spectral_compressive_imaging_with_spatial-frequency_transform/)
-- [English](https://en.papernotes.org/ECCV2024/model_compression/uncertainty-driven_spectral_compressive_imaging_with_spatial-frequency_transform/)
-
-**LiFT: A Surprisingly Simple Lightweight Feature Transform for Dense ViT Descriptors**
-
-- [Chinese](https://papernotes.org/ECCV2024/segmentation/lift_a_surprisingly_simple_lightweight_feature_transform_for_dense_vit_descripto/)
-- [English](https://en.papernotes.org/ECCV2024/segmentation/lift_a_surprisingly_simple_lightweight_feature_transform_for_dense_vit_descripto/)
-
-**PQ-SAM: Post-training Quantization for Segment Anything Model**
-
-- [Chinese](https://papernotes.org/ECCV2024/model_compression/pq-sam_post-training_quantization_for_segment_anything_model/)
-- [English](https://en.papernotes.org/ECCV2024/model_compression/pq-sam_post-training_quantization_for_segment_anything_model/)
-
-**Bi-TTA: Bidirectional Test-Time Adapter for Remote Physiological Measurement**
-
-- [Chinese](https://papernotes.org/ECCV2024/ai_safety/bi-tta_bidirectional_test-time_adapter_for_remote_physiological_measurement/)
-- [English](https://en.papernotes.org/ECCV2024/ai_safety/bi-tta_bidirectional_test-time_adapter_for_remote_physiological_measurement/)
-
-**GenQ: Quantization in Low Data Regimes with Generative Synthetic Data**
-
-- [Chinese](https://papernotes.org/ECCV2024/ai_safety/genq_quantization_in_low_data_regimes_with_generative_synthetic_data/)
-- [English](https://en.papernotes.org/ECCV2024/ai_safety/genq_quantization_in_low_data_regimes_with_generative_synthetic_data/)
-
-**Efficient Inference of Vision Instruction-Following Models with Elastic Cache**
-
-- [Chinese](https://papernotes.org/ECCV2024/multimodal_vlm/efficient_inference_of_vision_instruction-following_models_with_elastic_cache/)
-- [English](https://en.papernotes.org/ECCV2024/multimodal_vlm/efficient_inference_of_vision_instruction-following_models_with_elastic_cache/)
-
-**Improving Zero-Shot Generalization for CLIP with Variational Adapter**
-
-- [Chinese](https://papernotes.org/ECCV2024/model_compression/improving_zero-shot_generalization_for_clip_with_variational_adapter/)
-- [English](https://en.papernotes.org/ECCV2024/model_compression/improving_zero-shot_generalization_for_clip_with_variational_adapter/)
-
-**SILC: Improving Vision Language Pretraining with Self-distillation**
-
-- [Chinese](https://papernotes.org/ECCV2024/segmentation/silc_improving_vision_language_pretraining_with_self-distillation/)
-- [English](https://en.papernotes.org/ECCV2024/segmentation/silc_improving_vision_language_pretraining_with_self-distillation/)
-
-**PaPr: Training-Free One-Step Patch Pruning with Lightweight ConvNets for Faster Inference**
-
-- [Chinese](https://papernotes.org/ECCV2024/model_compression/papr_training-free_one-step_patch_pruning_with_lightweight_convnets_for_faster_i/)
-- [English](https://en.papernotes.org/ECCV2024/model_compression/papr_training-free_one-step_patch_pruning_with_lightweight_convnets_for_faster_i/)
-
-**Improving Knowledge Distillation via Regularizing Feature Direction and Norm**
-
-- [Chinese](https://papernotes.org/ECCV2024/model_compression/improving_knowledge_distillation_via_regularizing_feature_direction_and_norm/)
-- [English](https://en.papernotes.org/ECCV2024/model_compression/improving_knowledge_distillation_via_regularizing_feature_direction_and_norm/)
-
-**Leveraging Hierarchical Feature Sharing for Efficient Dataset Condensation**
-
-- [Chinese](https://papernotes.org/ECCV2024/model_compression/leveraging_hierarchical_feature_sharing_for_efficient_dataset_condensation/)
-- [English](https://en.papernotes.org/ECCV2024/model_compression/leveraging_hierarchical_feature_sharing_for_efficient_dataset_condensation/)
-
-**AnimatableDreamer: Text-Guided Non-rigid 3D Model Generation and Reconstruction with Canonical Score Distillation**
-
-- [Chinese](https://papernotes.org/ECCV2024/3d_vision/animatabledreamer_text-guided_non-rigid_3d_model_generation_and_reconstruction_w/)
-- [English](https://en.papernotes.org/ECCV2024/3d_vision/animatabledreamer_text-guided_non-rigid_3d_model_generation_and_reconstruction_w/)
-
-**BaSIC: BayesNet Structure Learning for Computational Scalable Neural Image Compression**
-
-- [Chinese](https://papernotes.org/ECCV2024/model_compression/basic_bayesnet_structure_learning_for_computational_scalable_neural_image_compre/)
-- [English](https://en.papernotes.org/ECCV2024/model_compression/basic_bayesnet_structure_learning_for_computational_scalable_neural_image_compre/)
-
-**Lagrangian Hashing for Compressed Neural Field Representations**
-
-- [Chinese](https://papernotes.org/ECCV2024/3d_vision/lagrangian_hashing_for_compressed_neural_field_representations/)
-- [English](https://en.papernotes.org/ECCV2024/3d_vision/lagrangian_hashing_for_compressed_neural_field_representations/)
-
-**MetaAug: Meta-data Augmentation for Post-training Quantization**
-
-- [Chinese](https://papernotes.org/ECCV2024/model_compression/metaaug_meta-data_augmentation_for_post-training_quantization/)
-- [English](https://en.papernotes.org/ECCV2024/model_compression/metaaug_meta-data_augmentation_for_post-training_quantization/)
-
-**Isomorphic Pruning for Vision Models**
-
-- [Chinese](https://papernotes.org/ECCV2024/model_compression/isomorphic_pruning_for_vision_models/)
-- [English](https://en.papernotes.org/ECCV2024/model_compression/isomorphic_pruning_for_vision_models/)
-
-<p align="right"><a href="#top">⬆ Back to top</a></p>
-
----
-
-<a id="medical_imaging"></a>
-
-## 🏥 Medical Imaging · `medical_imaging` · 22 papers
-
-**Topology-Preserving Downsampling of Binary Images**
-
-- Paper: <https://arxiv.org/abs/2407.17786v1>
-- [Chinese](https://papernotes.org/ECCV2024/medical_imaging/topology-preserving_downsampling_of_binary_images/)
-- [English](https://en.papernotes.org/ECCV2024/medical_imaging/topology-preserving_downsampling_of_binary_images/)
-
-**Co-synthesis of Histopathology Nuclei Image-Label Pairs Using a Context-Conditioned Joint Diffusion Model**
-
-- Paper: <https://arxiv.org/abs/2407.14434v2>
-- [Chinese](https://papernotes.org/ECCV2024/medical_imaging/co-synthesis_of_histopathology_nuclei_image-label_pairs_using_a_context-conditio/)
-- [English](https://en.papernotes.org/ECCV2024/medical_imaging/co-synthesis_of_histopathology_nuclei_image-label_pairs_using_a_context-conditio/)
-
-**UMBRAE: Unified Multimodal Brain Decoding**
-
-- Paper: <https://arxiv.org/abs/2404.07202v2>
-- Project: <https://weihaox.github.io/UMBRAE>
-- [Chinese](https://papernotes.org/ECCV2024/medical_imaging/umbrae_unified_multimodal_brain_decoding/)
-- [English](https://en.papernotes.org/ECCV2024/medical_imaging/umbrae_unified_multimodal_brain_decoding/)
-
-**RadEdit: Stress-Testing Biomedical Vision Models via Diffusion Image Editing**
-
-- Paper: <https://arxiv.org/abs/2312.12865v3>
-- [Chinese](https://papernotes.org/ECCV2024/medical_imaging/radedit_stress-testing_biomedical_vision_models_via_diffusion_image_editing/)
-- [English](https://en.papernotes.org/ECCV2024/medical_imaging/radedit_stress-testing_biomedical_vision_models_via_diffusion_image_editing/)
-
-**Adaptive Correspondence Scoring for Unsupervised Medical Image Registration**
-
-- Paper: <https://arxiv.org/abs/2312.00837>
-- [Chinese](https://papernotes.org/ECCV2024/medical_imaging/adaptive_correspondence_scoring_for_unsupervised_medical_ima/)
-- [English](https://en.papernotes.org/ECCV2024/medical_imaging/adaptive_correspondence_scoring_for_unsupervised_medical_ima/)
-
-**NePhi: Neural Deformation Fields for Approximately Diffeomorphic Medical Image Registration**
-
-- Paper: <https://arxiv.org/abs/2309.07322>
-- [Chinese](https://papernotes.org/ECCV2024/medical_imaging/textttnephi_neural_deformation_fields_for_approximately_diff/)
-- [English](https://en.papernotes.org/ECCV2024/medical_imaging/textttnephi_neural_deformation_fields_for_approximately_diff/)
-
-**Radiative Gaussian Splatting for Efficient X-Ray Novel View Synthesis**
-
-- [Chinese](https://papernotes.org/ECCV2024/medical_imaging/radiative_gaussian_splatting_for_efficient_x-ray_novel_view_synthesis/)
-- [English](https://en.papernotes.org/ECCV2024/medical_imaging/radiative_gaussian_splatting_for_efficient_x-ray_novel_view_synthesis/)
-
-**OphNet: A Large-Scale Video Benchmark for Ophthalmic Surgical Workflow Understanding**
-
-- [Chinese](https://papernotes.org/ECCV2024/medical_imaging/ophnet_a_large-scale_video_benchmark_for_ophthalmic_surgical_workflow_understand/)
-- [English](https://en.papernotes.org/ECCV2024/medical_imaging/ophnet_a_large-scale_video_benchmark_for_ophthalmic_surgical_workflow_understand/)
-
-**GTP-4o: Modality-Prompted Heterogeneous Graph Learning for Omni-Modal Biomedical Representation**
-
-- [Chinese](https://papernotes.org/ECCV2024/medical_imaging/gtp-4o_modality-prompted_heterogeneous_graph_learning_for_omni-modal_biomedical_/)
-- [English](https://en.papernotes.org/ECCV2024/medical_imaging/gtp-4o_modality-prompted_heterogeneous_graph_learning_for_omni-modal_biomedical_/)
-
-**Alternate Diverse Teaching for Semi-supervised Medical Image Segmentation**
-
-- [Chinese](https://papernotes.org/ECCV2024/medical_imaging/alternate_diverse_teaching_for_semi-supervised_medical_image_segmentation/)
-- [English](https://en.papernotes.org/ECCV2024/medical_imaging/alternate_diverse_teaching_for_semi-supervised_medical_image_segmentation/)
-
-**Energy-Induced Explicit Quantification for Multi-modality MRI Fusion**
-
-- [Chinese](https://papernotes.org/ECCV2024/medical_imaging/energy-induced_explicit_quantification_for_multi-modality_mri_fusion/)
-- [English](https://en.papernotes.org/ECCV2024/medical_imaging/energy-induced_explicit_quantification_for_multi-modality_mri_fusion/)
-
-**I-MedSAM: Implicit Medical Image Segmentation with Segment Anything**
-
-- [Chinese](https://papernotes.org/ECCV2024/medical_imaging/i-medsam_implicit_medical_image_segmentation_with_segment_anything/)
-- [English](https://en.papernotes.org/ECCV2024/medical_imaging/i-medsam_implicit_medical_image_segmentation_with_segment_anything/)
-
-**Pathology-Knowledge Enhanced Multi-instance Prompt Learning for Few-Shot Whole Slide Image Classification**
-
-- [Chinese](https://papernotes.org/ECCV2024/medical_imaging/pathology-knowledge_enhanced_multi-instance_prompt_learning_for_few-shot_whole_s/)
-- [English](https://en.papernotes.org/ECCV2024/medical_imaging/pathology-knowledge_enhanced_multi-instance_prompt_learning_for_few-shot_whole_s/)
-
-**Improving Medical Multi-modal Contrastive Learning with Expert Annotations**
-
-- [Chinese](https://papernotes.org/ECCV2024/medical_imaging/improving_medical_multi-modal_contrastive_learning_with_expert_annotations/)
-- [English](https://en.papernotes.org/ECCV2024/medical_imaging/improving_medical_multi-modal_contrastive_learning_with_expert_annotations/)
-
-**ChEX: Interactive Localization and Region Description in Chest X-Rays**
-
-- [Chinese](https://papernotes.org/ECCV2024/medical_imaging/chex_interactive_localization_and_region_description_in_chest_x-rays/)
-- [English](https://en.papernotes.org/ECCV2024/medical_imaging/chex_interactive_localization_and_region_description_in_chest_x-rays/)
-
-**Shape-Guided Configuration-Aware Learning for Endoscopic-Image-Based Pose Estimation of Flexible Robotic Instruments**
-
-- [Chinese](https://papernotes.org/ECCV2024/medical_imaging/shape-guided_configuration-aware_learning_for_endoscopic-image-based_pose_estima/)
-- [English](https://en.papernotes.org/ECCV2024/medical_imaging/shape-guided_configuration-aware_learning_for_endoscopic-image-based_pose_estima/)
-
-**CardiacNet: Learning to Reconstruct Abnormalities for Cardiac Disease Assessment from Echocardiogram Videos**
-
-- [Chinese](https://papernotes.org/ECCV2024/medical_imaging/cardiacnet_learning_to_reconstruct_abnormalities_for_cardiac_disease_assessment_/)
-- [English](https://en.papernotes.org/ECCV2024/medical_imaging/cardiacnet_learning_to_reconstruct_abnormalities_for_cardiac_disease_assessment_/)
-
-**Domesticating SAM for Breast Ultrasound Image Segmentation via Spatial-Frequency Fusion and Uncertainty Correction**
-
-- [Chinese](https://papernotes.org/ECCV2024/medical_imaging/domesticating_sam_for_breast_ultrasound_image_segmentation_via_spatial-frequency/)
-- [English](https://en.papernotes.org/ECCV2024/medical_imaging/domesticating_sam_for_breast_ultrasound_image_segmentation_via_spatial-frequency/)
-
-**A Cephalometric Landmark Regression Method Based on Dual-Encoder for High-Resolution X-Ray Image**
-
-- [Chinese](https://papernotes.org/ECCV2024/medical_imaging/a_cephalometric_landmark_regression_method_based_on_dual-encoder_for_high-resolu/)
-- [English](https://en.papernotes.org/ECCV2024/medical_imaging/a_cephalometric_landmark_regression_method_based_on_dual-encoder_for_high-resolu/)
-
-**DreamDiffusion: High-Quality EEG-to-Image Generation with Temporal Masked Signal Modeling and CLIP Alignment**
-
-- [Chinese](https://papernotes.org/ECCV2024/image_generation/dreamdiffusion_high-quality_eeg-to-image_generation_with_temporal_masked_signal_/)
-- [English](https://en.papernotes.org/ECCV2024/image_generation/dreamdiffusion_high-quality_eeg-to-image_generation_with_temporal_masked_signal_/)
-
-**Unsupervised Multi-modal Medical Image Registration via Invertible Translation**
-
-- [Chinese](https://papernotes.org/ECCV2024/medical_imaging/unsupervised_multi-modal_medical_image_registration_via_invertible_translation/)
-- [English](https://en.papernotes.org/ECCV2024/medical_imaging/unsupervised_multi-modal_medical_image_registration_via_invertible_translation/)
-
-**A Rotation-Invariant Texture ViT for Fine-Grained Recognition of Esophageal Cancer Endoscopic Ultrasound Images**
-
-- [Chinese](https://papernotes.org/ECCV2024/medical_imaging/a_rotation-invariant_texture_vit_for_fine-grained_recognition_of_esophageal_canc/)
-- [English](https://en.papernotes.org/ECCV2024/medical_imaging/a_rotation-invariant_texture_vit_for_fine-grained_recognition_of_esophageal_canc/)
-
-<p align="right"><a href="#top">⬆ Back to top</a></p>
-
----
-
-<a id="self_supervised"></a>
-
-## 🔄 Self-Supervised Learning · `self_supervised` · 22 papers
-
-**COHO: Context-Sensitive City-Scale Hierarchical Urban Layout Generation**
-
-- Paper: <https://arxiv.org/abs/2407.11294v1>
-- Code: <https://github.com/Arking1995/COHO>
-- [Chinese](https://papernotes.org/ECCV2024/self_supervised/coho_context-sensitive_city-scale_hierarchical_urban_layout_generation/)
-- [English](https://en.papernotes.org/ECCV2024/self_supervised/coho_context-sensitive_city-scale_hierarchical_urban_layout_generation/)
-
-**Exemplar-Free Continual Representation Learning via Learnable Drift Compensation**
-
-- Paper: <https://arxiv.org/abs/2407.08536v1>
-- [Chinese](https://papernotes.org/ECCV2024/self_supervised/exemplar-free_continual_representation_learning_via_learnable_drift_compensation/)
-- [English](https://en.papernotes.org/ECCV2024/self_supervised/exemplar-free_continual_representation_learning_via_learnable_drift_compensation/)
-
-**Rethinking Unsupervised Outlier Detection via Multiple Thresholding**
-
-- Paper: <https://arxiv.org/abs/2407.05382v2>
-- [Chinese](https://papernotes.org/ECCV2024/self_supervised/rethinking_unsupervised_outlier_detection_via_multiple_thresholding/)
-- [English](https://en.papernotes.org/ECCV2024/self_supervised/rethinking_unsupervised_outlier_detection_via_multiple_thresholding/)
-
-**Adaptive Multi-head Contrastive Learning**
-
-- Paper: <https://arxiv.org/abs/2310.05615>
-- [Chinese](https://papernotes.org/ECCV2024/self_supervised/adaptive_multihead_contrastive_learning/)
-- [English](https://en.papernotes.org/ECCV2024/self_supervised/adaptive_multihead_contrastive_learning/)
-
-**4D Contrastive Superflows are Dense 3D Representation Learners**
-
-- [Chinese](https://papernotes.org/ECCV2024/autonomous_driving/4d_contrastive_superflows_are_dense_3d_representation_learners/)
-- [English](https://en.papernotes.org/ECCV2024/autonomous_driving/4d_contrastive_superflows_are_dense_3d_representation_learners/)
-
-**Meta-prompting for Automating Zero-Shot Visual Recognition with LLMs**
-
-- [Chinese](https://papernotes.org/ECCV2024/multimodal_vlm/meta-prompting_for_automating_zero-shot_visual_recognition_with_llms/)
-- [English](https://en.papernotes.org/ECCV2024/multimodal_vlm/meta-prompting_for_automating_zero-shot_visual_recognition_with_llms/)
-
-**MarineInst: A Foundation Model for Marine Image Analysis with Instance Visual Description**
-
-- [Chinese](https://papernotes.org/ECCV2024/self_supervised/marineinst_a_foundation_model_for_marine_image_analysis_with_instance_visual_des/)
-- [English](https://en.papernotes.org/ECCV2024/self_supervised/marineinst_a_foundation_model_for_marine_image_analysis_with_instance_visual_des/)
-
-**PromptCCD: Learning Gaussian Mixture Prompt Pool for Continual Category Discovery**
-
-- [Chinese](https://papernotes.org/ECCV2024/self_supervised/promptccd_learning_gaussian_mixture_prompt_pool_for_continual_category_discovery/)
-- [English](https://en.papernotes.org/ECCV2024/self_supervised/promptccd_learning_gaussian_mixture_prompt_pool_for_continual_category_discovery/)
-
-**ViC-MAE: Self-supervised Representation Learning from Images and Video with Contrastive Masked Autoencoders**
-
-- [Chinese](https://papernotes.org/ECCV2024/self_supervised/vic-mae_self-supervised_representation_learning_from_images_and_video_with_contr/)
-- [English](https://en.papernotes.org/ECCV2024/self_supervised/vic-mae_self-supervised_representation_learning_from_images_and_video_with_contr/)
-
-**Revisiting Supervision for Continual Representation Learning**
-
-- [Chinese](https://papernotes.org/ECCV2024/self_supervised/revisiting_supervision_for_continual_representation_learning/)
-- [English](https://en.papernotes.org/ECCV2024/self_supervised/revisiting_supervision_for_continual_representation_learning/)
-
-**Self-supervised Video Copy Localization with Regional Token Representation**
-
-- [Chinese](https://papernotes.org/ECCV2024/self_supervised/self-supervised_video_copy_localization_with_regional_token_representation/)
-- [English](https://en.papernotes.org/ECCV2024/self_supervised/self-supervised_video_copy_localization_with_regional_token_representation/)
-
-**Towards Open-Ended Visual Recognition with Large Language Models**
-
-- [Chinese](https://papernotes.org/ECCV2024/information_retrieval/towards_open-ended_visual_recognition_with_large_language_models/)
-- [English](https://en.papernotes.org/ECCV2024/information_retrieval/towards_open-ended_visual_recognition_with_large_language_models/)
-
-**InfMAE: A Foundation Model in the Infrared Modality**
-
-- [Chinese](https://papernotes.org/ECCV2024/self_supervised/infmae_a_foundation_model_in_the_infrared_modality/)
-- [English](https://en.papernotes.org/ECCV2024/self_supervised/infmae_a_foundation_model_in_the_infrared_modality/)
-
-**CLAP: Isolating Content from Style Through Contrastive Learning with Augmented Prompts**
-
-- [Chinese](https://papernotes.org/ECCV2024/multimodal_vlm/clap_isolating_content_from_style_through_contrastive_learning_with_augmented_pr/)
-- [English](https://en.papernotes.org/ECCV2024/multimodal_vlm/clap_isolating_content_from_style_through_contrastive_learning_with_augmented_pr/)
-
-**Pose-Aware Self-supervised Learning with Viewpoint Trajectory Regularization**
-
-- [Chinese](https://papernotes.org/ECCV2024/human_understanding/pose-aware_self-supervised_learning_with_viewpoint_trajectory_regularization/)
-- [English](https://en.papernotes.org/ECCV2024/human_understanding/pose-aware_self-supervised_learning_with_viewpoint_trajectory_regularization/)
-
-**Efficient Image Pre-training with Siamese Cropped Masked Autoencoders**
-
-- [Chinese](https://papernotes.org/ECCV2024/self_supervised/efficient_image_pre-training_with_siamese_cropped_masked_autoencoders/)
-- [English](https://en.papernotes.org/ECCV2024/self_supervised/efficient_image_pre-training_with_siamese_cropped_masked_autoencoders/)
-
-**OmniSat: Self-supervised Modality Fusion for Earth Observation**
-
-- [Chinese](https://papernotes.org/ECCV2024/time_series/omnisat_self-supervised_modality_fusion_for_earth_observation/)
-- [English](https://en.papernotes.org/ECCV2024/time_series/omnisat_self-supervised_modality_fusion_for_earth_observation/)
-
-**STSP: Spatial-Temporal Subspace Projection for Video Class-Incremental Learning**
-
-- [Chinese](https://papernotes.org/ECCV2024/self_supervised/stsp_spatial-temporal_subspace_projection_for_video_class-incremental_learning/)
-- [English](https://en.papernotes.org/ECCV2024/self_supervised/stsp_spatial-temporal_subspace_projection_for_video_class-incremental_learning/)
-
-**Semantically Guided Representation Learning For Action Anticipation**
-
-- [Chinese](https://papernotes.org/ECCV2024/time_series/semantically_guided_representation_learning_for_action_anticipation/)
-- [English](https://en.papernotes.org/ECCV2024/time_series/semantically_guided_representation_learning_for_action_anticipation/)
-
-**VideoClusterNet: Self-supervised and Adaptive Face Clustering for Videos**
-
-- [Chinese](https://papernotes.org/ECCV2024/human_understanding/videoclusternet_self-supervised_and_adaptive_face_clustering_for_videos/)
-- [English](https://en.papernotes.org/ECCV2024/human_understanding/videoclusternet_self-supervised_and_adaptive_face_clustering_for_videos/)
-
-**Confidence Self-calibration for Multi-label Class-Incremental Learning**
-
-- [Chinese](https://papernotes.org/ECCV2024/graph_learning/confidence_self-calibration_for_multi-label_class-incremental_learning/)
-- [English](https://en.papernotes.org/ECCV2024/graph_learning/confidence_self-calibration_for_multi-label_class-incremental_learning/)
-
-**WeCromCL: Weakly Supervised Cross-Modality Contrastive Learning for Transcription-Only Supervised Text Spotting**
-
-- [Chinese](https://papernotes.org/ECCV2024/self_supervised/wecromcl_weakly_supervised_cross-modality_contrastive_learning_for_transcription/)
-- [English](https://en.papernotes.org/ECCV2024/self_supervised/wecromcl_weakly_supervised_cross-modality_contrastive_learning_for_transcription/)
+- [解读](https://papernotes.org/ECCV2024/image_restoration/pairwise_distance_distillation_for_unsupervised_real-world_image_super-resolutio/)
+- [note](https://en.papernotes.org/ECCV2024/image_restoration/pairwise_distance_distillation_for_unsupervised_real-world_image_super-resolutio/)
 
 <p align="right"><a href="#top">⬆ Back to top</a></p>
 
@@ -3279,382 +2899,1179 @@
 
 <a id="object_detection"></a>
 
-## 🎯 Object Detection · `object_detection` · 22 papers
+## 🎯 Object Detection · `object_detection` · 31 papers
+
+**Plain-Det: A Plain Multi-dataset Object Detector**
+
+- Paper: <https://arxiv.org/abs/2407.10083v1>
+- Code: <https://github.com/ChengShiest/Plain-Det>
+- [解读](https://papernotes.org/ECCV2024/object_detection/plain-det_a_plain_multi-dataset_object_detector/)
+- [note](https://en.papernotes.org/ECCV2024/object_detection/plain-det_a_plain_multi-dataset_object_detector/)
 
 **Responsible Visual Editing**
 
 - Paper: <https://arxiv.org/abs/2404.05580v1>
 - Code: <https://github.com/kodenii/Responsible-Visual-Editing>
-- [Chinese](https://papernotes.org/ECCV2024/object_detection/responsible_visual_editing/)
-- [English](https://en.papernotes.org/ECCV2024/object_detection/responsible_visual_editing/)
+- [解读](https://papernotes.org/ECCV2024/object_detection/responsible_visual_editing/)
+- [note](https://en.papernotes.org/ECCV2024/object_detection/responsible_visual_editing/)
 
 **YOLOv9: Learning What You Want to Learn Using Programmable Gradient Information**
 
 - Paper: <https://arxiv.org/abs/2402.13616v2>
 - Code: <https://github.com/WongKinYiu/yolov9>
-- [Chinese](https://papernotes.org/ECCV2024/object_detection/yolov9_learning_what_you_want_to_learn_using_programmable_gradient_information/)
-- [English](https://en.papernotes.org/ECCV2024/object_detection/yolov9_learning_what_you_want_to_learn_using_programmable_gradient_information/)
+- [解读](https://papernotes.org/ECCV2024/object_detection/yolov9_learning_what_you_want_to_learn_using_programmable_gradient_information/)
+- [note](https://en.papernotes.org/ECCV2024/object_detection/yolov9_learning_what_you_want_to_learn_using_programmable_gradient_information/)
 
 **Walker: Self-supervised Multiple Object Tracking by Walking on Temporal Appearance Graphs**
 
 - Paper: <https://arxiv.org/abs/2409.17221v1>
-- [Chinese](https://papernotes.org/ECCV2024/object_detection/walker_self-supervised_multiple_object_tracking_by_walking_on_temporal_appearanc/)
-- [English](https://en.papernotes.org/ECCV2024/object_detection/walker_self-supervised_multiple_object_tracking_by_walking_on_temporal_appearanc/)
+- [解读](https://papernotes.org/ECCV2024/object_detection/walker_self-supervised_multiple_object_tracking_by_walking_on_temporal_appearanc/)
+- [note](https://en.papernotes.org/ECCV2024/object_detection/walker_self-supervised_multiple_object_tracking_by_walking_on_temporal_appearanc/)
 
 **Can OOD Object Detectors Learn from Foundation Models?**
 
 - Paper: <https://arxiv.org/abs/2409.05162v1>
-- [Chinese](https://papernotes.org/ECCV2024/object_detection/can_ood_object_detectors_learn_from_foundation_models/)
-- [English](https://en.papernotes.org/ECCV2024/object_detection/can_ood_object_detectors_learn_from_foundation_models/)
-
-**AdaCLIP: Adapting CLIP with Hybrid Learnable Prompts for Zero-Shot Anomaly Detection**
-
-- Paper: <https://arxiv.org/abs/2407.15795>
-- [Chinese](https://papernotes.org/ECCV2024/llm_nlp/adaclip_adapting_clip_with_hybrid_learnable_prompts_for_zero/)
-- [English](https://en.papernotes.org/ECCV2024/llm_nlp/adaclip_adapting_clip_with_hybrid_learnable_prompts_for_zero/)
+- [解读](https://papernotes.org/ECCV2024/object_detection/can_ood_object_detectors_learn_from_foundation_models/)
+- [note](https://en.papernotes.org/ECCV2024/object_detection/can_ood_object_detectors_learn_from_foundation_models/)
 
 **Projecting Points to Axes: Oriented Object Detection via Point-Axis Representation**
 
 - Paper: <https://arxiv.org/abs/2407.08489v1>
-- [Chinese](https://papernotes.org/ECCV2024/object_detection/projecting_points_to_axes_oriented_object_detection_via_point-axis_representatio/)
-- [English](https://en.papernotes.org/ECCV2024/object_detection/projecting_points_to_axes_oriented_object_detection_via_point-axis_representatio/)
+- [解读](https://papernotes.org/ECCV2024/object_detection/projecting_points_to_axes_oriented_object_detection_via_point-axis_representatio/)
+- [note](https://en.papernotes.org/ECCV2024/object_detection/projecting_points_to_axes_oriented_object_detection_via_point-axis_representatio/)
 
 **Nonverbal Interaction Detection**
 
 - Paper: <https://arxiv.org/abs/2407.08133v2>
-- [Chinese](https://papernotes.org/ECCV2024/object_detection/nonverbal_interaction_detection/)
-- [English](https://en.papernotes.org/ECCV2024/object_detection/nonverbal_interaction_detection/)
-
-**Zero-Shot Object Counting with Good Exemplars (VA-Count)**
-
-- Paper: <https://arxiv.org/abs/2407.04948>
-- [Chinese](https://papernotes.org/ECCV2024/multimodal_vlm/zero-shot_object_counting_with_good_exemplars/)
-- [English](https://en.papernotes.org/ECCV2024/multimodal_vlm/zero-shot_object_counting_with_good_exemplars/)
+- [解读](https://papernotes.org/ECCV2024/object_detection/nonverbal_interaction_detection/)
+- [note](https://en.papernotes.org/ECCV2024/object_detection/nonverbal_interaction_detection/)
 
 **Portrait4D-V2: Pseudo Multi-view Data Creates Better 4D Head Synthesizer**
 
 - Paper: <https://arxiv.org/abs/2403.13570v2>
-- [Chinese](https://papernotes.org/ECCV2024/object_detection/portrait4d-v2_pseudo_multi-view_data_creates_better_4d_head_synthesizer/)
-- [English](https://en.papernotes.org/ECCV2024/object_detection/portrait4d-v2_pseudo_multi-view_data_creates_better_4d_head_synthesizer/)
+- [解读](https://papernotes.org/ECCV2024/object_detection/portrait4d-v2_pseudo_multi-view_data_creates_better_4d_head_synthesizer/)
+- [note](https://en.papernotes.org/ECCV2024/object_detection/portrait4d-v2_pseudo_multi-view_data_creates_better_4d_head_synthesizer/)
 
 **Adaptive Bounding Box Uncertainties via Two-Step Conformal Prediction**
 
 - Paper: <https://arxiv.org/abs/2403.07263>
-- [Chinese](https://papernotes.org/ECCV2024/object_detection/adaptive_bounding_box_uncertainties_via_twostep_conformal_pr/)
-- [English](https://en.papernotes.org/ECCV2024/object_detection/adaptive_bounding_box_uncertainties_via_twostep_conformal_pr/)
+- [解读](https://papernotes.org/ECCV2024/object_detection/adaptive_bounding_box_uncertainties_via_twostep_conformal_pr/)
+- [note](https://en.papernotes.org/ECCV2024/object_detection/adaptive_bounding_box_uncertainties_via_twostep_conformal_pr/)
 
 **BAM-DETR: Boundary-Aligned Moment Detection Transformer for Temporal Sentence Grounding in Videos**
 
-- [Chinese](https://papernotes.org/ECCV2024/object_detection/bam-detr_boundary-aligned_moment_detection_transformer_for_temporal_sentence_gro/)
-- [English](https://en.papernotes.org/ECCV2024/object_detection/bam-detr_boundary-aligned_moment_detection_transformer_for_temporal_sentence_gro/)
+- [解读](https://papernotes.org/ECCV2024/object_detection/bam-detr_boundary-aligned_moment_detection_transformer_for_temporal_sentence_gro/)
+- [note](https://en.papernotes.org/ECCV2024/object_detection/bam-detr_boundary-aligned_moment_detection_transformer_for_temporal_sentence_gro/)
 
 **Self-supervised Feature Adaptation for 3D Industrial Anomaly Detection**
 
-- [Chinese](https://papernotes.org/ECCV2024/object_detection/self-supervised_feature_adaptation_for_3d_industrial_anomaly_detection/)
-- [English](https://en.papernotes.org/ECCV2024/object_detection/self-supervised_feature_adaptation_for_3d_industrial_anomaly_detection/)
+- [解读](https://papernotes.org/ECCV2024/object_detection/self-supervised_feature_adaptation_for_3d_industrial_anomaly_detection/)
+- [note](https://en.papernotes.org/ECCV2024/object_detection/self-supervised_feature_adaptation_for_3d_industrial_anomaly_detection/)
 
-**Zero-Shot Object Counting with Good Exemplars**
+**Stepwise Multi-grained Boundary Detector for Point-Supervised Temporal Action Localization**
 
-- [Chinese](https://papernotes.org/ECCV2024/multimodal_vlm/zero-shot_object_counting_with_good_exemplars/)
-- [English](https://en.papernotes.org/ECCV2024/multimodal_vlm/zero-shot_object_counting_with_good_exemplars/)
+- [解读](https://papernotes.org/ECCV2024/object_detection/stepwise_multi-grained_boundary_detector_for_point-supervised_temporal_action_lo/)
+- [note](https://en.papernotes.org/ECCV2024/object_detection/stepwise_multi-grained_boundary_detector_for_point-supervised_temporal_action_lo/)
 
 **Adaptive Multi-task Learning for Few-Shot Object Detection**
 
-- [Chinese](https://papernotes.org/ECCV2024/object_detection/adaptive_multi-task_learning_for_few-shot_object_detection/)
-- [English](https://en.papernotes.org/ECCV2024/object_detection/adaptive_multi-task_learning_for_few-shot_object_detection/)
+- [解读](https://papernotes.org/ECCV2024/object_detection/adaptive_multi-task_learning_for_few-shot_object_detection/)
+- [note](https://en.papernotes.org/ECCV2024/object_detection/adaptive_multi-task_learning_for_few-shot_object_detection/)
+
+**Towards Natural Language-Guided Drones: GeoText-1652 Benchmark with Spatial Relation Matching**
+
+- [解读](https://papernotes.org/ECCV2024/object_detection/towards_natural_language-guided_drones_geotext-1652_benchmark_with_spatial_relat/)
+- [note](https://en.papernotes.org/ECCV2024/object_detection/towards_natural_language-guided_drones_geotext-1652_benchmark_with_spatial_relat/)
 
 **MutDet: Mutually Optimizing Pre-training for Remote Sensing Object Detection**
 
-- [Chinese](https://papernotes.org/ECCV2024/object_detection/mutdet_mutually_optimizing_pre-training_for_remote_sensing_object_detection/)
-- [English](https://en.papernotes.org/ECCV2024/object_detection/mutdet_mutually_optimizing_pre-training_for_remote_sensing_object_detection/)
+- [解读](https://papernotes.org/ECCV2024/object_detection/mutdet_mutually_optimizing_pre-training_for_remote_sensing_object_detection/)
+- [note](https://en.papernotes.org/ECCV2024/object_detection/mutdet_mutually_optimizing_pre-training_for_remote_sensing_object_detection/)
+
+**TAPTR: Tracking Any Point with Transformers as Detection**
+
+- [解读](https://papernotes.org/ECCV2024/object_detection/taptr_tracking_any_point_with_transformers_as_detection/)
+- [note](https://en.papernotes.org/ECCV2024/object_detection/taptr_tracking_any_point_with_transformers_as_detection/)
 
 **Bridge Past and Future: Overcoming Information Asymmetry in Incremental Object Detection**
 
-- [Chinese](https://papernotes.org/ECCV2024/object_detection/bridge_past_and_future_overcoming_information_asymmetry_in_incremental_object_de/)
-- [English](https://en.papernotes.org/ECCV2024/object_detection/bridge_past_and_future_overcoming_information_asymmetry_in_incremental_object_de/)
+- [解读](https://papernotes.org/ECCV2024/object_detection/bridge_past_and_future_overcoming_information_asymmetry_in_incremental_object_de/)
+- [note](https://en.papernotes.org/ECCV2024/object_detection/bridge_past_and_future_overcoming_information_asymmetry_in_incremental_object_de/)
 
-**On Calibration of Object Detectors: Pitfalls, Evaluation and Baselines**
+**Visible and Clear: Finding Tiny Objects in Difference Map**
 
-- [Chinese](https://papernotes.org/ECCV2024/object_detection/on_calibration_of_object_detectors_pitfalls_evaluation_and_baselines/)
-- [English](https://en.papernotes.org/ECCV2024/object_detection/on_calibration_of_object_detectors_pitfalls_evaluation_and_baselines/)
+- [解读](https://papernotes.org/ECCV2024/object_detection/visible_and_clear_finding_tiny_objects_in_difference_map/)
+- [note](https://en.papernotes.org/ECCV2024/object_detection/visible_and_clear_finding_tiny_objects_in_difference_map/)
 
-**LaMI-DETR: Open-Vocabulary Detection with Language Model Instruction**
+**GRA: Detecting Oriented Objects Through Group-Wise Rotating and Attention**
 
-- [Chinese](https://papernotes.org/ECCV2024/object_detection/lami-detr_open-vocabulary_detection_with_language_model_instruction/)
-- [English](https://en.papernotes.org/ECCV2024/object_detection/lami-detr_open-vocabulary_detection_with_language_model_instruction/)
+- [解读](https://papernotes.org/ECCV2024/object_detection/gra_detecting_oriented_objects_through_group-wise_rotating_and_attention/)
+- [note](https://en.papernotes.org/ECCV2024/object_detection/gra_detecting_oriented_objects_through_group-wise_rotating_and_attention/)
 
-**Weak-to-Strong Compositional Learning from Generative Models for Language-Based Object Detection**
+**SHINE: Saliency-Aware Hierarchical Negative Ranking for Compositional Temporal Grounding**
 
-- [Chinese](https://papernotes.org/ECCV2024/object_detection/weak-to-strong_compositional_learning_from_generative_models_for_language-based_/)
-- [English](https://en.papernotes.org/ECCV2024/object_detection/weak-to-strong_compositional_learning_from_generative_models_for_language-based_/)
-
-**Shifted Autoencoders for Point Annotation Restoration in Object Counting**
-
-- [Chinese](https://papernotes.org/ECCV2024/object_detection/shifted_autoencoders_for_point_annotation_restoration_in_object_counting/)
-- [English](https://en.papernotes.org/ECCV2024/object_detection/shifted_autoencoders_for_point_annotation_restoration_in_object_counting/)
-
-**DSPDet3D: 3D Small Object Detection with Dynamic Spatial Pruning**
-
-- [Chinese](https://papernotes.org/ECCV2024/object_detection/dspdet3d_3d_small_object_detection_with_dynamic_spatial_pruning/)
-- [English](https://en.papernotes.org/ECCV2024/object_detection/dspdet3d_3d_small_object_detection_with_dynamic_spatial_pruning/)
-
-**Rectify the Regression Bias in Long-Tailed Object Detection**
-
-- [Chinese](https://papernotes.org/ECCV2024/object_detection/rectify_the_regression_bias_in_long-tailed_object_detection/)
-- [English](https://en.papernotes.org/ECCV2024/object_detection/rectify_the_regression_bias_in_long-tailed_object_detection/)
-
-<p align="right"><a href="#top">⬆ Back to top</a></p>
-
----
-
-<a id="llm_nlp"></a>
-
-## 💬 LLM (Other) · `llm_nlp` · 15 papers
-
-**Cultural Value Differences of LLMs: Prompt, Language, and Model Size**
-
-- Paper: <https://arxiv.org/abs/2407.16891>
-- [Chinese](https://papernotes.org/ECCV2024/llm_nlp/cultural_value_differences_llms/)
-- [English](https://en.papernotes.org/ECCV2024/llm_nlp/cultural_value_differences_llms/)
-
-**FreestyleRet: Retrieving Images from Style-Diversified Queries**
-
-- Paper: <https://arxiv.org/abs/2312.02428v2>
-- [Chinese](https://papernotes.org/ECCV2024/llm_nlp/freestyleret_retrieving_images_from_style-diversified_queries/)
-- [English](https://en.papernotes.org/ECCV2024/llm_nlp/freestyleret_retrieving_images_from_style-diversified_queries/)
-
-**PromptIQA: Boosting the Performance and Generalization for No-Reference Image Quality Assessment via Prompts**
-
-- [Chinese](https://papernotes.org/ECCV2024/llm_nlp/promptiqa_boosting_the_performance_and_generalization_for_no-reference_image_qua/)
-- [English](https://en.papernotes.org/ECCV2024/llm_nlp/promptiqa_boosting_the_performance_and_generalization_for_no-reference_image_qua/)
-
-**Soft Prompt Generation for Domain Generalization**
-
-- [Chinese](https://papernotes.org/ECCV2024/image_generation/soft_prompt_generation_for_domain_generalization/)
-- [English](https://en.papernotes.org/ECCV2024/image_generation/soft_prompt_generation_for_domain_generalization/)
-
-**VisFocus: Prompt-Guided Vision Encoders for OCR-Free Dense Document Understanding**
-
-- [Chinese](https://papernotes.org/ECCV2024/llm_evaluation/visfocus_prompt-guided_vision_encoders_for_ocr-free_dense_document_understanding/)
-- [English](https://en.papernotes.org/ECCV2024/llm_evaluation/visfocus_prompt-guided_vision_encoders_for_ocr-free_dense_document_understanding/)
-
-**HybridBooth: Hybrid Prompt Inversion for Efficient Subject-Driven Generation**
-
-- [Chinese](https://papernotes.org/ECCV2024/image_generation/hybridbooth_hybrid_prompt_inversion_for_efficient_subject-driven_generation/)
-- [English](https://en.papernotes.org/ECCV2024/image_generation/hybridbooth_hybrid_prompt_inversion_for_efficient_subject-driven_generation/)
-
-**Grounding Language Models for Visual Entity Recognition**
-
-- [Chinese](https://papernotes.org/ECCV2024/multimodal_vlm/grounding_language_models_for_visual_entity_recognition/)
-- [English](https://en.papernotes.org/ECCV2024/multimodal_vlm/grounding_language_models_for_visual_entity_recognition/)
-
-**ControlLLM: Augment Language Models with Tools by Searching on Graphs**
-
-- [Chinese](https://papernotes.org/ECCV2024/audio_speech/controlllm_augment_language_models_with_tools_by_searching_on_graphs/)
-- [English](https://en.papernotes.org/ECCV2024/audio_speech/controlllm_augment_language_models_with_tools_by_searching_on_graphs/)
-
-**APL: Anchor-Based Prompt Learning for One-Stage Weakly Supervised Referring Expression Comprehension**
-
-- [Chinese](https://papernotes.org/ECCV2024/llm_nlp/apl_anchor-based_prompt_learning_for_one-stage_weakly_supervised_referring_expre/)
-- [English](https://en.papernotes.org/ECCV2024/llm_nlp/apl_anchor-based_prompt_learning_for_one-stage_weakly_supervised_referring_expre/)
-
-**Prompting Language-Informed Distribution for Compositional Zero-Shot Learning**
-
-- [Chinese](https://papernotes.org/ECCV2024/llm_pretraining/prompting_language-informed_distribution_for_compositional_zero-shot_learning/)
-- [English](https://en.papernotes.org/ECCV2024/llm_pretraining/prompting_language-informed_distribution_for_compositional_zero-shot_learning/)
-
-**Propose, Assess, Search: Harnessing LLMs for Goal-Oriented Planning in Instructional Videos**
-
-- [Chinese](https://papernotes.org/ECCV2024/llm_nlp/propose_assess_search_harnessing_llms_for_goal-oriented_planning_in_instructiona/)
-- [English](https://en.papernotes.org/ECCV2024/llm_nlp/propose_assess_search_harnessing_llms_for_goal-oriented_planning_in_instructiona/)
+- [解读](https://papernotes.org/ECCV2024/object_detection/shine_saliency-aware_hierarchical_negative_ranking_for_compositional_temporal_gr/)
+- [note](https://en.papernotes.org/ECCV2024/object_detection/shine_saliency-aware_hierarchical_negative_ranking_for_compositional_temporal_gr/)
 
 **OpenKD: Opening Prompt Diversity for Zero- and Few-Shot Keypoint Detection**
 
-- [Chinese](https://papernotes.org/ECCV2024/object_detection/openkd_opening_prompt_diversity_for_zero-_and_few-shot_keypoint_detection/)
-- [English](https://en.papernotes.org/ECCV2024/object_detection/openkd_opening_prompt_diversity_for_zero-_and_few-shot_keypoint_detection/)
+- [解读](https://papernotes.org/ECCV2024/object_detection/openkd_opening_prompt_diversity_for_zero-_and_few-shot_keypoint_detection/)
+- [note](https://en.papernotes.org/ECCV2024/object_detection/openkd_opening_prompt_diversity_for_zero-_and_few-shot_keypoint_detection/)
 
-**The Fabrication of Reality and Fantasy: Scene Generation with LLM-Assisted Prompt Interpretation**
+**On Calibration of Object Detectors: Pitfalls, Evaluation and Baselines**
 
-- [Chinese](https://papernotes.org/ECCV2024/image_generation/the_fabrication_of_reality_and_fantasy_scene_generation_with_llm-assisted_prompt/)
-- [English](https://en.papernotes.org/ECCV2024/image_generation/the_fabrication_of_reality_and_fantasy_scene_generation_with_llm-assisted_prompt/)
+- [解读](https://papernotes.org/ECCV2024/object_detection/on_calibration_of_object_detectors_pitfalls_evaluation_and_baselines/)
+- [note](https://en.papernotes.org/ECCV2024/object_detection/on_calibration_of_object_detectors_pitfalls_evaluation_and_baselines/)
 
-**Stripe Observation Guided Inference Cost-Free Attention Mechanism**
+**LaMI-DETR: Open-Vocabulary Detection with Language Model Instruction**
 
-- [Chinese](https://papernotes.org/ECCV2024/llm_nlp/stripe_observation_guided_inference_cost-free_attention_mechanism/)
-- [English](https://en.papernotes.org/ECCV2024/llm_nlp/stripe_observation_guided_inference_cost-free_attention_mechanism/)
+- [解读](https://papernotes.org/ECCV2024/object_detection/lami-detr_open-vocabulary_detection_with_language_model_instruction/)
+- [note](https://en.papernotes.org/ECCV2024/object_detection/lami-detr_open-vocabulary_detection_with_language_model_instruction/)
 
-**Reprojection Errors as Prompts for Efficient Scene Coordinate Regression**
+**ReGround: Improving Textual and Spatial Grounding at No Cost**
 
-- [Chinese](https://papernotes.org/ECCV2024/llm_nlp/reprojection_errors_as_prompts_for_efficient_scene_coordinate_regression/)
-- [English](https://en.papernotes.org/ECCV2024/llm_nlp/reprojection_errors_as_prompts_for_efficient_scene_coordinate_regression/)
+- [解读](https://papernotes.org/ECCV2024/object_detection/reground_improving_textual_and_spatial_grounding_at_no_cost/)
+- [note](https://en.papernotes.org/ECCV2024/object_detection/reground_improving_textual_and_spatial_grounding_at_no_cost/)
+
+**Weak-to-Strong Compositional Learning from Generative Models for Language-Based Object Detection**
+
+- [解读](https://papernotes.org/ECCV2024/object_detection/weak-to-strong_compositional_learning_from_generative_models_for_language-based_/)
+- [note](https://en.papernotes.org/ECCV2024/object_detection/weak-to-strong_compositional_learning_from_generative_models_for_language-based_/)
+
+**AugDETR: Improving Multi-scale Learning for Detection Transformer**
+
+- [解读](https://papernotes.org/ECCV2024/object_detection/augdetr_improving_multi-scale_learning_for_detection_transformer/)
+- [note](https://en.papernotes.org/ECCV2024/object_detection/augdetr_improving_multi-scale_learning_for_detection_transformer/)
+
+**Shifted Autoencoders for Point Annotation Restoration in Object Counting**
+
+- [解读](https://papernotes.org/ECCV2024/object_detection/shifted_autoencoders_for_point_annotation_restoration_in_object_counting/)
+- [note](https://en.papernotes.org/ECCV2024/object_detection/shifted_autoencoders_for_point_annotation_restoration_in_object_counting/)
+
+**DAMSDet: Dynamic Adaptive Multispectral Detection Transformer with Competitive Query Selection and Adaptive Feature Fusion**
+
+- [解读](https://papernotes.org/ECCV2024/object_detection/damsdet_dynamic_adaptive_multispectral_detection_transformer_with_competitive_qu/)
+- [note](https://en.papernotes.org/ECCV2024/object_detection/damsdet_dynamic_adaptive_multispectral_detection_transformer_with_competitive_qu/)
+
+**Tensorial Template Matching for Fast Cross-Correlation with Rotations and Its Application for Tomography**
+
+- [解读](https://papernotes.org/ECCV2024/object_detection/tensorial_template_matching_for_fast_cross-correlation_with_rotations_and_its_ap/)
+- [note](https://en.papernotes.org/ECCV2024/object_detection/tensorial_template_matching_for_fast_cross-correlation_with_rotations_and_its_ap/)
+
+**DSPDet3D: 3D Small Object Detection with Dynamic Spatial Pruning**
+
+- [解读](https://papernotes.org/ECCV2024/object_detection/dspdet3d_3d_small_object_detection_with_dynamic_spatial_pruning/)
+- [note](https://en.papernotes.org/ECCV2024/object_detection/dspdet3d_3d_small_object_detection_with_dynamic_spatial_pruning/)
+
+**Rectify the Regression Bias in Long-Tailed Object Detection**
+
+- [解读](https://papernotes.org/ECCV2024/object_detection/rectify_the_regression_bias_in_long-tailed_object_detection/)
+- [note](https://en.papernotes.org/ECCV2024/object_detection/rectify_the_regression_bias_in_long-tailed_object_detection/)
 
 <p align="right"><a href="#top">⬆ Back to top</a></p>
 
 ---
 
-<a id="ai_safety"></a>
+<a id="medical_imaging"></a>
 
-## 🛡️ AI Safety · `ai_safety` · 15 papers
+## 🏥 Medical Imaging · `medical_imaging` · 28 papers
+
+**Topology-Preserving Downsampling of Binary Images**
+
+- Paper: <https://arxiv.org/abs/2407.17786v1>
+- [解读](https://papernotes.org/ECCV2024/medical_imaging/topology-preserving_downsampling_of_binary_images/)
+- [note](https://en.papernotes.org/ECCV2024/medical_imaging/topology-preserving_downsampling_of_binary_images/)
+
+**Co-synthesis of Histopathology Nuclei Image-Label Pairs Using a Context-Conditioned Joint Diffusion Model**
+
+- Paper: <https://arxiv.org/abs/2407.14434v2>
+- [解读](https://papernotes.org/ECCV2024/medical_imaging/co-synthesis_of_histopathology_nuclei_image-label_pairs_using_a_context-conditio/)
+- [note](https://en.papernotes.org/ECCV2024/medical_imaging/co-synthesis_of_histopathology_nuclei_image-label_pairs_using_a_context-conditio/)
+
+**UMBRAE: Unified Multimodal Brain Decoding**
+
+- Paper: <https://arxiv.org/abs/2404.07202v2>
+- Project: <https://weihaox.github.io/UMBRAE>
+- [解读](https://papernotes.org/ECCV2024/medical_imaging/umbrae_unified_multimodal_brain_decoding/)
+- [note](https://en.papernotes.org/ECCV2024/medical_imaging/umbrae_unified_multimodal_brain_decoding/)
+
+**RadEdit: Stress-Testing Biomedical Vision Models via Diffusion Image Editing**
+
+- Paper: <https://arxiv.org/abs/2312.12865v3>
+- [解读](https://papernotes.org/ECCV2024/medical_imaging/radedit_stress-testing_biomedical_vision_models_via_diffusion_image_editing/)
+- [note](https://en.papernotes.org/ECCV2024/medical_imaging/radedit_stress-testing_biomedical_vision_models_via_diffusion_image_editing/)
+
+**Adaptive Correspondence Scoring for Unsupervised Medical Image Registration**
+
+- Paper: <https://arxiv.org/abs/2312.00837>
+- [解读](https://papernotes.org/ECCV2024/medical_imaging/adaptive_correspondence_scoring_for_unsupervised_medical_ima/)
+- [note](https://en.papernotes.org/ECCV2024/medical_imaging/adaptive_correspondence_scoring_for_unsupervised_medical_ima/)
+
+**NePhi: Neural Deformation Fields for Approximately Diffeomorphic Medical Image Registration**
+
+- Paper: <https://arxiv.org/abs/2309.07322>
+- [解读](https://papernotes.org/ECCV2024/medical_imaging/textttnephi_neural_deformation_fields_for_approximately_diff/)
+- [note](https://en.papernotes.org/ECCV2024/medical_imaging/textttnephi_neural_deformation_fields_for_approximately_diff/)
+
+**Radiative Gaussian Splatting for Efficient X-Ray Novel View Synthesis**
+
+- [解读](https://papernotes.org/ECCV2024/medical_imaging/radiative_gaussian_splatting_for_efficient_x-ray_novel_view_synthesis/)
+- [note](https://en.papernotes.org/ECCV2024/medical_imaging/radiative_gaussian_splatting_for_efficient_x-ray_novel_view_synthesis/)
+
+**OphNet: A Large-Scale Video Benchmark for Ophthalmic Surgical Workflow Understanding**
+
+- [解读](https://papernotes.org/ECCV2024/medical_imaging/ophnet_a_large-scale_video_benchmark_for_ophthalmic_surgical_workflow_understand/)
+- [note](https://en.papernotes.org/ECCV2024/medical_imaging/ophnet_a_large-scale_video_benchmark_for_ophthalmic_surgical_workflow_understand/)
+
+**GTP-4o: Modality-Prompted Heterogeneous Graph Learning for Omni-Modal Biomedical Representation**
+
+- [解读](https://papernotes.org/ECCV2024/medical_imaging/gtp-4o_modality-prompted_heterogeneous_graph_learning_for_omni-modal_biomedical_/)
+- [note](https://en.papernotes.org/ECCV2024/medical_imaging/gtp-4o_modality-prompted_heterogeneous_graph_learning_for_omni-modal_biomedical_/)
+
+**Alternate Diverse Teaching for Semi-supervised Medical Image Segmentation**
+
+- [解读](https://papernotes.org/ECCV2024/medical_imaging/alternate_diverse_teaching_for_semi-supervised_medical_image_segmentation/)
+- [note](https://en.papernotes.org/ECCV2024/medical_imaging/alternate_diverse_teaching_for_semi-supervised_medical_image_segmentation/)
+
+**Energy-Induced Explicit Quantification for Multi-modality MRI Fusion**
+
+- [解读](https://papernotes.org/ECCV2024/medical_imaging/energy-induced_explicit_quantification_for_multi-modality_mri_fusion/)
+- [note](https://en.papernotes.org/ECCV2024/medical_imaging/energy-induced_explicit_quantification_for_multi-modality_mri_fusion/)
+
+**I-MedSAM: Implicit Medical Image Segmentation with Segment Anything**
+
+- [解读](https://papernotes.org/ECCV2024/medical_imaging/i-medsam_implicit_medical_image_segmentation_with_segment_anything/)
+- [note](https://en.papernotes.org/ECCV2024/medical_imaging/i-medsam_implicit_medical_image_segmentation_with_segment_anything/)
+
+**Pathology-Knowledge Enhanced Multi-instance Prompt Learning for Few-Shot Whole Slide Image Classification**
+
+- [解读](https://papernotes.org/ECCV2024/medical_imaging/pathology-knowledge_enhanced_multi-instance_prompt_learning_for_few-shot_whole_s/)
+- [note](https://en.papernotes.org/ECCV2024/medical_imaging/pathology-knowledge_enhanced_multi-instance_prompt_learning_for_few-shot_whole_s/)
+
+**Brain-ID: Learning Contrast-Agnostic Anatomical Representations for Brain Imaging**
+
+- [解读](https://papernotes.org/ECCV2024/medical_imaging/brain-id_learning_contrast-agnostic_anatomical_representations_for_brain_imaging/)
+- [note](https://en.papernotes.org/ECCV2024/medical_imaging/brain-id_learning_contrast-agnostic_anatomical_representations_for_brain_imaging/)
+
+**Architecture-Agnostic Untrained Network Priors for Image Reconstruction with Frequency Regularization**
+
+- [解读](https://papernotes.org/ECCV2024/medical_imaging/architecture-agnostic_untrained_network_priors_for_image_reconstruction_with_fre/)
+- [note](https://en.papernotes.org/ECCV2024/medical_imaging/architecture-agnostic_untrained_network_priors_for_image_reconstruction_with_fre/)
+
+**TIP: Tabular-Image Pre-training for Multimodal Classification with Incomplete Data**
+
+- [解读](https://papernotes.org/ECCV2024/medical_imaging/tip_tabular-image_pre-training_for_multimodal_classification_with_incomplete_dat/)
+- [note](https://en.papernotes.org/ECCV2024/medical_imaging/tip_tabular-image_pre-training_for_multimodal_classification_with_incomplete_dat/)
+
+**Improving Medical Multi-modal Contrastive Learning with Expert Annotations**
+
+- [解读](https://papernotes.org/ECCV2024/medical_imaging/improving_medical_multi-modal_contrastive_learning_with_expert_annotations/)
+- [note](https://en.papernotes.org/ECCV2024/medical_imaging/improving_medical_multi-modal_contrastive_learning_with_expert_annotations/)
+
+**ChEX: Interactive Localization and Region Description in Chest X-Rays**
+
+- [解读](https://papernotes.org/ECCV2024/medical_imaging/chex_interactive_localization_and_region_description_in_chest_x-rays/)
+- [note](https://en.papernotes.org/ECCV2024/medical_imaging/chex_interactive_localization_and_region_description_in_chest_x-rays/)
+
+**Shape-Guided Configuration-Aware Learning for Endoscopic-Image-Based Pose Estimation of Flexible Robotic Instruments**
+
+- [解读](https://papernotes.org/ECCV2024/medical_imaging/shape-guided_configuration-aware_learning_for_endoscopic-image-based_pose_estima/)
+- [note](https://en.papernotes.org/ECCV2024/medical_imaging/shape-guided_configuration-aware_learning_for_endoscopic-image-based_pose_estima/)
+
+**Chameleon: A Data-Efficient Generalist for Dense Visual Prediction in the Wild**
+
+- [解读](https://papernotes.org/ECCV2024/medical_imaging/chameleon_a_data-efficient_generalist_for_dense_visual_prediction_in_the_wild/)
+- [note](https://en.papernotes.org/ECCV2024/medical_imaging/chameleon_a_data-efficient_generalist_for_dense_visual_prediction_in_the_wild/)
+
+**CardiacNet: Learning to Reconstruct Abnormalities for Cardiac Disease Assessment from Echocardiogram Videos**
+
+- [解读](https://papernotes.org/ECCV2024/medical_imaging/cardiacnet_learning_to_reconstruct_abnormalities_for_cardiac_disease_assessment_/)
+- [note](https://en.papernotes.org/ECCV2024/medical_imaging/cardiacnet_learning_to_reconstruct_abnormalities_for_cardiac_disease_assessment_/)
+
+**Domesticating SAM for Breast Ultrasound Image Segmentation via Spatial-Frequency Fusion and Uncertainty Correction**
+
+- [解读](https://papernotes.org/ECCV2024/medical_imaging/domesticating_sam_for_breast_ultrasound_image_segmentation_via_spatial-frequency/)
+- [note](https://en.papernotes.org/ECCV2024/medical_imaging/domesticating_sam_for_breast_ultrasound_image_segmentation_via_spatial-frequency/)
+
+**Is User Feedback Always Informative? Retrieval Latent Defending for Semi-supervised Domain Adaptation Without Source Data**
+
+- [解读](https://papernotes.org/ECCV2024/medical_imaging/is_user_feedback_always_informative_retrieval_latent_defending_for_semi-supervis/)
+- [note](https://en.papernotes.org/ECCV2024/medical_imaging/is_user_feedback_always_informative_retrieval_latent_defending_for_semi-supervis/)
+
+**Brain Netflix: Scaling Data to Reconstruct Videos from Brain Signals**
+
+- [解读](https://papernotes.org/ECCV2024/medical_imaging/brain_netflix_scaling_data_to_reconstruct_videos_from_brain_signals/)
+- [note](https://en.papernotes.org/ECCV2024/medical_imaging/brain_netflix_scaling_data_to_reconstruct_videos_from_brain_signals/)
+
+**Unleashing the Power of Prompt-Driven Nucleus Instance Segmentation**
+
+- [解读](https://papernotes.org/ECCV2024/medical_imaging/unleashing_the_power_of_prompt-driven_nucleus_instance_segmentation/)
+- [note](https://en.papernotes.org/ECCV2024/medical_imaging/unleashing_the_power_of_prompt-driven_nucleus_instance_segmentation/)
+
+**A Cephalometric Landmark Regression Method Based on Dual-Encoder for High-Resolution X-Ray Image**
+
+- [解读](https://papernotes.org/ECCV2024/medical_imaging/a_cephalometric_landmark_regression_method_based_on_dual-encoder_for_high-resolu/)
+- [note](https://en.papernotes.org/ECCV2024/medical_imaging/a_cephalometric_landmark_regression_method_based_on_dual-encoder_for_high-resolu/)
+
+**Unsupervised Multi-modal Medical Image Registration via Invertible Translation**
+
+- [解读](https://papernotes.org/ECCV2024/medical_imaging/unsupervised_multi-modal_medical_image_registration_via_invertible_translation/)
+- [note](https://en.papernotes.org/ECCV2024/medical_imaging/unsupervised_multi-modal_medical_image_registration_via_invertible_translation/)
+
+**A Rotation-Invariant Texture ViT for Fine-Grained Recognition of Esophageal Cancer Endoscopic Ultrasound Images**
+
+- [解读](https://papernotes.org/ECCV2024/medical_imaging/a_rotation-invariant_texture_vit_for_fine-grained_recognition_of_esophageal_canc/)
+- [note](https://en.papernotes.org/ECCV2024/medical_imaging/a_rotation-invariant_texture_vit_for_fine-grained_recognition_of_esophageal_canc/)
+
+<p align="right"><a href="#top">⬆ Back to top</a></p>
+
+---
+
+<a id="3d_generation"></a>
+
+## 🪄 3D Generation & Editing · `3d_generation` · 26 papers
+
+**DreamDissector: Learning Disentangled Text-to-3D Generation from 2D Diffusion Priors**
+
+- Paper: <https://arxiv.org/abs/2407.16260v1>
+- [解读](https://papernotes.org/ECCV2024/3d_generation/dreamdissector_learning_disentangled_text-to-3d_generation_from_2d_diffusion_pri/)
+- [note](https://en.papernotes.org/ECCV2024/3d_generation/dreamdissector_learning_disentangled_text-to-3d_generation_from_2d_diffusion_pri/)
+
+**DreamScene360: Unconstrained Text-to-3D Scene Generation with Panoramic Gaussian Splatting**
+
+- Paper: <https://arxiv.org/abs/2404.06903>
+- [解读](https://papernotes.org/ECCV2024/3d_generation/dreamscene360_unconstrained_text-to-3d_scene_generation_with_panoramic_gaussian_/)
+- [note](https://en.papernotes.org/ECCV2024/3d_generation/dreamscene360_unconstrained_text-to-3d_scene_generation_with_panoramic_gaussian_/)
+
+**External Knowledge Enhanced 3D Scene Generation from Sketch**
+
+- Paper: <https://arxiv.org/abs/2403.14121>
+- [解读](https://papernotes.org/ECCV2024/3d_generation/external_knowledge_enhanced_3d_scene_generation_from_sketch/)
+- [note](https://en.papernotes.org/ECCV2024/3d_generation/external_knowledge_enhanced_3d_scene_generation_from_sketch/)
+
+**ComboVerse: Compositional 3D Assets Creation Using Spatially-Aware Diffusion Guidance**
+
+- Paper: <https://arxiv.org/abs/2403.12409v1>
+- [解读](https://papernotes.org/ECCV2024/3d_generation/comboverse_compositional_3d_assets_creation_using_spatially-aware_diffusion_guid/)
+- [note](https://en.papernotes.org/ECCV2024/3d_generation/comboverse_compositional_3d_assets_creation_using_spatially-aware_diffusion_guid/)
+
+**GaussCtrl: Multi-view Consistent Text-Driven 3D Gaussian Splatting Editing**
+
+- Paper: <https://arxiv.org/abs/2403.08733v4>
+- [解读](https://papernotes.org/ECCV2024/3d_generation/gaussctrl_multi-view_consistent_text-driven_3d_gaussian_splatting_editing/)
+- [note](https://en.papernotes.org/ECCV2024/3d_generation/gaussctrl_multi-view_consistent_text-driven_3d_gaussian_splatting_editing/)
+
+**MVDD: Multi-view Depth Diffusion Models**
+
+- Paper: <https://arxiv.org/abs/2312.04875v3>
+- [解读](https://papernotes.org/ECCV2024/3d_generation/mvdd_multi-view_depth_diffusion_models/)
+- [note](https://en.papernotes.org/ECCV2024/3d_generation/mvdd_multi-view_depth_diffusion_models/)
+
+**LN3Diff: Scalable Latent Neural Fields Diffusion for Speedy 3D Generation**
+
+- [解读](https://papernotes.org/ECCV2024/3d_generation/ln3diff_scalable_latent_neural_fields_diffusion_for_speedy_3d_generation/)
+- [note](https://en.papernotes.org/ECCV2024/3d_generation/ln3diff_scalable_latent_neural_fields_diffusion_for_speedy_3d_generation/)
+
+**LGM: Large Multi-view Gaussian Model for High-Resolution 3D Content Creation**
+
+- [解读](https://papernotes.org/ECCV2024/3d_generation/lgm_large_multi-view_gaussian_model_for_high-resolution_3d_content_creation/)
+- [note](https://en.papernotes.org/ECCV2024/3d_generation/lgm_large_multi-view_gaussian_model_for_high-resolution_3d_content_creation/)
+
+**UniDream: Unifying Diffusion Priors for Relightable Text-to-3D Generation**
+
+- [解读](https://papernotes.org/ECCV2024/3d_generation/unidream_unifying_diffusion_priors_for_relightable_text-to-3d_generation/)
+- [note](https://en.papernotes.org/ECCV2024/3d_generation/unidream_unifying_diffusion_priors_for_relightable_text-to-3d_generation/)
+
+**GVGEN: Text-to-3D Generation with Volumetric Representation**
+
+- [解读](https://papernotes.org/ECCV2024/3d_generation/gvgen_text-to-3d_generation_with_volumetric_representation/)
+- [note](https://en.papernotes.org/ECCV2024/3d_generation/gvgen_text-to-3d_generation_with_volumetric_representation/)
+
+**AEDNet: Adaptive Embedding and Multiview-Aware Disentanglement for Point Cloud Completion**
+
+- [解读](https://papernotes.org/ECCV2024/3d_generation/aednet_adaptive_embedding_and_multiview-aware_disentanglement_for_point_cloud_co/)
+- [note](https://en.papernotes.org/ECCV2024/3d_generation/aednet_adaptive_embedding_and_multiview-aware_disentanglement_for_point_cloud_co/)
+
+**SC4D: Sparse-Controlled Video-to-4D Generation and Motion Transfer**
+
+- [解读](https://papernotes.org/ECCV2024/3d_generation/sc4d_sparse-controlled_video-to-4d_generation_and_motion_transfer/)
+- [note](https://en.papernotes.org/ECCV2024/3d_generation/sc4d_sparse-controlled_video-to-4d_generation_and_motion_transfer/)
+
+**ShapeFusion: A 3D Diffusion Model for Localized Shape Editing**
+
+- [解读](https://papernotes.org/ECCV2024/3d_generation/shapefusion_a_3d_diffusion_model_for_localized_shape_editing/)
+- [note](https://en.papernotes.org/ECCV2024/3d_generation/shapefusion_a_3d_diffusion_model_for_localized_shape_editing/)
+
+**Learning 3D-Aware GANs from Unposed Images with Template Feature Field**
+
+- [解读](https://papernotes.org/ECCV2024/3d_generation/learning_3d-aware_gans_from_unposed_images_with_template_feature_field/)
+- [note](https://en.papernotes.org/ECCV2024/3d_generation/learning_3d-aware_gans_from_unposed_images_with_template_feature_field/)
+
+**VCD-Texture: Variance Alignment Based 3D-2D Co-denoising for Text-Guided Texturing**
+
+- [解读](https://papernotes.org/ECCV2024/3d_generation/vcd-texture_variance_alignment_based_3d-2d_co-denoising_for_text-guided_texturin/)
+- [note](https://en.papernotes.org/ECCV2024/3d_generation/vcd-texture_variance_alignment_based_3d-2d_co-denoising_for_text-guided_texturin/)
+
+**TPA3D: Triplane Attention for Fast Text-to-3D Generation**
+
+- [解读](https://papernotes.org/ECCV2024/3d_generation/tpa3d_triplane_attention_for_fast_text-to-3d_generation/)
+- [note](https://en.papernotes.org/ECCV2024/3d_generation/tpa3d_triplane_attention_for_fast_text-to-3d_generation/)
+
+**Compress3D: A Compressed Latent Space for 3D Generation from a Single Image**
+
+- [解读](https://papernotes.org/ECCV2024/3d_generation/compress3d_a_compressed_latent_space_for_3d_generation_from_a_single_image/)
+- [note](https://en.papernotes.org/ECCV2024/3d_generation/compress3d_a_compressed_latent_space_for_3d_generation_from_a_single_image/)
+
+**WaSt-3D: Wasserstein-2 Distance for Scene-to-Scene Stylization on 3D Gaussians**
+
+- [解读](https://papernotes.org/ECCV2024/3d_generation/wast-3d_wasserstein-2_distance_for_scene-to-scene_stylization_on_3d_gaussians/)
+- [note](https://en.papernotes.org/ECCV2024/3d_generation/wast-3d_wasserstein-2_distance_for_scene-to-scene_stylization_on_3d_gaussians/)
+
+**FOREST2SEQ: Revitalizing Order Prior for Sequential Indoor Scene Synthesis**
+
+- [解读](https://papernotes.org/ECCV2024/3d_generation/forest2seq_revitalizing_order_prior_for_sequential_indoor_scene_synthesis/)
+- [note](https://en.papernotes.org/ECCV2024/3d_generation/forest2seq_revitalizing_order_prior_for_sequential_indoor_scene_synthesis/)
+
+**AnimatableDreamer: Text-Guided Non-rigid 3D Model Generation and Reconstruction with Canonical Score Distillation**
+
+- [解读](https://papernotes.org/ECCV2024/3d_generation/animatabledreamer_text-guided_non-rigid_3d_model_generation_and_reconstruction_w/)
+- [note](https://en.papernotes.org/ECCV2024/3d_generation/animatabledreamer_text-guided_non-rigid_3d_model_generation_and_reconstruction_w/)
+
+**DreamView: Injecting View-Specific Text Guidance Into Text-to-3D Generation**
+
+- [解读](https://papernotes.org/ECCV2024/3d_generation/dreamview_injecting_view-specific_text_guidance_into_text-to-3d_generation/)
+- [note](https://en.papernotes.org/ECCV2024/3d_generation/dreamview_injecting_view-specific_text_guidance_into_text-to-3d_generation/)
+
+**Repaint123: Fast and High-Quality One Image to 3D Generation with Progressive Controllable Repainting**
+
+- [解读](https://papernotes.org/ECCV2024/3d_generation/repaint123_fast_and_high-quality_one_image_to_3d_generation_with_progressive_con/)
+- [note](https://en.papernotes.org/ECCV2024/3d_generation/repaint123_fast_and_high-quality_one_image_to_3d_generation_with_progressive_con/)
+
+**JointDreamer: Ensuring Geometry Consistency and Text Congruence in Text-to-3D Generation via Joint Score Distillation**
+
+- [解读](https://papernotes.org/ECCV2024/3d_generation/jointdreamer_ensuring_geometry_consistency_and_text_congruence_in_text-to-3d_gen/)
+- [note](https://en.papernotes.org/ECCV2024/3d_generation/jointdreamer_ensuring_geometry_consistency_and_text_congruence_in_text-to-3d_gen/)
+
+**FlashTex: Fast Relightable Mesh Texturing with LightControlNet**
+
+- [解读](https://papernotes.org/ECCV2024/3d_generation/flashtex_fast_relightable_mesh_texturing_with_lightcontrolnet/)
+- [note](https://en.papernotes.org/ECCV2024/3d_generation/flashtex_fast_relightable_mesh_texturing_with_lightcontrolnet/)
+
+**SUPERGAUSSIAN: Repurposing Video Models for 3D Super Resolution**
+
+- [解读](https://papernotes.org/ECCV2024/3d_generation/supergaussian_repurposing_video_models_for_3d_super_resolution/)
+- [note](https://en.papernotes.org/ECCV2024/3d_generation/supergaussian_repurposing_video_models_for_3d_super_resolution/)
+
+**CRM: Single Image to 3D Textured Mesh with Convolutional Reconstruction Model**
+
+- [解读](https://papernotes.org/ECCV2024/3d_generation/crm_single_image_to_3d_textured_mesh_with_convolutional_reconstruction_model/)
+- [note](https://en.papernotes.org/ECCV2024/3d_generation/crm_single_image_to_3d_textured_mesh_with_convolutional_reconstruction_model/)
+
+<p align="right"><a href="#top">⬆ Back to top</a></p>
+
+---
+
+<a id="model_compression"></a>
+
+## 📦 Model Compression · `model_compression` · 24 papers
+
+**Token Compensator: Altering Inference Cost of Vision Transformer Without Re-tuning**
+
+- Paper: <https://arxiv.org/abs/2408.06798v1>
+- Code: <https://github.com/JieShibo/ToCom>
+- [解读](https://papernotes.org/ECCV2024/model_compression/token_compensator_altering_inference_cost_of_vision_transformer_without_re-tunin/)
+- [note](https://en.papernotes.org/ECCV2024/model_compression/token_compensator_altering_inference_cost_of_vision_transformer_without_re-tunin/)
+
+**Category Adaptation Meets Projected Distillation in Generalized Continual Category Discovery**
+
+- Paper: <https://arxiv.org/abs/2308.12112v4>
+- Code: <https://github.com/grypesc/CAMP>
+- [解读](https://papernotes.org/ECCV2024/model_compression/category_adaptation_meets_projected_distillation_in_generalized_continual_catego/)
+- [note](https://en.papernotes.org/ECCV2024/model_compression/category_adaptation_meets_projected_distillation_in_generalized_continual_catego/)
+
+**Adaptive Selection of Sampling-Reconstruction in Fourier Compressed Sensing**
+
+- Paper: <https://arxiv.org/abs/2409.11738>
+- [解读](https://papernotes.org/ECCV2024/model_compression/adaptive_selection_of_samplingreconstruction_in_fourier_comp/)
+- [note](https://en.papernotes.org/ECCV2024/model_compression/adaptive_selection_of_samplingreconstruction_in_fourier_comp/)
+
+**Anytime Continual Learning for Open Vocabulary Classification**
+
+- Paper: <https://arxiv.org/abs/2409.08518>
+- [解读](https://papernotes.org/ECCV2024/model_compression/anytime_continual_learning_for_open_vocabulary_classification/)
+- [note](https://en.papernotes.org/ECCV2024/model_compression/anytime_continual_learning_for_open_vocabulary_classification/)
+
+**UNIC: Universal Classification Models via Multi-teacher Distillation**
+
+- Paper: <https://arxiv.org/abs/2408.05088v1>
+- [解读](https://papernotes.org/ECCV2024/model_compression/unic_universal_classification_models_via_multi-teacher_distillation/)
+- [note](https://en.papernotes.org/ECCV2024/model_compression/unic_universal_classification_models_via_multi-teacher_distillation/)
+
+**A Simple Low-bit Quantization Framework for Video Snapshot Compressive Imaging**
+
+- Paper: <https://arxiv.org/abs/2407.21517>
+- [解读](https://papernotes.org/ECCV2024/model_compression/a_simple_lowbit_quantization_framework_for_video_snapshot_co/)
+- [note](https://en.papernotes.org/ECCV2024/model_compression/a_simple_lowbit_quantization_framework_for_video_snapshot_co/)
+
+**Adaptive Compressed Sensing with Diffusion-Based Posterior Sampling**
+
+- Paper: <https://arxiv.org/abs/2407.08256>
+- [解读](https://papernotes.org/ECCV2024/model_compression/adaptive_compressed_sensing_with_diffusionbased_posterior_sa/)
+- [note](https://en.papernotes.org/ECCV2024/model_compression/adaptive_compressed_sensing_with_diffusionbased_posterior_sa/)
+
+**Is Retain Set All You Need in Machine Unlearning? Restoring Performance of Unlearned Models with Out-of-Distribution Images**
+
+- Paper: <https://arxiv.org/abs/2404.12922v1>
+- [解读](https://papernotes.org/ECCV2024/model_compression/is_retain_set_all_you_need_in_machine_unlearning_restoring_performance_of_unlear/)
+- [note](https://en.papernotes.org/ECCV2024/model_compression/is_retain_set_all_you_need_in_machine_unlearning_restoring_performance_of_unlear/)
+
+**Simple Unsupervised Knowledge Distillation With Space Similarity**
+
+- [解读](https://papernotes.org/ECCV2024/model_compression/simple_unsupervised_knowledge_distillation_with_space_similarity/)
+- [note](https://en.papernotes.org/ECCV2024/model_compression/simple_unsupervised_knowledge_distillation_with_space_similarity/)
+
+**Adversarially Robust Distillation by Reducing the Student-Teacher Variance Gap**
+
+- [解读](https://papernotes.org/ECCV2024/model_compression/adversarially_robust_distillation_by_reducing_the_student-teacher_variance_gap/)
+- [note](https://en.papernotes.org/ECCV2024/model_compression/adversarially_robust_distillation_by_reducing_the_student-teacher_variance_gap/)
+
+**Auto-DAS: Automated Proxy Discovery for Training-Free Distillation-Aware Architecture Search**
+
+- [解读](https://papernotes.org/ECCV2024/model_compression/auto-das_automated_proxy_discovery_for_training-free_distillation-aware_architec/)
+- [note](https://en.papernotes.org/ECCV2024/model_compression/auto-das_automated_proxy_discovery_for_training-free_distillation-aware_architec/)
+
+**Uncertainty-Driven Spectral Compressive Imaging with Spatial-Frequency Transformer**
+
+- [解读](https://papernotes.org/ECCV2024/model_compression/uncertainty-driven_spectral_compressive_imaging_with_spatial-frequency_transform/)
+- [note](https://en.papernotes.org/ECCV2024/model_compression/uncertainty-driven_spectral_compressive_imaging_with_spatial-frequency_transform/)
+
+**Bidirectional Stereo Image Compression with Cross-Dimensional Entropy Model**
+
+- [解读](https://papernotes.org/ECCV2024/model_compression/bidirectional_stereo_image_compression_with_cross-dimensional_entropy_model/)
+- [note](https://en.papernotes.org/ECCV2024/model_compression/bidirectional_stereo_image_compression_with_cross-dimensional_entropy_model/)
+
+**PQ-SAM: Post-training Quantization for Segment Anything Model**
+
+- [解读](https://papernotes.org/ECCV2024/model_compression/pq-sam_post-training_quantization_for_segment_anything_model/)
+- [note](https://en.papernotes.org/ECCV2024/model_compression/pq-sam_post-training_quantization_for_segment_anything_model/)
+
+**ELSE: Efficient Deep Neural Network Inference Through Line-Based Sparsity Exploration**
+
+- [解读](https://papernotes.org/ECCV2024/model_compression/else_efficient_deep_neural_network_inference_through_line-based_sparsity_explora/)
+- [note](https://en.papernotes.org/ECCV2024/model_compression/else_efficient_deep_neural_network_inference_through_line-based_sparsity_explora/)
+
+**SpaceJAM: a Lightweight and Regularization-Free Method for Fast Joint Alignment of Images**
+
+- [解读](https://papernotes.org/ECCV2024/model_compression/spacejam_a_lightweight_and_regularization-free_method_for_fast_joint_alignment_o/)
+- [note](https://en.papernotes.org/ECCV2024/model_compression/spacejam_a_lightweight_and_regularization-free_method_for_fast_joint_alignment_o/)
+
+**Improving Zero-Shot Generalization for CLIP with Variational Adapter**
+
+- [解读](https://papernotes.org/ECCV2024/model_compression/improving_zero-shot_generalization_for_clip_with_variational_adapter/)
+- [note](https://en.papernotes.org/ECCV2024/model_compression/improving_zero-shot_generalization_for_clip_with_variational_adapter/)
+
+**PaPr: Training-Free One-Step Patch Pruning with Lightweight ConvNets for Faster Inference**
+
+- [解读](https://papernotes.org/ECCV2024/model_compression/papr_training-free_one-step_patch_pruning_with_lightweight_convnets_for_faster_i/)
+- [note](https://en.papernotes.org/ECCV2024/model_compression/papr_training-free_one-step_patch_pruning_with_lightweight_convnets_for_faster_i/)
+
+**Improving Knowledge Distillation via Regularizing Feature Direction and Norm**
+
+- [解读](https://papernotes.org/ECCV2024/model_compression/improving_knowledge_distillation_via_regularizing_feature_direction_and_norm/)
+- [note](https://en.papernotes.org/ECCV2024/model_compression/improving_knowledge_distillation_via_regularizing_feature_direction_and_norm/)
+
+**Leveraging Hierarchical Feature Sharing for Efficient Dataset Condensation**
+
+- [解读](https://papernotes.org/ECCV2024/model_compression/leveraging_hierarchical_feature_sharing_for_efficient_dataset_condensation/)
+- [note](https://en.papernotes.org/ECCV2024/model_compression/leveraging_hierarchical_feature_sharing_for_efficient_dataset_condensation/)
+
+**BaSIC: BayesNet Structure Learning for Computational Scalable Neural Image Compression**
+
+- [解读](https://papernotes.org/ECCV2024/model_compression/basic_bayesnet_structure_learning_for_computational_scalable_neural_image_compre/)
+- [note](https://en.papernotes.org/ECCV2024/model_compression/basic_bayesnet_structure_learning_for_computational_scalable_neural_image_compre/)
+
+**MetaAug: Meta-data Augmentation for Post-training Quantization**
+
+- [解读](https://papernotes.org/ECCV2024/model_compression/metaaug_meta-data_augmentation_for_post-training_quantization/)
+- [note](https://en.papernotes.org/ECCV2024/model_compression/metaaug_meta-data_augmentation_for_post-training_quantization/)
+
+**AdaLog: Post-training Quantization for Vision Transformers with Adaptive Logarithm Quantizer**
+
+- [解读](https://papernotes.org/ECCV2024/model_compression/adalog_post-training_quantization_for_vision_transformers_with_adaptive_logarith/)
+- [note](https://en.papernotes.org/ECCV2024/model_compression/adalog_post-training_quantization_for_vision_transformers_with_adaptive_logarith/)
+
+**Isomorphic Pruning for Vision Models**
+
+- [解读](https://papernotes.org/ECCV2024/model_compression/isomorphic_pruning_for_vision_models/)
+- [note](https://en.papernotes.org/ECCV2024/model_compression/isomorphic_pruning_for_vision_models/)
+
+<p align="right"><a href="#top">⬆ Back to top</a></p>
+
+---
+
+<a id="3d_understanding"></a>
+
+## 🗺️ 3D Scene Understanding · `3d_understanding` · 20 papers
+
+**FlashSplat: 2D to 3D Gaussian Splatting Segmentation Solved Optimally**
+
+- Paper: <https://arxiv.org/abs/2409.08270v1>
+- Code: <https://github.com/florinshen/FlashSplat>
+- [解读](https://papernotes.org/ECCV2024/3d_understanding/flashsplat_2d_to_3d_gaussian_splatting_segmentation_solved_optimally/)
+- [note](https://en.papernotes.org/ECCV2024/3d_understanding/flashsplat_2d_to_3d_gaussian_splatting_segmentation_solved_optimally/)
+
+**PointLLM: Empowering Large Language Models to Understand Point Clouds** · 🎤 Oral
+
+- Paper: <https://arxiv.org/abs/2308.16911v3>
+- Code: <https://github.com/OpenRobotLab/PointLLM>
+- [解读](https://papernotes.org/ECCV2024/3d_understanding/pointllm_empowering_large_language_models_to_understand_point_clouds/)
+- [note](https://en.papernotes.org/ECCV2024/3d_understanding/pointllm_empowering_large_language_models_to_understand_point_clouds/)
+
+**PCF-Lift: Panoptic Lifting by Probabilistic Contrastive Fusion**
+
+- Paper: <https://arxiv.org/abs/2410.10659v1>
+- [解读](https://papernotes.org/ECCV2024/3d_understanding/pcf-lift_panoptic_lifting_by_probabilistic_contrastive_fusion/)
+- [note](https://en.papernotes.org/ECCV2024/3d_understanding/pcf-lift_panoptic_lifting_by_probabilistic_contrastive_fusion/)
+
+**🤖 SegPoint: Segment Any Point Cloud via Large Language Model**
+
+- Paper: <https://arxiv.org/abs/2407.13761v1>
+- [解读](https://papernotes.org/ECCV2024/3d_understanding/segpoint_segment_any_point_cloud_via_large_language_model/)
+- [note](https://en.papernotes.org/ECCV2024/3d_understanding/segpoint_segment_any_point_cloud_via_large_language_model/)
+
+**Open Vocabulary 3D Scene Understanding via Geometry Guided Self-Distillation**
+
+- Paper: <https://arxiv.org/abs/2407.13362v1>
+- [解读](https://papernotes.org/ECCV2024/3d_understanding/open_vocabulary_3d_scene_understanding_via_geometry_guided_self-distillation/)
+- [note](https://en.papernotes.org/ECCV2024/3d_understanding/open_vocabulary_3d_scene_understanding_via_geometry_guided_self-distillation/)
+
+**Click-Gaussian: Interactive Segmentation to Any 3D Gaussians**
+
+- Paper: <https://arxiv.org/abs/2407.11793v1>
+- Project: <https://seokhunchoi.github.io/Click-Gaussian>
+- [解读](https://papernotes.org/ECCV2024/3d_understanding/click-gaussian_interactive_segmentation_to_any_3d_gaussians/)
+- [note](https://en.papernotes.org/ECCV2024/3d_understanding/click-gaussian_interactive_segmentation_to_any_3d_gaussians/)
+
+**3×2: 3D Object Part Segmentation by 2D Semantic Correspondences**
+
+- Paper: <https://arxiv.org/abs/2407.09648>
+- [解读](https://papernotes.org/ECCV2024/3d_understanding/3x2_3d_object_part_segmentation_by_2d_semantic_correspondenc/)
+- [note](https://en.papernotes.org/ECCV2024/3d_understanding/3x2_3d_object_part_segmentation_by_2d_semantic_correspondenc/)
+
+**DG-PIC: Domain Generalized Point-In-Context Learning for Point Cloud Understanding**
+
+- Paper: <https://arxiv.org/abs/2407.08801>
+- [解读](https://papernotes.org/ECCV2024/3d_understanding/dg-pic_domain_generalized_point-in-context_learning_for_point_cloud_understandin/)
+- [note](https://en.papernotes.org/ECCV2024/3d_understanding/dg-pic_domain_generalized_point-in-context_learning_for_point_cloud_understandin/)
+
+**GPSFormer: A Global Perception and Local Structure Fitting-Based Transformer for Point Cloud Understanding**
+
+- [解读](https://papernotes.org/ECCV2024/3d_understanding/gpsformer_a_global_perception_and_local_structure_fitting-based_transformer_for_/)
+- [note](https://en.papernotes.org/ECCV2024/3d_understanding/gpsformer_a_global_perception_and_local_structure_fitting-based_transformer_for_/)
+
+**ScanReason: Empowering 3D Visual Grounding with Reasoning Capabilities**
+
+- [解读](https://papernotes.org/ECCV2024/3d_understanding/scanreason_empowering_3d_visual_grounding_with_reasoning_capabilities/)
+- [note](https://en.papernotes.org/ECCV2024/3d_understanding/scanreason_empowering_3d_visual_grounding_with_reasoning_capabilities/)
+
+**SceneVerse: Scaling 3D Vision-Language Learning for Grounded Scene Understanding**
+
+- [解读](https://papernotes.org/ECCV2024/3d_understanding/sceneverse_scaling_3d_vision-language_learning_for_grounded_scene_understanding/)
+- [note](https://en.papernotes.org/ECCV2024/3d_understanding/sceneverse_scaling_3d_vision-language_learning_for_grounded_scene_understanding/)
+
+**Dual-Level Adaptive Self-labeling for Novel Class Discovery in Point Cloud Segmentation**
+
+- [解读](https://papernotes.org/ECCV2024/3d_understanding/dual-level_adaptive_self-labeling_for_novel_class_discovery_in_point_cloud_segme/)
+- [note](https://en.papernotes.org/ECCV2024/3d_understanding/dual-level_adaptive_self-labeling_for_novel_class_discovery_in_point_cloud_segme/)
+
+**Bi-directional Contextual Attention for 3D Dense Captioning**
+
+- [解读](https://papernotes.org/ECCV2024/3d_understanding/bi-directional_contextual_attention_for_3d_dense_captioning/)
+- [note](https://en.papernotes.org/ECCV2024/3d_understanding/bi-directional_contextual_attention_for_3d_dense_captioning/)
+
+**VersatileGaussian: Real-Time Neural Rendering for Versatile Tasks Using Gaussian Splatting**
+
+- [解读](https://papernotes.org/ECCV2024/3d_understanding/versatilegaussian_real-time_neural_rendering_for_versatile_tasks_using_gaussian_/)
+- [note](https://en.papernotes.org/ECCV2024/3d_understanding/versatilegaussian_real-time_neural_rendering_for_versatile_tasks_using_gaussian_/)
+
+**Heterogeneous Graph Learning for Scene Graph Prediction in 3D Point Clouds**
+
+- [解读](https://papernotes.org/ECCV2024/3d_understanding/heterogeneous_graph_learning_for_scene_graph_prediction_in_3d_point_clouds/)
+- [note](https://en.papernotes.org/ECCV2024/3d_understanding/heterogeneous_graph_learning_for_scene_graph_prediction_in_3d_point_clouds/)
+
+**Progressive Classifier and Feature Extractor Adaptation for Unsupervised Domain Adaptation on Point Clouds**
+
+- [解读](https://papernotes.org/ECCV2024/3d_understanding/progressive_classifier_and_feature_extractor_adaptation_for_unsupervised_domain_/)
+- [note](https://en.papernotes.org/ECCV2024/3d_understanding/progressive_classifier_and_feature_extractor_adaptation_for_unsupervised_domain_/)
+
+**RISurConv: Rotation Invariant Surface Attention-Augmented Convolutions for 3D Point Cloud Classification and Segmentation**
+
+- [解读](https://papernotes.org/ECCV2024/3d_understanding/risurconv_rotation_invariant_surface_attention-augmented_convolutions_for_3d_poi/)
+- [note](https://en.papernotes.org/ECCV2024/3d_understanding/risurconv_rotation_invariant_surface_attention-augmented_convolutions_for_3d_poi/)
+
+**Gaussian Grouping: Segment and Edit Anything in 3D Scenes**
+
+- [解读](https://papernotes.org/ECCV2024/3d_understanding/gaussian_grouping_segment_and_edit_anything_in_3d_scenes/)
+- [note](https://en.papernotes.org/ECCV2024/3d_understanding/gaussian_grouping_segment_and_edit_anything_in_3d_scenes/)
+
+**Open-Vocabulary 3D Semantic Segmentation with Text-to-Image Diffusion Models**
+
+- [解读](https://papernotes.org/ECCV2024/3d_understanding/open-vocabulary_3d_semantic_segmentation_with_text-to-image_diffusion_models/)
+- [note](https://en.papernotes.org/ECCV2024/3d_understanding/open-vocabulary_3d_semantic_segmentation_with_text-to-image_diffusion_models/)
+
+**CloudFixer: Test-Time Adaptation for 3D Point Clouds via Diffusion-Guided Geometric Transformation**
+
+- [解读](https://papernotes.org/ECCV2024/3d_understanding/cloudfixer_test-time_adaptation_for_3d_point_clouds_via_diffusion-guided_geometr/)
+- [note](https://en.papernotes.org/ECCV2024/3d_understanding/cloudfixer_test-time_adaptation_for_3d_point_clouds_via_diffusion-guided_geometr/)
+
+<p align="right"><a href="#top">⬆ Back to top</a></p>
+
+---
+
+<a id="llm_safety"></a>
+
+## 🔒 Safety · `llm_safety` · 20 papers
 
 **Any Target Can be Offense: Adversarial Example Generation via Generalized Latent Infection**
 
 - Paper: <https://arxiv.org/abs/2407.12292v1>
 - Code: <https://github.com/VL-Group/GAKer>
-- [Chinese](https://papernotes.org/ECCV2024/ai_safety/any_target_can_be_offense_adversarial_example_generation_via_generalized_latent_/)
-- [English](https://en.papernotes.org/ECCV2024/ai_safety/any_target_can_be_offense_adversarial_example_generation_via_generalized_latent_/)
+- [解读](https://papernotes.org/ECCV2024/llm_safety/any_target_can_be_offense_adversarial_example_generation_via_generalized_latent_/)
+- [note](https://en.papernotes.org/ECCV2024/llm_safety/any_target_can_be_offense_adversarial_example_generation_via_generalized_latent_/)
 
 **Event Trojan: Asynchronous Event-Based Backdoor Attacks**
 
 - Paper: <https://arxiv.org/abs/2407.06838v2>
 - Code: <https://github.com/rfww/EventTrojan>
-- [Chinese](https://papernotes.org/ECCV2024/ai_safety/genq_quantization_in_low_data_regimes_with_generative_synthetic_data/)
-- [English](https://en.papernotes.org/ECCV2024/ai_safety/genq_quantization_in_low_data_regimes_with_generative_synthetic_data/)
+- [解读](https://papernotes.org/ECCV2024/llm_safety/genq_quantization_in_low_data_regimes_with_generative_synthetic_data/)
+- [note](https://en.papernotes.org/ECCV2024/llm_safety/genq_quantization_in_low_data_regimes_with_generative_synthetic_data/)
 
-**Gradient-Regularized Out-of-Distribution Detection**
+**GeometrySticker: Enabling Ownership Claim of Recolorized Neural Radiance Fields**
 
-- Paper: <https://arxiv.org/abs/2404.12368v3>
-- Code: <https://github.com/o4lc/Greg-OOD>
-- [Chinese](https://papernotes.org/ECCV2024/llm_evaluation/gradient-regularized_out-of-distribution_detection/)
-- [English](https://en.papernotes.org/ECCV2024/llm_evaluation/gradient-regularized_out-of-distribution_detection/)
-
-**A Closer Look at GAN Priors: Exploiting Intermediate Features for Enhanced Model Inversion Attacks**
-
-- Paper: <https://arxiv.org/abs/2407.13863>
-- [Chinese](https://papernotes.org/ECCV2024/image_generation/a_closer_look_at_gan_priors_exploiting_intermediate_features/)
-- [English](https://en.papernotes.org/ECCV2024/image_generation/a_closer_look_at_gan_priors_exploiting_intermediate_features/)
+- Paper: <https://arxiv.org/abs/2407.13390v1>
+- Project: <https://kevinhuangxf.github.io/GeometrySticker/>
+- [解读](https://papernotes.org/ECCV2024/llm_safety/geometrysticker_enabling_ownership_claim_of_recolorized_neural_radiance_fields/)
+- [note](https://en.papernotes.org/ECCV2024/llm_safety/geometrysticker_enabling_ownership_claim_of_recolorized_neural_radiance_fields/)
 
 **Preventing Catastrophic Overfitting in Fast Adversarial Training: A Bi-level Optimization Perspective**
 
 - Paper: <https://arxiv.org/abs/2407.12443v1>
-- [Chinese](https://papernotes.org/ECCV2024/ai_safety/preventing_catastrophic_overfitting_in_fast_adversarial_training_a_bi-level_opti/)
-- [English](https://en.papernotes.org/ECCV2024/ai_safety/preventing_catastrophic_overfitting_in_fast_adversarial_training_a_bi-level_opti/)
+- [解读](https://papernotes.org/ECCV2024/llm_safety/preventing_catastrophic_overfitting_in_fast_adversarial_training_a_bi-level_opti/)
+- [note](https://en.papernotes.org/ECCV2024/llm_safety/preventing_catastrophic_overfitting_in_fast_adversarial_training_a_bi-level_opti/)
 
-**FlowCon: Out-of-Distribution Detection Using Flow-Based Contrastive Learning**
+**Transferable 3D Adversarial Shape Completion Using Diffusion Models**
 
-- Paper: <https://arxiv.org/abs/2407.03489v2>
-- [Chinese](https://papernotes.org/ECCV2024/self_supervised/flowcon_out-of-distribution_detection_using_flow-based_contrastive_learning/)
-- [English](https://en.papernotes.org/ECCV2024/self_supervised/flowcon_out-of-distribution_detection_using_flow-based_contrastive_learning/)
+- Paper: <https://arxiv.org/abs/2407.10077v1>
+- [解读](https://papernotes.org/ECCV2024/llm_safety/transferable_3d_adversarial_shape_completion_using_diffusion_models/)
+- [note](https://en.papernotes.org/ECCV2024/llm_safety/transferable_3d_adversarial_shape_completion_using_diffusion_models/)
 
 **Towards Multi-modal Transformers in Federated Learning**
 
 - Paper: <https://arxiv.org/abs/2404.12467v2>
-- [Chinese](https://papernotes.org/ECCV2024/ai_safety/towards_multi-modal_transformers_in_federated_learning/)
-- [English](https://en.papernotes.org/ECCV2024/ai_safety/towards_multi-modal_transformers_in_federated_learning/)
+- [解读](https://papernotes.org/ECCV2024/llm_safety/towards_multi-modal_transformers_in_federated_learning/)
+- [note](https://en.papernotes.org/ECCV2024/llm_safety/towards_multi-modal_transformers_in_federated_learning/)
 
 **Resilience of Entropy Model in Distributed Neural Networks**
 
 - Paper: <https://arxiv.org/abs/2403.00942v2>
-- [Chinese](https://papernotes.org/ECCV2024/ai_safety/resilience_of_entropy_model_in_distributed_neural_networks/)
-- [English](https://en.papernotes.org/ECCV2024/ai_safety/resilience_of_entropy_model_in_distributed_neural_networks/)
+- [解读](https://papernotes.org/ECCV2024/llm_safety/resilience_of_entropy_model_in_distributed_neural_networks/)
+- [note](https://en.papernotes.org/ECCV2024/llm_safety/resilience_of_entropy_model_in_distributed_neural_networks/)
 
 **One-Stage Prompt-Based Continual Learning**
 
 - Paper: <https://arxiv.org/abs/2402.16189v1>
-- [Chinese](https://papernotes.org/ECCV2024/ai_safety/one-stage_prompt-based_continual_learning/)
-- [English](https://en.papernotes.org/ECCV2024/ai_safety/one-stage_prompt-based_continual_learning/)
+- [解读](https://papernotes.org/ECCV2024/llm_safety/one-stage_prompt-based_continual_learning/)
+- [note](https://en.papernotes.org/ECCV2024/llm_safety/one-stage_prompt-based_continual_learning/)
+
+**Bi-TTA: Bidirectional Test-Time Adapter for Remote Physiological Measurement**
+
+- [解读](https://papernotes.org/ECCV2024/llm_safety/bi-tta_bidirectional_test-time_adapter_for_remote_physiological_measurement/)
+- [note](https://en.papernotes.org/ECCV2024/llm_safety/bi-tta_bidirectional_test-time_adapter_for_remote_physiological_measurement/)
 
 **Noise-Assisted Prompt Learning for Image Forgery Detection and Localization**
 
-- [Chinese](https://papernotes.org/ECCV2024/ai_safety/noise-assisted_prompt_learning_for_image_forgery_detection_and_localization/)
-- [English](https://en.papernotes.org/ECCV2024/ai_safety/noise-assisted_prompt_learning_for_image_forgery_detection_and_localization/)
+- [解读](https://papernotes.org/ECCV2024/llm_safety/noise-assisted_prompt_learning_for_image_forgery_detection_and_localization/)
+- [note](https://en.papernotes.org/ECCV2024/llm_safety/noise-assisted_prompt_learning_for_image_forgery_detection_and_localization/)
+
+**Protecting NeRFs&apos; Copyright via Plug-And-Play Watermarking Base Model**
+
+- [解读](https://papernotes.org/ECCV2024/llm_safety/protecting_nerfsapos_copyright_via_plug-and-play_watermarking_base_model/)
+- [note](https://en.papernotes.org/ECCV2024/llm_safety/protecting_nerfsapos_copyright_via_plug-and-play_watermarking_base_model/)
+
+**MAGR: Manifold-Aligned Graph Regularization for Continual Action Quality Assessment**
+
+- [解读](https://papernotes.org/ECCV2024/llm_safety/magr_manifold-aligned_graph_regularization_for_continual_action_quality_assessme/)
+- [note](https://en.papernotes.org/ECCV2024/llm_safety/magr_manifold-aligned_graph_regularization_for_continual_action_quality_assessme/)
+
+**GenQ: Quantization in Low Data Regimes with Generative Synthetic Data**
+
+- [解读](https://papernotes.org/ECCV2024/llm_safety/genq_quantization_in_low_data_regimes_with_generative_synthetic_data/)
+- [note](https://en.papernotes.org/ECCV2024/llm_safety/genq_quantization_in_low_data_regimes_with_generative_synthetic_data/)
 
 **Fisher Calibration for Backdoor-Robust Heterogeneous Federated Learning**
 
-- [Chinese](https://papernotes.org/ECCV2024/ai_safety/fisher_calibration_for_backdoor-robust_heterogeneous_federated_learning/)
-- [English](https://en.papernotes.org/ECCV2024/ai_safety/fisher_calibration_for_backdoor-robust_heterogeneous_federated_learning/)
+- [解读](https://papernotes.org/ECCV2024/llm_safety/fisher_calibration_for_backdoor-robust_heterogeneous_federated_learning/)
+- [note](https://en.papernotes.org/ECCV2024/llm_safety/fisher_calibration_for_backdoor-robust_heterogeneous_federated_learning/)
 
-**RingID: Rethinking Tree-Ring Watermarking for Enhanced Multi-key Identification**
+**SKYMASK: Attack-Agnostic Robust Federated Learning with Fine-Grained Learnable Masks**
 
-- [Chinese](https://papernotes.org/ECCV2024/image_generation/ringid_rethinking_tree-ring_watermarking_for_enhanced_multi-key_identification/)
-- [English](https://en.papernotes.org/ECCV2024/image_generation/ringid_rethinking_tree-ring_watermarking_for_enhanced_multi-key_identification/)
+- [解读](https://papernotes.org/ECCV2024/llm_safety/skymask_attack-agnostic_robust_federated_learning_with_fine-grained_learnable_ma/)
+- [note](https://en.papernotes.org/ECCV2024/llm_safety/skymask_attack-agnostic_robust_federated_learning_with_fine-grained_learnable_ma/)
 
 **CLIP-Guided Generative Networks for Transferable Targeted Adversarial Attacks**
 
-- [Chinese](https://papernotes.org/ECCV2024/ai_safety/clip-guided_generative_networks_for_transferable_targeted_adversarial_attacks/)
-- [English](https://en.papernotes.org/ECCV2024/ai_safety/clip-guided_generative_networks_for_transferable_targeted_adversarial_attacks/)
+- [解读](https://papernotes.org/ECCV2024/llm_safety/clip-guided_generative_networks_for_transferable_targeted_adversarial_attacks/)
+- [note](https://en.papernotes.org/ECCV2024/llm_safety/clip-guided_generative_networks_for_transferable_targeted_adversarial_attacks/)
 
 **Unveiling Privacy Risks in Stochastic Neural Networks Training: Effective Image Reconstruction from Gradients**
 
-- [Chinese](https://papernotes.org/ECCV2024/ai_safety/unveiling_privacy_risks_in_stochastic_neural_networks_training_effective_image_r/)
-- [English](https://en.papernotes.org/ECCV2024/ai_safety/unveiling_privacy_risks_in_stochastic_neural_networks_training_effective_image_r/)
+- [解读](https://papernotes.org/ECCV2024/llm_safety/unveiling_privacy_risks_in_stochastic_neural_networks_training_effective_image_r/)
+- [note](https://en.papernotes.org/ECCV2024/llm_safety/unveiling_privacy_risks_in_stochastic_neural_networks_training_effective_image_r/)
+
+**Hiding Imperceptible Noise in Curvature-Aware Patches for 3D Point Cloud Attack**
+
+- [解读](https://papernotes.org/ECCV2024/llm_safety/hiding_imperceptible_noise_in_curvature-aware_patches_for_3d_point_cloud_attack/)
+- [note](https://en.papernotes.org/ECCV2024/llm_safety/hiding_imperceptible_noise_in_curvature-aware_patches_for_3d_point_cloud_attack/)
+
+**FLAT: Flux-Aware Imperceptible Adversarial Attacks on 3D Point Clouds**
+
+- [解读](https://papernotes.org/ECCV2024/llm_safety/flat_flux-aware_imperceptible_adversarial_attacks_on_3d_point_clouds/)
+- [note](https://en.papernotes.org/ECCV2024/llm_safety/flat_flux-aware_imperceptible_adversarial_attacks_on_3d_point_clouds/)
 
 **Operational Open-Set Recognition and PostMax Refinement**
 
-- [Chinese](https://papernotes.org/ECCV2024/ai_safety/operational_open-set_recognition_and_postmax_refinement/)
-- [English](https://en.papernotes.org/ECCV2024/ai_safety/operational_open-set_recognition_and_postmax_refinement/)
+- [解读](https://papernotes.org/ECCV2024/llm_safety/operational_open-set_recognition_and_postmax_refinement/)
+- [note](https://en.papernotes.org/ECCV2024/llm_safety/operational_open-set_recognition_and_postmax_refinement/)
 
 <p align="right"><a href="#top">⬆ Back to top</a></p>
 
 ---
 
-<a id="vlm_efficiency"></a>
+<a id="llm_evaluation"></a>
 
-## ⚡ VLM Efficiency · `vlm_efficiency` · 12 papers
+## 📊 LLM Evaluation · `llm_evaluation` · 19 papers
 
-**Tracking Meets LoRA: Faster Training, Larger Model, Stronger Performance**
+**Gradient-Regularized Out-of-Distribution Detection**
 
-- Paper: <https://arxiv.org/abs/2403.05231v2>
-- Code: <https://github.com/LitingLin/LoRAT>
-- [Chinese](https://papernotes.org/ECCV2024/video_understanding/tracking_meets_lora_faster_training_larger_model_stronger_performance/)
-- [English](https://en.papernotes.org/ECCV2024/video_understanding/tracking_meets_lora_faster_training_larger_model_stronger_performance/)
+- Paper: <https://arxiv.org/abs/2404.12368v3>
+- Code: <https://github.com/o4lc/Greg-OOD>
+- [解读](https://papernotes.org/ECCV2024/llm_evaluation/gradient-regularized_out-of-distribution_detection/)
+- [note](https://en.papernotes.org/ECCV2024/llm_evaluation/gradient-regularized_out-of-distribution_detection/)
 
-**A Simple Low-bit Quantization Framework for Video Snapshot Compressive Imaging**
+**SIGMA: Sinkhorn-Guided Masked Video Modeling**
 
-- Paper: <https://arxiv.org/abs/2407.21517>
-- [Chinese](https://papernotes.org/ECCV2024/model_compression/a_simple_lowbit_quantization_framework_for_video_snapshot_co/)
-- [English](https://en.papernotes.org/ECCV2024/model_compression/a_simple_lowbit_quantization_framework_for_video_snapshot_co/)
+- Paper: <https://arxiv.org/abs/2407.15447v1>
+- Project: <https://quva-lab.github.io/SIGMA>
+- [解读](https://papernotes.org/ECCV2024/llm_evaluation/sigma_sinkhorn-guided_masked_video_modeling/)
+- [note](https://en.papernotes.org/ECCV2024/llm_evaluation/sigma_sinkhorn-guided_masked_video_modeling/)
 
-**Bad Students Make Great Teachers: Active Learning Accelerates Large-Scale Visual Understanding**
+**Imaging Interiors: An Implicit Solution to Electromagnetic Inverse Scattering Problems**
 
-- Paper: <https://arxiv.org/abs/2312.05328v4>
-- [Chinese](https://papernotes.org/ECCV2024/vlm_efficiency/bad_students_make_great_teachers_active_learning_accelerates_large-scale_visual_/)
-- [English](https://en.papernotes.org/ECCV2024/vlm_efficiency/bad_students_make_great_teachers_active_learning_accelerates_large-scale_visual_/)
+- Paper: <https://arxiv.org/abs/2407.09352v1>
+- Project: <https://luo-ziyuan.github.io/Imaging-Interiors>
+- [解读](https://papernotes.org/ECCV2024/llm_evaluation/imaging_interiors_an_implicit_solution_to_electromagnetic_inverse_scattering_pro/)
+- [note](https://en.papernotes.org/ECCV2024/llm_evaluation/imaging_interiors_an_implicit_solution_to_electromagnetic_inverse_scattering_pro/)
 
-**Overcoming Distribution Mismatch in Quantizing Image Super-Resolution Networks**
+**Learn from the Learnt: Source-Free Active Domain Adaptation via Contrastive Sampling and Visual Persistence**
 
-- Paper: <https://arxiv.org/abs/2307.13337v2>
-- [Chinese](https://papernotes.org/ECCV2024/image_restoration/overcoming_distribution_mismatch_in_quantizing_image_super-resolution_networks/)
-- [English](https://en.papernotes.org/ECCV2024/image_restoration/overcoming_distribution_mismatch_in_quantizing_image_super-resolution_networks/)
+- [解读](https://papernotes.org/ECCV2024/llm_evaluation/learn_from_the_learnt_source-free_active_domain_adaptation_via_contrastive_sampl/)
+- [note](https://en.papernotes.org/ECCV2024/llm_evaluation/learn_from_the_learnt_source-free_active_domain_adaptation_via_contrastive_sampl/)
 
-**Accelerating Image Super-Resolution Networks with Pixel-Level Classification**
+**OGNI-DC: Robust Depth Completion with Optimization-Guided Neural Iterations**
 
-- [Chinese](https://papernotes.org/ECCV2024/image_restoration/accelerating_image_super-resolution_networks_with_pixel-level_classification/)
-- [English](https://en.papernotes.org/ECCV2024/image_restoration/accelerating_image_super-resolution_networks_with_pixel-level_classification/)
+- [解读](https://papernotes.org/ECCV2024/llm_evaluation/ogni-dc_robust_depth_completion_with_optimization-guided_neural_iterations/)
+- [note](https://en.papernotes.org/ECCV2024/llm_evaluation/ogni-dc_robust_depth_completion_with_optimization-guided_neural_iterations/)
 
-**ByteEdit: Boost, Comply and Accelerate Generative Image Editing**
+**Instance-Dependent Noisy-Label Learning with Graphical Model Based Noise-Rate Estimation**
 
-- [Chinese](https://papernotes.org/ECCV2024/image_generation/byteedit_boost_comply_and_accelerate_generative_image_editing/)
-- [English](https://en.papernotes.org/ECCV2024/image_generation/byteedit_boost_comply_and_accelerate_generative_image_editing/)
+- [解读](https://papernotes.org/ECCV2024/llm_evaluation/instance-dependent_noisy-label_learning_with_graphical_model_based_noise-rate_es/)
+- [note](https://en.papernotes.org/ECCV2024/llm_evaluation/instance-dependent_noisy-label_learning_with_graphical_model_based_noise-rate_es/)
 
-**Groma: Localized Visual Tokenization for Grounding Multimodal Large Language Models**
+**Eliminating Warping Shakes for Unsupervised Online Video Stitching**
 
-- [Chinese](https://papernotes.org/ECCV2024/vlm_efficiency/groma_localized_visual_tokenization_for_grounding_multimodal_large_language_mode/)
-- [English](https://en.papernotes.org/ECCV2024/vlm_efficiency/groma_localized_visual_tokenization_for_grounding_multimodal_large_language_mode/)
+- [解读](https://papernotes.org/ECCV2024/llm_evaluation/eliminating_warping_shakes_for_unsupervised_online_video_stitching/)
+- [note](https://en.papernotes.org/ECCV2024/llm_evaluation/eliminating_warping_shakes_for_unsupervised_online_video_stitching/)
 
-**AdaDiffSR: Adaptive Region-Aware Dynamic Acceleration Diffusion Model for Real-World Image Super-Resolution**
+**ColorMNet: A Memory-Based Deep Spatial-Temporal Feature Propagation Network for Video Colorization**
 
-- [Chinese](https://papernotes.org/ECCV2024/image_generation/adadiffsr_adaptive_region-aware_dynamic_acceleration_diffusion_model_for_real-wo/)
-- [English](https://en.papernotes.org/ECCV2024/image_generation/adadiffsr_adaptive_region-aware_dynamic_acceleration_diffusion_model_for_real-wo/)
+- [解读](https://papernotes.org/ECCV2024/llm_evaluation/colormnet_a_memory-based_deep_spatial-temporal_feature_propagation_network_for_v/)
+- [note](https://en.papernotes.org/ECCV2024/llm_evaluation/colormnet_a_memory-based_deep_spatial-temporal_feature_propagation_network_for_v/)
 
-**SpaceJAM: a Lightweight and Regularization-Free Method for Fast Joint Alignment of Images**
+**EvSign: Sign Language Recognition and Translation with Streaming Events**
 
-- [Chinese](https://papernotes.org/ECCV2024/model_compression/spacejam_a_lightweight_and_regularization-free_method_for_fast_joint_alignment_o/)
-- [English](https://en.papernotes.org/ECCV2024/model_compression/spacejam_a_lightweight_and_regularization-free_method_for_fast_joint_alignment_o/)
+- [解读](https://papernotes.org/ECCV2024/llm_evaluation/evsign_sign_language_recognition_and_translation_with_streaming_events/)
+- [note](https://en.papernotes.org/ECCV2024/llm_evaluation/evsign_sign_language_recognition_and_translation_with_streaming_events/)
 
-**IVTP: Instruction-Guided Visual Token Pruning for Large Vision-Language Models**
+**VisFocus: Prompt-Guided Vision Encoders for OCR-Free Dense Document Understanding**
 
-- [Chinese](https://papernotes.org/ECCV2024/vlm_efficiency/ivtp_instruction-guided_visual_token_pruning_for_large_vision-language_models/)
-- [English](https://en.papernotes.org/ECCV2024/vlm_efficiency/ivtp_instruction-guided_visual_token_pruning_for_large_vision-language_models/)
+- [解读](https://papernotes.org/ECCV2024/llm_evaluation/visfocus_prompt-guided_vision_encoders_for_ocr-free_dense_document_understanding/)
+- [note](https://en.papernotes.org/ECCV2024/llm_evaluation/visfocus_prompt-guided_vision_encoders_for_ocr-free_dense_document_understanding/)
 
-**Quantized Prompt for Efficient Generalization of Vision-Language Models**
+**Sync from the Sea: Retrieving Alignable Videos from Large-Scale Datasets**
 
-- [Chinese](https://papernotes.org/ECCV2024/vlm_efficiency/quantized_prompt_for_efficient_generalization_of_vision-language_models/)
-- [English](https://en.papernotes.org/ECCV2024/vlm_efficiency/quantized_prompt_for_efficient_generalization_of_vision-language_models/)
+- [解读](https://papernotes.org/ECCV2024/llm_evaluation/sync_from_the_sea_retrieving_alignable_videos_from_large-scale_datasets/)
+- [note](https://en.papernotes.org/ECCV2024/llm_evaluation/sync_from_the_sea_retrieving_alignable_videos_from_large-scale_datasets/)
 
-**AdaLog: Post-training Quantization for Vision Transformers with Adaptive Logarithm Quantizer**
+**R2-Bench: Benchmarking the Robustness of Referring Perception Models Under Perturbations**
 
-- [Chinese](https://papernotes.org/ECCV2024/model_compression/adalog_post-training_quantization_for_vision_transformers_with_adaptive_logarith/)
-- [English](https://en.papernotes.org/ECCV2024/model_compression/adalog_post-training_quantization_for_vision_transformers_with_adaptive_logarith/)
+- [解读](https://papernotes.org/ECCV2024/llm_evaluation/r2-bench_benchmarking_the_robustness_of_referring_perception_models_under_pertur/)
+- [note](https://en.papernotes.org/ECCV2024/llm_evaluation/r2-bench_benchmarking_the_robustness_of_referring_perception_models_under_pertur/)
+
+**MERLiN: Single-Shot Material Estimation and Relighting for Photometric Stereo**
+
+- [解读](https://papernotes.org/ECCV2024/llm_evaluation/merlin_single-shot_material_estimation_and_relighting_for_photometric_stereo/)
+- [note](https://en.papernotes.org/ECCV2024/llm_evaluation/merlin_single-shot_material_estimation_and_relighting_for_photometric_stereo/)
+
+**Image-Feature Weak-to-Strong Consistency: An Enhanced Paradigm for Semi-supervised Learning**
+
+- [解读](https://papernotes.org/ECCV2024/llm_evaluation/image-feature_weak-to-strong_consistency_an_enhanced_paradigm_for_semi-supervise/)
+- [note](https://en.papernotes.org/ECCV2024/llm_evaluation/image-feature_weak-to-strong_consistency_an_enhanced_paradigm_for_semi-supervise/)
+
+**PetFace: A Large-Scale Dataset and Benchmark for Animal Identification**
+
+- [解读](https://papernotes.org/ECCV2024/llm_evaluation/petface_a_large-scale_dataset_and_benchmark_for_animal_identification/)
+- [note](https://en.papernotes.org/ECCV2024/llm_evaluation/petface_a_large-scale_dataset_and_benchmark_for_animal_identification/)
+
+**Spherical Linear Interpolation and Text-Anchoring for Zero-Shot Composed Image Retrieval**
+
+- [解读](https://papernotes.org/ECCV2024/llm_evaluation/spherical_linear_interpolation_and_text-anchoring_for_zero-shot_composed_image_r/)
+- [note](https://en.papernotes.org/ECCV2024/llm_evaluation/spherical_linear_interpolation_and_text-anchoring_for_zero-shot_composed_image_r/)
+
+**Distribution Alignment for Fully Test-Time Adaptation with Dynamic Online Data Streams**
+
+- [解读](https://papernotes.org/ECCV2024/llm_evaluation/distribution_alignment_for_fully_test-time_adaptation_with_dynamic_online_data_s/)
+- [note](https://en.papernotes.org/ECCV2024/llm_evaluation/distribution_alignment_for_fully_test-time_adaptation_with_dynamic_online_data_s/)
+
+**Deep Cost Ray Fusion for Sparse Depth Video Completion**
+
+- [解读](https://papernotes.org/ECCV2024/llm_evaluation/deep_cost_ray_fusion_for_sparse_depth_video_completion/)
+- [note](https://en.papernotes.org/ECCV2024/llm_evaluation/deep_cost_ray_fusion_for_sparse_depth_video_completion/)
+
+**Versatile Incremental Learning: Towards Class and Domain-Agnostic Incremental Learning**
+
+- [解读](https://papernotes.org/ECCV2024/llm_evaluation/versatile_incremental_learning_towards_class_and_domain-agnostic_incremental_lea/)
+- [note](https://en.papernotes.org/ECCV2024/llm_evaluation/versatile_incremental_learning_towards_class_and_domain-agnostic_incremental_lea/)
+
+<p align="right"><a href="#top">⬆ Back to top</a></p>
+
+---
+
+<a id="self_supervised"></a>
+
+## 🔄 Self-Supervised Learning · `self_supervised` · 19 papers
+
+**COHO: Context-Sensitive City-Scale Hierarchical Urban Layout Generation**
+
+- Paper: <https://arxiv.org/abs/2407.11294v1>
+- Code: <https://github.com/Arking1995/COHO>
+- [解读](https://papernotes.org/ECCV2024/self_supervised/coho_context-sensitive_city-scale_hierarchical_urban_layout_generation/)
+- [note](https://en.papernotes.org/ECCV2024/self_supervised/coho_context-sensitive_city-scale_hierarchical_urban_layout_generation/)
+
+**SCPNet: Unsupervised Cross-Modal Homography Estimation via Intra-modal Self-supervised Learning**
+
+- Paper: <https://arxiv.org/abs/2407.08148v1>
+- Code: <https://github.com/RM-Zhang/SCPNet>
+- [解读](https://papernotes.org/ECCV2024/self_supervised/scpnet_unsupervised_cross-modal_homography_estimation_via_intra-modal_self-super/)
+- [note](https://en.papernotes.org/ECCV2024/self_supervised/scpnet_unsupervised_cross-modal_homography_estimation_via_intra-modal_self-super/)
+
+**Formula-Supervised Visual-Geometric Pre-training**
+
+- Paper: <https://arxiv.org/abs/2409.13535v1>
+- Project: <https://ryosuke-yamada.github.io/fdsl-fsvgp/>
+- [解读](https://papernotes.org/ECCV2024/self_supervised/formula-supervised_visual-geometric_pre-training/)
+- [note](https://en.papernotes.org/ECCV2024/self_supervised/formula-supervised_visual-geometric_pre-training/)
+
+**Improving 2D Feature Representations by 3D-Aware Fine-Tuning**
+
+- Paper: <https://arxiv.org/abs/2407.20229v1>
+- Project: <https://ywyue.github.io/FiT3D>
+- [解读](https://papernotes.org/ECCV2024/self_supervised/improving_2d_feature_representations_by_3d-aware_fine-tuning/)
+- [note](https://en.papernotes.org/ECCV2024/self_supervised/improving_2d_feature_representations_by_3d-aware_fine-tuning/)
+
+**Exemplar-Free Continual Representation Learning via Learnable Drift Compensation**
+
+- Paper: <https://arxiv.org/abs/2407.08536v1>
+- [解读](https://papernotes.org/ECCV2024/self_supervised/exemplar-free_continual_representation_learning_via_learnable_drift_compensation/)
+- [note](https://en.papernotes.org/ECCV2024/self_supervised/exemplar-free_continual_representation_learning_via_learnable_drift_compensation/)
+
+**Rethinking Unsupervised Outlier Detection via Multiple Thresholding**
+
+- Paper: <https://arxiv.org/abs/2407.05382v2>
+- [解读](https://papernotes.org/ECCV2024/self_supervised/rethinking_unsupervised_outlier_detection_via_multiple_thresholding/)
+- [note](https://en.papernotes.org/ECCV2024/self_supervised/rethinking_unsupervised_outlier_detection_via_multiple_thresholding/)
+
+**FlowCon: Out-of-Distribution Detection Using Flow-Based Contrastive Learning**
+
+- Paper: <https://arxiv.org/abs/2407.03489v2>
+- [解读](https://papernotes.org/ECCV2024/self_supervised/flowcon_out-of-distribution_detection_using_flow-based_contrastive_learning/)
+- [note](https://en.papernotes.org/ECCV2024/self_supervised/flowcon_out-of-distribution_detection_using_flow-based_contrastive_learning/)
+
+**Adaptive Multi-head Contrastive Learning**
+
+- Paper: <https://arxiv.org/abs/2310.05615>
+- [解读](https://papernotes.org/ECCV2024/self_supervised/adaptive_multihead_contrastive_learning/)
+- [note](https://en.papernotes.org/ECCV2024/self_supervised/adaptive_multihead_contrastive_learning/)
+
+**MarineInst: A Foundation Model for Marine Image Analysis with Instance Visual Description**
+
+- [解读](https://papernotes.org/ECCV2024/self_supervised/marineinst_a_foundation_model_for_marine_image_analysis_with_instance_visual_des/)
+- [note](https://en.papernotes.org/ECCV2024/self_supervised/marineinst_a_foundation_model_for_marine_image_analysis_with_instance_visual_des/)
+
+**PromptCCD: Learning Gaussian Mixture Prompt Pool for Continual Category Discovery**
+
+- [解读](https://papernotes.org/ECCV2024/self_supervised/promptccd_learning_gaussian_mixture_prompt_pool_for_continual_category_discovery/)
+- [note](https://en.papernotes.org/ECCV2024/self_supervised/promptccd_learning_gaussian_mixture_prompt_pool_for_continual_category_discovery/)
+
+**ViC-MAE: Self-supervised Representation Learning from Images and Video with Contrastive Masked Autoencoders**
+
+- [解读](https://papernotes.org/ECCV2024/self_supervised/vic-mae_self-supervised_representation_learning_from_images_and_video_with_contr/)
+- [note](https://en.papernotes.org/ECCV2024/self_supervised/vic-mae_self-supervised_representation_learning_from_images_and_video_with_contr/)
+
+**Revisiting Supervision for Continual Representation Learning**
+
+- [解读](https://papernotes.org/ECCV2024/self_supervised/revisiting_supervision_for_continual_representation_learning/)
+- [note](https://en.papernotes.org/ECCV2024/self_supervised/revisiting_supervision_for_continual_representation_learning/)
+
+**When Do We Not Need Larger Vision Models?**
+
+- [解读](https://papernotes.org/ECCV2024/self_supervised/when_do_we_not_need_larger_vision_models/)
+- [note](https://en.papernotes.org/ECCV2024/self_supervised/when_do_we_not_need_larger_vision_models/)
+
+**Self-supervised Video Copy Localization with Regional Token Representation**
+
+- [解读](https://papernotes.org/ECCV2024/self_supervised/self-supervised_video_copy_localization_with_regional_token_representation/)
+- [note](https://en.papernotes.org/ECCV2024/self_supervised/self-supervised_video_copy_localization_with_regional_token_representation/)
+
+**InfMAE: A Foundation Model in the Infrared Modality**
+
+- [解读](https://papernotes.org/ECCV2024/self_supervised/infmae_a_foundation_model_in_the_infrared_modality/)
+- [note](https://en.papernotes.org/ECCV2024/self_supervised/infmae_a_foundation_model_in_the_infrared_modality/)
+
+**PosFormer: Recognizing Complex Handwritten Mathematical Expression with Position Forest Transformer**
+
+- [解读](https://papernotes.org/ECCV2024/self_supervised/posformer_recognizing_complex_handwritten_mathematical_expression_with_position_/)
+- [note](https://en.papernotes.org/ECCV2024/self_supervised/posformer_recognizing_complex_handwritten_mathematical_expression_with_position_/)
+
+**Efficient Image Pre-training with Siamese Cropped Masked Autoencoders**
+
+- [解读](https://papernotes.org/ECCV2024/self_supervised/efficient_image_pre-training_with_siamese_cropped_masked_autoencoders/)
+- [note](https://en.papernotes.org/ECCV2024/self_supervised/efficient_image_pre-training_with_siamese_cropped_masked_autoencoders/)
+
+**STSP: Spatial-Temporal Subspace Projection for Video Class-Incremental Learning**
+
+- [解读](https://papernotes.org/ECCV2024/self_supervised/stsp_spatial-temporal_subspace_projection_for_video_class-incremental_learning/)
+- [note](https://en.papernotes.org/ECCV2024/self_supervised/stsp_spatial-temporal_subspace_projection_for_video_class-incremental_learning/)
+
+**WeCromCL: Weakly Supervised Cross-Modality Contrastive Learning for Transcription-Only Supervised Text Spotting**
+
+- [解读](https://papernotes.org/ECCV2024/self_supervised/wecromcl_weakly_supervised_cross-modality_contrastive_learning_for_transcription/)
+- [note](https://en.papernotes.org/ECCV2024/self_supervised/wecromcl_weakly_supervised_cross-modality_contrastive_learning_for_transcription/)
+
+<p align="right"><a href="#top">⬆ Back to top</a></p>
+
+---
+
+<a id="localization_slam"></a>
+
+## 🧭 3D Localization & SLAM · `localization_slam` · 18 papers
+
+**Event-Based Mosaicing Bundle Adjustment**
+
+- Paper: <https://arxiv.org/abs/2409.07365v1>
+- Code: <https://github.com/tub-rip/emba>
+- [解读](https://papernotes.org/ECCV2024/localization_slam/event-based_mosaicing_bundle_adjustment/)
+- [note](https://en.papernotes.org/ECCV2024/localization_slam/event-based_mosaicing_bundle_adjustment/)
+
+**Deep Patch Visual SLAM**
+
+- Paper: <https://arxiv.org/abs/2408.01654v1>
+- Code: <https://github.com/princeton-vl/DPVO>
+- [解读](https://papernotes.org/ECCV2024/localization_slam/deep_patch_visual_slam/)
+- [note](https://en.papernotes.org/ECCV2024/localization_slam/deep_patch_visual_slam/)
+
+**6DGS: 6D Pose Estimation from a Single Image and a 3D Gaussian Splatting Model**
+
+- Paper: <https://arxiv.org/abs/2407.15484>
+- [解读](https://papernotes.org/ECCV2024/localization_slam/6dgs_6d_pose_estimation_from_a_single_image_and_a_3d_gaussia/)
+- [note](https://en.papernotes.org/ECCV2024/localization_slam/6dgs_6d_pose_estimation_from_a_single_image_and_a_3d_gaussia/)
+
+**SceneGraphLoc: Cross-Modal Coarse Visual Localization on 3D Scene Graphs**
+
+- Paper: <https://arxiv.org/abs/2404.00469v3>
+- [解读](https://papernotes.org/ECCV2024/localization_slam/scenegraphloc_cross-modal_coarse_visual_localization_on_3d_scene_graphs/)
+- [note](https://en.papernotes.org/ECCV2024/localization_slam/scenegraphloc_cross-modal_coarse_visual_localization_on_3d_scene_graphs/)
+
+**CG-SLAM: Efficient Dense RGB-D SLAM in a Consistent Uncertainty-Aware 3D Gaussian Field**
+
+- Paper: <https://arxiv.org/abs/2403.16095v1>
+- Project: <https://zju3dv.github.io/cg-slam>
+- [解读](https://papernotes.org/ECCV2024/localization_slam/cg-slam_efficient_dense_rgb-d_slam_in_a_consistent_uncertainty-aware_3d_gaussian/)
+- [note](https://en.papernotes.org/ECCV2024/localization_slam/cg-slam_efficient_dense_rgb-d_slam_in_a_consistent_uncertainty-aware_3d_gaussian/)
+
+**A Direct Approach to Viewing Graph Solvability**
+
+- [解读](https://papernotes.org/ECCV2024/localization_slam/a_direct_approach_to_viewing_graph_solvability/)
+- [note](https://en.papernotes.org/ECCV2024/localization_slam/a_direct_approach_to_viewing_graph_solvability/)
+
+**3D Congealing: 3D-Aware Image Alignment in the Wild**
+
+- [解读](https://papernotes.org/ECCV2024/localization_slam/3d_congealing_3d-aware_image_alignment_in_the_wild/)
+- [note](https://en.papernotes.org/ECCV2024/localization_slam/3d_congealing_3d-aware_image_alignment_in_the_wild/)
+
+**Track Everything Everywhere Fast and Robustly**
+
+- [解读](https://papernotes.org/ECCV2024/localization_slam/track_everything_everywhere_fast_and_robustly/)
+- [note](https://en.papernotes.org/ECCV2024/localization_slam/track_everything_everywhere_fast_and_robustly/)
+
+**Equi-GSPR: Equivariant SE(3) Graph Network Model for Sparse Point Cloud Registration**
+
+- [解读](https://papernotes.org/ECCV2024/localization_slam/equi-gspr_equivariant_se3_graph_network_model_for_sparse_point_cloud_registratio/)
+- [note](https://en.papernotes.org/ECCV2024/localization_slam/equi-gspr_equivariant_se3_graph_network_model_for_sparse_point_cloud_registratio/)
+
+**3D Single-Object Tracking in Point Clouds with High Temporal Variation**
+
+- [解读](https://papernotes.org/ECCV2024/localization_slam/3d_single-object_tracking_in_point_clouds_with_high_temporal_variation/)
+- [note](https://en.papernotes.org/ECCV2024/localization_slam/3d_single-object_tracking_in_point_clouds_with_high_temporal_variation/)
+
+**Power Variable Projection for Initialization-Free Large-Scale Bundle Adjustment**
+
+- [解读](https://papernotes.org/ECCV2024/localization_slam/power_variable_projection_for_initialization-free_large-scale_bundle_adjustment/)
+- [note](https://en.papernotes.org/ECCV2024/localization_slam/power_variable_projection_for_initialization-free_large-scale_bundle_adjustment/)
+
+**GaussReg: Fast 3D Registration with Gaussian Splatting**
+
+- [解读](https://papernotes.org/ECCV2024/localization_slam/gaussreg_fast_3d_registration_with_gaussian_splatting/)
+- [note](https://en.papernotes.org/ECCV2024/localization_slam/gaussreg_fast_3d_registration_with_gaussian_splatting/)
+
+**FastCAD: Real-Time CAD Retrieval and Alignment from Scans and Videos**
+
+- [解读](https://papernotes.org/ECCV2024/localization_slam/fastcad_real-time_cad_retrieval_and_alignment_from_scans_and_videos/)
+- [note](https://en.papernotes.org/ECCV2024/localization_slam/fastcad_real-time_cad_retrieval_and_alignment_from_scans_and_videos/)
+
+**The NeRFect Match: Exploring NeRF Features for Visual Localization**
+
+- [解读](https://papernotes.org/ECCV2024/localization_slam/the_nerfect_match_exploring_nerf_features_for_visual_localization/)
+- [note](https://en.papernotes.org/ECCV2024/localization_slam/the_nerfect_match_exploring_nerf_features_for_visual_localization/)
+
+**Omni6D: Large-Vocabulary 3D Object Dataset for Category-Level 6D Object Pose Estimation**
+
+- [解读](https://papernotes.org/ECCV2024/localization_slam/omni6d_large-vocabulary_3d_object_dataset_for_category-level_6d_object_pose_esti/)
+- [note](https://en.papernotes.org/ECCV2024/localization_slam/omni6d_large-vocabulary_3d_object_dataset_for_category-level_6d_object_pose_esti/)
+
+**I2-SLAM: Inverting Imaging Process for Robust Photorealistic Dense SLAM**
+
+- [解读](https://papernotes.org/ECCV2024/localization_slam/i2-slam_inverting_imaging_process_for_robust_photorealistic_dense_slam/)
+- [note](https://en.papernotes.org/ECCV2024/localization_slam/i2-slam_inverting_imaging_process_for_robust_photorealistic_dense_slam/)
+
+**Hyperion - A Fast, Versatile Symbolic Gaussian Belief Propagation Framework for Continuous-Time SLAM**
+
+- [解读](https://papernotes.org/ECCV2024/localization_slam/hyperion_-_a_fast_versatile_symbolic_gaussian_belief_propagation_framework_for_c/)
+- [note](https://en.papernotes.org/ECCV2024/localization_slam/hyperion_-_a_fast_versatile_symbolic_gaussian_belief_propagation_framework_for_c/)
+
+**SGS-SLAM: Semantic Gaussian Splatting for Neural Dense SLAM**
+
+- [解读](https://papernotes.org/ECCV2024/localization_slam/sgs-slam_semantic_gaussian_splatting_for_neural_dense_slam/)
+- [note](https://en.papernotes.org/ECCV2024/localization_slam/sgs-slam_semantic_gaussian_splatting_for_neural_dense_slam/)
 
 <p align="right"><a href="#top">⬆ Back to top</a></p>
 
@@ -3662,66 +4079,87 @@
 
 <a id="video_generation"></a>
 
-## 🎬 Video Generation · `video_generation` · 11 papers
+## 🎬 Video Generation · `video_generation` · 15 papers
 
 **MOFA-Video: Controllable Image Animation via Generative Motion Field Adaptions in Frozen Image-to-Video Diffusion Model**
 
 - Paper: <https://arxiv.org/abs/2405.20222v3>
 - Project: <https://myniuuu.github.io/MOFA_Video/>
-- [Chinese](https://papernotes.org/ECCV2024/video_generation/mofa-video_controllable_image_animation_via_generative_motion_field_adaptions_in/)
-- [English](https://en.papernotes.org/ECCV2024/video_generation/mofa-video_controllable_image_animation_via_generative_motion_field_adaptions_in/)
+- [解读](https://papernotes.org/ECCV2024/video_generation/mofa-video_controllable_image_animation_via_generative_motion_field_adaptions_in/)
+- [note](https://en.papernotes.org/ECCV2024/video_generation/mofa-video_controllable_image_animation_via_generative_motion_field_adaptions_in/)
+
+**Generative Camera Dolly: Extreme Monocular Dynamic Novel View Synthesis**
+
+- Paper: <https://arxiv.org/abs/2405.14868v2>
+- [解读](https://papernotes.org/ECCV2024/video_generation/generative_camera_dolly_extreme_monocular_dynamic_novel_view_synthesis/)
+- [note](https://en.papernotes.org/ECCV2024/video_generation/generative_camera_dolly_extreme_monocular_dynamic_novel_view_synthesis/)
 
 **VFusion3D: Learning Scalable 3D Generative Models from Video Diffusion Models**
 
 - Paper: <https://arxiv.org/abs/2403.12034v2>
-- [Chinese](https://papernotes.org/ECCV2024/video_generation/vfusion3d_learning_scalable_3d_generative_models_from_video_diffusion_models/)
-- [English](https://en.papernotes.org/ECCV2024/video_generation/vfusion3d_learning_scalable_3d_generative_models_from_video_diffusion_models/)
+- [解读](https://papernotes.org/ECCV2024/video_generation/vfusion3d_learning_scalable_3d_generative_models_from_video_diffusion_models/)
+- [note](https://en.papernotes.org/ECCV2024/video_generation/vfusion3d_learning_scalable_3d_generative_models_from_video_diffusion_models/)
 
 **FreeInit: Bridging Initialization Gap in Video Diffusion Models**
 
 - Paper: <https://arxiv.org/abs/2312.07537v2>
-- [Chinese](https://papernotes.org/ECCV2024/video_generation/freeinit_bridging_initialization_gap_in_video_diffusion_models/)
-- [English](https://en.papernotes.org/ECCV2024/video_generation/freeinit_bridging_initialization_gap_in_video_diffusion_models/)
+- [解读](https://papernotes.org/ECCV2024/video_generation/freeinit_bridging_initialization_gap_in_video_diffusion_models/)
+- [note](https://en.papernotes.org/ECCV2024/video_generation/freeinit_bridging_initialization_gap_in_video_diffusion_models/)
 
 **SV3D: Novel Multi-view Synthesis and 3D Generation from a Single Image Using Latent Video Diffusion**
 
-- [Chinese](https://papernotes.org/ECCV2024/video_generation/sv3d_novel_multi-view_synthesis_and_3d_generation_from_a_single_image_using_late/)
-- [English](https://en.papernotes.org/ECCV2024/video_generation/sv3d_novel_multi-view_synthesis_and_3d_generation_from_a_single_image_using_late/)
+- [解读](https://papernotes.org/ECCV2024/video_generation/sv3d_novel_multi-view_synthesis_and_3d_generation_from_a_single_image_using_late/)
+- [note](https://en.papernotes.org/ECCV2024/video_generation/sv3d_novel_multi-view_synthesis_and_3d_generation_from_a_single_image_using_late/)
 
 **PhysDreamer: Physics-Based Interaction with 3D Objects via Video Generation**
 
-- [Chinese](https://papernotes.org/ECCV2024/video_generation/physdreamer_physics-based_interaction_with_3d_objects_via_video_generation/)
-- [English](https://en.papernotes.org/ECCV2024/video_generation/physdreamer_physics-based_interaction_with_3d_objects_via_video_generation/)
+- [解读](https://papernotes.org/ECCV2024/video_generation/physdreamer_physics-based_interaction_with_3d_objects_via_video_generation/)
+- [note](https://en.papernotes.org/ECCV2024/video_generation/physdreamer_physics-based_interaction_with_3d_objects_via_video_generation/)
+
+**Evaluating Text-to-Visual Generation with Image-to-Text Generation**
+
+- [解读](https://papernotes.org/ECCV2024/video_generation/evaluating_text-to-visual_generation_with_image-to-text_generation/)
+- [note](https://en.papernotes.org/ECCV2024/video_generation/evaluating_text-to-visual_generation_with_image-to-text_generation/)
 
 **VIDEOSHOP: Localized Semantic Video Editing with Noise-Extrapolated Diffusion Inversion**
 
-- [Chinese](https://papernotes.org/ECCV2024/video_generation/videoshop_localized_semantic_video_editing_with_noise-extrapolated_diffusion_inv/)
-- [English](https://en.papernotes.org/ECCV2024/video_generation/videoshop_localized_semantic_video_editing_with_noise-extrapolated_diffusion_inv/)
+- [解读](https://papernotes.org/ECCV2024/video_generation/videoshop_localized_semantic_video_editing_with_noise-extrapolated_diffusion_inv/)
+- [note](https://en.papernotes.org/ECCV2024/video_generation/videoshop_localized_semantic_video_editing_with_noise-extrapolated_diffusion_inv/)
 
 **Exploring Pre-trained Text-to-Video Diffusion Models for Referring Video Object Segmentation**
 
-- [Chinese](https://papernotes.org/ECCV2024/video_generation/exploring_pre-trained_text-to-video_diffusion_models_for_referring_video_object_/)
-- [English](https://en.papernotes.org/ECCV2024/video_generation/exploring_pre-trained_text-to-video_diffusion_models_for_referring_video_object_/)
+- [解读](https://papernotes.org/ECCV2024/video_generation/exploring_pre-trained_text-to-video_diffusion_models_for_referring_video_object_/)
+- [note](https://en.papernotes.org/ECCV2024/video_generation/exploring_pre-trained_text-to-video_diffusion_models_for_referring_video_object_/)
 
-**SC4D: Sparse-Controlled Video-to-4D Generation and Motion Transfer**
+**BlazeBVD: Make Scale-Time Equalization Great Again for Blind Video Deflickering**
 
-- [Chinese](https://papernotes.org/ECCV2024/3d_vision/sc4d_sparse-controlled_video-to-4d_generation_and_motion_transfer/)
-- [English](https://en.papernotes.org/ECCV2024/3d_vision/sc4d_sparse-controlled_video-to-4d_generation_and_motion_transfer/)
+- [解读](https://papernotes.org/ECCV2024/video_generation/blazebvd_make_scale-time_equalization_great_again_for_blind_video_deflickering/)
+- [note](https://en.papernotes.org/ECCV2024/video_generation/blazebvd_make_scale-time_equalization_great_again_for_blind_video_deflickering/)
 
 **MagDiff: Multi-alignment Diffusion for High-Fidelity Video Generation and Editing**
 
-- [Chinese](https://papernotes.org/ECCV2024/video_generation/magdiff_multi-alignment_diffusion_for_high-fidelity_video_generation_and_editing/)
-- [English](https://en.papernotes.org/ECCV2024/video_generation/magdiff_multi-alignment_diffusion_for_high-fidelity_video_generation_and_editing/)
+- [解读](https://papernotes.org/ECCV2024/video_generation/magdiff_multi-alignment_diffusion_for_high-fidelity_video_generation_and_editing/)
+- [note](https://en.papernotes.org/ECCV2024/video_generation/magdiff_multi-alignment_diffusion_for_high-fidelity_video_generation_and_editing/)
+
+**DragAnything: Motion Control for Anything Using Entity Representation**
+
+- [解读](https://papernotes.org/ECCV2024/video_generation/draganything_motion_control_for_anything_using_entity_representation/)
+- [note](https://en.papernotes.org/ECCV2024/video_generation/draganything_motion_control_for_anything_using_entity_representation/)
+
+**Kalman-Inspired Feature Propagation for Video Face Super-Resolution**
+
+- [解读](https://papernotes.org/ECCV2024/video_generation/kalman-inspired_feature_propagation_for_video_face_super-resolution/)
+- [note](https://en.papernotes.org/ECCV2024/video_generation/kalman-inspired_feature_propagation_for_video_face_super-resolution/)
 
 **RealViformer: Investigating Attention for Real-World Video Super-Resolution**
 
-- [Chinese](https://papernotes.org/ECCV2024/video_generation/realviformer_investigating_attention_for_real-world_video_super-resolution/)
-- [English](https://en.papernotes.org/ECCV2024/video_generation/realviformer_investigating_attention_for_real-world_video_super-resolution/)
+- [解读](https://papernotes.org/ECCV2024/video_generation/realviformer_investigating_attention_for_real-world_video_super-resolution/)
+- [note](https://en.papernotes.org/ECCV2024/video_generation/realviformer_investigating_attention_for_real-world_video_super-resolution/)
 
 **DreamMotion: Space-Time Self-similar Score Distillation for Zero-Shot Video Editing**
 
-- [Chinese](https://papernotes.org/ECCV2024/video_generation/dreammotion_space-time_self-similar_score_distillation_for_zero-shot_video_editi/)
-- [English](https://en.papernotes.org/ECCV2024/video_generation/dreammotion_space-time_self-similar_score_distillation_for_zero-shot_video_editi/)
+- [解读](https://papernotes.org/ECCV2024/video_generation/dreammotion_space-time_self-similar_score_distillation_for_zero-shot_video_editi/)
+- [note](https://en.papernotes.org/ECCV2024/video_generation/dreammotion_space-time_self-similar_score_distillation_for_zero-shot_video_editi/)
 
 <p align="right"><a href="#top">⬆ Back to top</a></p>
 
@@ -3729,66 +4167,221 @@
 
 <a id="robotics"></a>
 
-## 🤖 Robotics & Embodied AI · `robotics` · 11 papers
+## 🤖 Robotics & Embodied AI · `robotics` · 14 papers
 
 **ReALFRED: An Embodied Instruction Following Benchmark in Photo-Realistic Environments**
 
 - Paper: <https://arxiv.org/abs/2407.18550v1>
-- [Chinese](https://papernotes.org/ECCV2024/robotics/realfred_an_embodied_instruction_following_benchmark_in_photo-realistic_environm/)
-- [English](https://en.papernotes.org/ECCV2024/robotics/realfred_an_embodied_instruction_following_benchmark_in_photo-realistic_environm/)
+- [解读](https://papernotes.org/ECCV2024/robotics/realfred_an_embodied_instruction_following_benchmark_in_photo-realistic_environm/)
+- [note](https://en.papernotes.org/ECCV2024/robotics/realfred_an_embodied_instruction_following_benchmark_in_photo-realistic_environm/)
+
+**Language-Driven 6-DoF Grasp Detection Using Negative Prompt Guidance**
+
+- Paper: <https://arxiv.org/abs/2407.13842v2>
+- Project: <https://airvlab.github.io/grasp-anything>
+- [解读](https://papernotes.org/ECCV2024/robotics/language-driven_6-dof_grasp_detection_using_negative_prompt_guidance/)
+- [note](https://en.papernotes.org/ECCV2024/robotics/language-driven_6-dof_grasp_detection_using_negative_prompt_guidance/)
 
 **SemGrasp : Semantic Grasp Generation via Language Aligned Discretization**
 
 - Paper: <https://arxiv.org/abs/2404.03590v1>
 - Project: <https://kailinli.github.io/SemGrasp>
-- [Chinese](https://papernotes.org/ECCV2024/robotics/semgrasp_semantic_grasp_generation_via_language_aligned_discretization/)
-- [English](https://en.papernotes.org/ECCV2024/robotics/semgrasp_semantic_grasp_generation_via_language_aligned_discretization/)
-
-**Octopus: Embodied Vision-Language Programmer from Environmental Feedback**
-
-- Paper: <https://arxiv.org/abs/2310.08588v2>
-- [Chinese](https://papernotes.org/ECCV2024/reinforcement_learning/octopus_embodied_vision-language_programmer_from_environmental_feedback/)
-- [English](https://en.papernotes.org/ECCV2024/reinforcement_learning/octopus_embodied_vision-language_programmer_from_environmental_feedback/)
+- [解读](https://papernotes.org/ECCV2024/robotics/semgrasp_semantic_grasp_generation_via_language_aligned_discretization/)
+- [note](https://en.papernotes.org/ECCV2024/robotics/semgrasp_semantic_grasp_generation_via_language_aligned_discretization/)
 
 **QUAR-VLA: Vision-Language-Action Model for Quadruped Robots**
 
-- [Chinese](https://papernotes.org/ECCV2024/robotics/quar-vla_vision-language-action_model_for_quadruped_robots/)
-- [English](https://en.papernotes.org/ECCV2024/robotics/quar-vla_vision-language-action_model_for_quadruped_robots/)
+- [解读](https://papernotes.org/ECCV2024/robotics/quar-vla_vision-language-action_model_for_quadruped_robots/)
+- [note](https://en.papernotes.org/ECCV2024/robotics/quar-vla_vision-language-action_model_for_quadruped_robots/)
 
 **LLM as Copilot for Coarse-Grained Vision-and-Language Navigation**
 
-- [Chinese](https://papernotes.org/ECCV2024/robotics/llm_as_copilot_for_coarse-grained_vision-and-language_navigation/)
-- [English](https://en.papernotes.org/ECCV2024/robotics/llm_as_copilot_for_coarse-grained_vision-and-language_navigation/)
+- [解读](https://papernotes.org/ECCV2024/robotics/llm_as_copilot_for_coarse-grained_vision-and-language_navigation/)
+- [note](https://en.papernotes.org/ECCV2024/robotics/llm_as_copilot_for_coarse-grained_vision-and-language_navigation/)
+
+**See and Think: Embodied Agent in Virtual Environment**
+
+- [解读](https://papernotes.org/ECCV2024/robotics/see_and_think_embodied_agent_in_virtual_environment/)
+- [note](https://en.papernotes.org/ECCV2024/robotics/see_and_think_embodied_agent_in_virtual_environment/)
+
+**Hierarchically Structured Neural Bones for Reconstructing Animatable Objects from Casual Videos**
+
+- [解读](https://papernotes.org/ECCV2024/robotics/hierarchically_structured_neural_bones_for_reconstructing_animatable_objects_fro/)
+- [note](https://en.papernotes.org/ECCV2024/robotics/hierarchically_structured_neural_bones_for_reconstructing_animatable_objects_fro/)
 
 **Prioritized Semantic Learning for Zero-Shot Instance Navigation**
 
-- [Chinese](https://papernotes.org/ECCV2024/robotics/prioritized_semantic_learning_for_zero-shot_instance_navigation/)
-- [English](https://en.papernotes.org/ECCV2024/robotics/prioritized_semantic_learning_for_zero-shot_instance_navigation/)
+- [解读](https://papernotes.org/ECCV2024/robotics/prioritized_semantic_learning_for_zero-shot_instance_navigation/)
+- [note](https://en.papernotes.org/ECCV2024/robotics/prioritized_semantic_learning_for_zero-shot_instance_navigation/)
 
 **DISCO: Embodied Navigation and Interaction via Differentiable Scene Semantics and Dual-Level Control**
 
-- [Chinese](https://papernotes.org/ECCV2024/robotics/disco_embodied_navigation_and_interaction_via_differentiable_scene_semantics_and/)
-- [English](https://en.papernotes.org/ECCV2024/robotics/disco_embodied_navigation_and_interaction_via_differentiable_scene_semantics_and/)
+- [解读](https://papernotes.org/ECCV2024/robotics/disco_embodied_navigation_and_interaction_via_differentiable_scene_semantics_and/)
+- [note](https://en.papernotes.org/ECCV2024/robotics/disco_embodied_navigation_and_interaction_via_differentiable_scene_semantics_and/)
+
+**AFF-ttention! Affordances and Attention Models for Short-Term Object Interaction Anticipation**
+
+- [解读](https://papernotes.org/ECCV2024/robotics/aff-ttention_affordances_and_attention_models_for_short-term_object_interaction_/)
+- [note](https://en.papernotes.org/ECCV2024/robotics/aff-ttention_affordances_and_attention_models_for_short-term_object_interaction_/)
 
 **GraspXL: Generating Grasping Motions for Diverse Objects at Scale**
 
-- [Chinese](https://papernotes.org/ECCV2024/robotics/graspxl_generating_grasping_motions_for_diverse_objects_at_scale/)
-- [English](https://en.papernotes.org/ECCV2024/robotics/graspxl_generating_grasping_motions_for_diverse_objects_at_scale/)
+- [解读](https://papernotes.org/ECCV2024/robotics/graspxl_generating_grasping_motions_for_diverse_objects_at_scale/)
+- [note](https://en.papernotes.org/ECCV2024/robotics/graspxl_generating_grasping_motions_for_diverse_objects_at_scale/)
 
 **An Economic Framework for 6-DoF Grasp Detection**
 
-- [Chinese](https://papernotes.org/ECCV2024/robotics/an_economic_framework_for_6-dof_grasp_detection/)
-- [English](https://en.papernotes.org/ECCV2024/robotics/an_economic_framework_for_6-dof_grasp_detection/)
+- [解读](https://papernotes.org/ECCV2024/robotics/an_economic_framework_for_6-dof_grasp_detection/)
+- [note](https://en.papernotes.org/ECCV2024/robotics/an_economic_framework_for_6-dof_grasp_detection/)
 
 **Decomposed Vector-Quantized Variational Autoencoder for Human Grasp Generation**
 
-- [Chinese](https://papernotes.org/ECCV2024/robotics/decomposed_vector-quantized_variational_autoencoder_for_human_grasp_generation/)
-- [English](https://en.papernotes.org/ECCV2024/robotics/decomposed_vector-quantized_variational_autoencoder_for_human_grasp_generation/)
+- [解读](https://papernotes.org/ECCV2024/robotics/decomposed_vector-quantized_variational_autoencoder_for_human_grasp_generation/)
+- [note](https://en.papernotes.org/ECCV2024/robotics/decomposed_vector-quantized_variational_autoencoder_for_human_grasp_generation/)
 
 **Learning Cross-Hand Policies of High-DOF Reaching and Grasping**
 
-- [Chinese](https://papernotes.org/ECCV2024/robotics/learning_cross-hand_policies_of_high-dof_reaching_and_grasping/)
-- [English](https://en.papernotes.org/ECCV2024/robotics/learning_cross-hand_policies_of_high-dof_reaching_and_grasping/)
+- [解读](https://papernotes.org/ECCV2024/robotics/learning_cross-hand_policies_of_high-dof_reaching_and_grasping/)
+- [note](https://en.papernotes.org/ECCV2024/robotics/learning_cross-hand_policies_of_high-dof_reaching_and_grasping/)
+
+<p align="right"><a href="#top">⬆ Back to top</a></p>
+
+---
+
+<a id="llm_nlp"></a>
+
+## 💬 LLM (Other) · `llm_nlp` · 12 papers
+
+**BI-MDRG: Bridging Image History in Multimodal Dialogue Response Generation**
+
+- Paper: <https://arxiv.org/abs/2408.05926v1>
+- [解读](https://papernotes.org/ECCV2024/llm_nlp/bi-mdrg_bridging_image_history_in_multimodal_dialogue_response_generation/)
+- [note](https://en.papernotes.org/ECCV2024/llm_nlp/bi-mdrg_bridging_image_history_in_multimodal_dialogue_response_generation/)
+
+**Cultural Value Differences of LLMs: Prompt, Language, and Model Size**
+
+- Paper: <https://arxiv.org/abs/2407.16891>
+- [解读](https://papernotes.org/ECCV2024/llm_nlp/cultural_value_differences_llms/)
+- [note](https://en.papernotes.org/ECCV2024/llm_nlp/cultural_value_differences_llms/)
+
+**AdaCLIP: Adapting CLIP with Hybrid Learnable Prompts for Zero-Shot Anomaly Detection**
+
+- Paper: <https://arxiv.org/abs/2407.15795>
+- [解读](https://papernotes.org/ECCV2024/llm_nlp/adaclip_adapting_clip_with_hybrid_learnable_prompts_for_zero/)
+- [note](https://en.papernotes.org/ECCV2024/llm_nlp/adaclip_adapting_clip_with_hybrid_learnable_prompts_for_zero/)
+
+**SLIMER: Show Less, Instruct More - Enriching Prompts with Definitions and Guidelines for Zero-Shot NER**
+
+- Paper: <https://arxiv.org/abs/2407.01272>
+- [解读](https://papernotes.org/ECCV2024/llm_nlp/slimer_zero_shot_ner/)
+- [note](https://en.papernotes.org/ECCV2024/llm_nlp/slimer_zero_shot_ner/)
+
+**FreestyleRet: Retrieving Images from Style-Diversified Queries**
+
+- Paper: <https://arxiv.org/abs/2312.02428v2>
+- [解读](https://papernotes.org/ECCV2024/llm_nlp/freestyleret_retrieving_images_from_style-diversified_queries/)
+- [note](https://en.papernotes.org/ECCV2024/llm_nlp/freestyleret_retrieving_images_from_style-diversified_queries/)
+
+**🐱 FunQA: Towards Surprising Video Comprehension**
+
+- Paper: <https://arxiv.org/abs/2306.14899v2>
+- [解读](https://papernotes.org/ECCV2024/llm_nlp/funqa_towards_surprising_video_comprehension/)
+- [note](https://en.papernotes.org/ECCV2024/llm_nlp/funqa_towards_surprising_video_comprehension/)
+
+**PromptIQA: Boosting the Performance and Generalization for No-Reference Image Quality Assessment via Prompts**
+
+- [解读](https://papernotes.org/ECCV2024/llm_nlp/promptiqa_boosting_the_performance_and_generalization_for_no-reference_image_qua/)
+- [note](https://en.papernotes.org/ECCV2024/llm_nlp/promptiqa_boosting_the_performance_and_generalization_for_no-reference_image_qua/)
+
+**RoadPainter: Points Are Ideal Navigators for Topology TransformER**
+
+- [解读](https://papernotes.org/ECCV2024/llm_nlp/roadpainter_points_are_ideal_navigators_for_topology_transformer/)
+- [note](https://en.papernotes.org/ECCV2024/llm_nlp/roadpainter_points_are_ideal_navigators_for_topology_transformer/)
+
+**APL: Anchor-Based Prompt Learning for One-Stage Weakly Supervised Referring Expression Comprehension**
+
+- [解读](https://papernotes.org/ECCV2024/llm_nlp/apl_anchor-based_prompt_learning_for_one-stage_weakly_supervised_referring_expre/)
+- [note](https://en.papernotes.org/ECCV2024/llm_nlp/apl_anchor-based_prompt_learning_for_one-stage_weakly_supervised_referring_expre/)
+
+**Propose, Assess, Search: Harnessing LLMs for Goal-Oriented Planning in Instructional Videos**
+
+- [解读](https://papernotes.org/ECCV2024/llm_nlp/propose_assess_search_harnessing_llms_for_goal-oriented_planning_in_instructiona/)
+- [note](https://en.papernotes.org/ECCV2024/llm_nlp/propose_assess_search_harnessing_llms_for_goal-oriented_planning_in_instructiona/)
+
+**Stripe Observation Guided Inference Cost-Free Attention Mechanism**
+
+- [解读](https://papernotes.org/ECCV2024/llm_nlp/stripe_observation_guided_inference_cost-free_attention_mechanism/)
+- [note](https://en.papernotes.org/ECCV2024/llm_nlp/stripe_observation_guided_inference_cost-free_attention_mechanism/)
+
+**Reprojection Errors as Prompts for Efficient Scene Coordinate Regression**
+
+- [解读](https://papernotes.org/ECCV2024/llm_nlp/reprojection_errors_as_prompts_for_efficient_scene_coordinate_regression/)
+- [note](https://en.papernotes.org/ECCV2024/llm_nlp/reprojection_errors_as_prompts_for_efficient_scene_coordinate_regression/)
+
+<p align="right"><a href="#top">⬆ Back to top</a></p>
+
+---
+
+<a id="depth_stereo"></a>
+
+## 📏 3D Depth & Stereo · `depth_stereo` · 11 papers
+
+**Improving Domain Generalization in Self-supervised Monocular Depth Estimation via Stabilized Adversarial Training**
+
+- Paper: <https://arxiv.org/abs/2411.02149v2>
+- [解读](https://papernotes.org/ECCV2024/depth_stereo/improving_domain_generalization_in_self-supervised_monocular_depth_estimation_vi/)
+- [note](https://en.papernotes.org/ECCV2024/depth_stereo/improving_domain_generalization_in_self-supervised_monocular_depth_estimation_vi/)
+
+**Temporally Consistent Stereo Matching**
+
+- Paper: <https://arxiv.org/abs/2407.11950v1>
+- [解读](https://papernotes.org/ECCV2024/depth_stereo/temporally_consistent_stereo_matching/)
+- [note](https://en.papernotes.org/ECCV2024/depth_stereo/temporally_consistent_stereo_matching/)
+
+**SpectraM-PS: Spectrally Multiplexed Photometric Stereo Under Unknown Spectral Composition**
+
+- [解读](https://papernotes.org/ECCV2024/depth_stereo/spectram-ps_spectrally_multiplexed_photometric_stereo_under_unknown_spectral_com/)
+- [note](https://en.papernotes.org/ECCV2024/depth_stereo/spectram-ps_spectrally_multiplexed_photometric_stereo_under_unknown_spectral_com/)
+
+**ProDepth: Boosting Self-supervised Multi-frame Monocular Depth with Probabilistic Fusion**
+
+- [解读](https://papernotes.org/ECCV2024/depth_stereo/prodepth_boosting_self-supervised_multi-frame_monocular_depth_with_probabilistic/)
+- [note](https://en.papernotes.org/ECCV2024/depth_stereo/prodepth_boosting_self-supervised_multi-frame_monocular_depth_with_probabilistic/)
+
+**FutureDepth: Learning to Predict the Future Improves Video Depth Estimation**
+
+- [解读](https://papernotes.org/ECCV2024/depth_stereo/futuredepth_learning_to_predict_the_future_improves_video_depth_estimation/)
+- [note](https://en.papernotes.org/ECCV2024/depth_stereo/futuredepth_learning_to_predict_the_future_improves_video_depth_estimation/)
+
+**DiffusionDepth: Diffusion Denoising Approach for Monocular Depth Estimation**
+
+- [解读](https://papernotes.org/ECCV2024/depth_stereo/diffusiondepth_diffusion_denoising_approach_for_monocular_depth_estimation/)
+- [note](https://en.papernotes.org/ECCV2024/depth_stereo/diffusiondepth_diffusion_denoising_approach_for_monocular_depth_estimation/)
+
+**SEDiff: Structure Extraction for Domain Adaptive Depth Estimation via Denoising Diffusion Models**
+
+- [解读](https://papernotes.org/ECCV2024/depth_stereo/sediff_structure_extraction_for_domain_adaptive_depth_estimation_via_denoising_d/)
+- [note](https://en.papernotes.org/ECCV2024/depth_stereo/sediff_structure_extraction_for_domain_adaptive_depth_estimation_via_denoising_d/)
+
+**Binomial Self-Compensation for Motion Error in Dynamic 3D Scanning**
+
+- [解读](https://papernotes.org/ECCV2024/depth_stereo/binomial_self-compensation_for_motion_error_in_dynamic_3d_scanning/)
+- [note](https://en.papernotes.org/ECCV2024/depth_stereo/binomial_self-compensation_for_motion_error_in_dynamic_3d_scanning/)
+
+**GeoWizard: Unleashing the Diffusion Priors for 3D Geometry Estimation from a Single Image**
+
+- [解读](https://papernotes.org/ECCV2024/depth_stereo/geowizard_unleashing_the_diffusion_priors_for_3d_geometry_estimation_from_a_sing/)
+- [note](https://en.papernotes.org/ECCV2024/depth_stereo/geowizard_unleashing_the_diffusion_priors_for_3d_geometry_estimation_from_a_sing/)
+
+**Diffusion Models for Monocular Depth Estimation: Overcoming Challenging Conditions**
+
+- [解读](https://papernotes.org/ECCV2024/depth_stereo/diffusion_models_for_monocular_depth_estimation_overcoming_challenging_condition/)
+- [note](https://en.papernotes.org/ECCV2024/depth_stereo/diffusion_models_for_monocular_depth_estimation_overcoming_challenging_condition/)
+
+**High-Precision Self-supervised Monocular Depth Estimation with Rich-Resource Prior**
+
+- [解读](https://papernotes.org/ECCV2024/depth_stereo/high-precision_self-supervised_monocular_depth_estimation_with_rich-resource_pri/)
+- [note](https://en.papernotes.org/ECCV2024/depth_stereo/high-precision_self-supervised_monocular_depth_estimation_with_rich-resource_pri/)
 
 <p align="right"><a href="#top">⬆ Back to top</a></p>
 
@@ -3801,47 +4394,44 @@
 **Learning to Obstruct Few-Shot Image Classification over Restricted Classes**
 
 - Paper: <https://arxiv.org/abs/2409.19210v1>
-- [Chinese](https://papernotes.org/ECCV2024/llm_pretraining/learning_to_obstruct_few-shot_image_classification_over_restricted_classes/)
-- [English](https://en.papernotes.org/ECCV2024/llm_pretraining/learning_to_obstruct_few-shot_image_classification_over_restricted_classes/)
-
-**Anytime Continual Learning for Open Vocabulary Classification**
-
-- Paper: <https://arxiv.org/abs/2409.08518>
-- [Chinese](https://papernotes.org/ECCV2024/model_compression/anytime_continual_learning_for_open_vocabulary_classification/)
-- [English](https://en.papernotes.org/ECCV2024/model_compression/anytime_continual_learning_for_open_vocabulary_classification/)
+- [解读](https://papernotes.org/ECCV2024/llm_pretraining/learning_to_obstruct_few-shot_image_classification_over_restricted_classes/)
+- [note](https://en.papernotes.org/ECCV2024/llm_pretraining/learning_to_obstruct_few-shot_image_classification_over_restricted_classes/)
 
 **Scaling Backwards: Minimal Synthetic Pre-Training?**
 
 - Paper: <https://arxiv.org/abs/2408.00677v2>
-- [Chinese](https://papernotes.org/ECCV2024/llm_pretraining/scaling_backwards_minimal_synthetic_pre-training/)
-- [English](https://en.papernotes.org/ECCV2024/llm_pretraining/scaling_backwards_minimal_synthetic_pre-training/)
+- [解读](https://papernotes.org/ECCV2024/llm_pretraining/scaling_backwards_minimal_synthetic_pre-training/)
+- [note](https://en.papernotes.org/ECCV2024/llm_pretraining/scaling_backwards_minimal_synthetic_pre-training/)
 
-**SIGMA: Sinkhorn-Guided Masked Video Modeling**
+**DragAPart: Learning a Part-Level Motion Prior for Articulated Objects**
 
-- Paper: <https://arxiv.org/abs/2407.15447v1>
-- Project: <https://quva-lab.github.io/SIGMA>
-- [Chinese](https://papernotes.org/ECCV2024/llm_evaluation/sigma_sinkhorn-guided_masked_video_modeling/)
-- [English](https://en.papernotes.org/ECCV2024/llm_evaluation/sigma_sinkhorn-guided_masked_video_modeling/)
+- [解读](https://papernotes.org/ECCV2024/llm_pretraining/dragapart_learning_a_part-level_motion_prior_for_articulated_objects/)
+- [note](https://en.papernotes.org/ECCV2024/llm_pretraining/dragapart_learning_a_part-level_motion_prior_for_articulated_objects/)
 
-**POA: Pre-training Once for Models of All Sizes**
+**Prompting Language-Informed Distribution for Compositional Zero-Shot Learning**
 
-- [Chinese](https://papernotes.org/ECCV2024/interpretability/poa_pre-training_once_for_models_of_all_sizes/)
-- [English](https://en.papernotes.org/ECCV2024/interpretability/poa_pre-training_once_for_models_of_all_sizes/)
+- [解读](https://papernotes.org/ECCV2024/llm_pretraining/prompting_language-informed_distribution_for_compositional_zero-shot_learning/)
+- [note](https://en.papernotes.org/ECCV2024/llm_pretraining/prompting_language-informed_distribution_for_compositional_zero-shot_learning/)
 
-**DreamLIP: Language-Image Pre-training with Long Captions**
+**I Can&apos;t Believe It&apos;s Not Scene Flow!**
 
-- [Chinese](https://papernotes.org/ECCV2024/segmentation/dreamlip_language-image_pre-training_with_long_captions/)
-- [English](https://en.papernotes.org/ECCV2024/segmentation/dreamlip_language-image_pre-training_with_long_captions/)
+- [解读](https://papernotes.org/ECCV2024/llm_pretraining/i_canapost_believe_itaposs_not_scene_flow/)
+- [note](https://en.papernotes.org/ECCV2024/llm_pretraining/i_canapost_believe_itaposs_not_scene_flow/)
 
 **PreLAR: World Model Pre-training with Learnable Action Representation**
 
-- [Chinese](https://papernotes.org/ECCV2024/llm_pretraining/prelar_world_model_pre-training_with_learnable_action_representation/)
-- [English](https://en.papernotes.org/ECCV2024/llm_pretraining/prelar_world_model_pre-training_with_learnable_action_representation/)
+- [解读](https://papernotes.org/ECCV2024/llm_pretraining/prelar_world_model_pre-training_with_learnable_action_representation/)
+- [note](https://en.papernotes.org/ECCV2024/llm_pretraining/prelar_world_model_pre-training_with_learnable_action_representation/)
 
-**SLAck: Semantic, Location, and Appearance Aware Open-Vocabulary Tracking**
+**Plan, Posture and Go: Towards Open-Vocabulary Text-to-Motion Generation**
 
-- [Chinese](https://papernotes.org/ECCV2024/video_understanding/slack_semantic_location_and_appearance_aware_open-vocabulary_tracking/)
-- [English](https://en.papernotes.org/ECCV2024/video_understanding/slack_semantic_location_and_appearance_aware_open-vocabulary_tracking/)
+- [解读](https://papernotes.org/ECCV2024/llm_pretraining/plan_posture_and_go_towards_open-vocabulary_text-to-motion_generation/)
+- [note](https://en.papernotes.org/ECCV2024/llm_pretraining/plan_posture_and_go_towards_open-vocabulary_text-to-motion_generation/)
+
+**Cross-Domain Learning for Video Anomaly Detection with Limited Supervision**
+
+- [解读](https://papernotes.org/ECCV2024/llm_pretraining/cross-domain_learning_for_video_anomaly_detection_with_limited_supervision/)
+- [note](https://en.papernotes.org/ECCV2024/llm_pretraining/cross-domain_learning_for_video_anomaly_detection_with_limited_supervision/)
 
 <p align="right"><a href="#top">⬆ Back to top</a></p>
 
@@ -3854,83 +4444,44 @@
 **Beat-It: Beat-Synchronized Multi-condition 3D Dance Generation**
 
 - Paper: <https://arxiv.org/abs/2407.07554v1>
-- [Chinese](https://papernotes.org/ECCV2024/audio_speech/beat-it_beat-synchronized_multi-condition_3d_dance_generation/)
-- [English](https://en.papernotes.org/ECCV2024/audio_speech/beat-it_beat-synchronized_multi-condition_3d_dance_generation/)
+- [解读](https://papernotes.org/ECCV2024/audio_speech/beat-it_beat-synchronized_multi-condition_3d_dance_generation/)
+- [note](https://en.papernotes.org/ECCV2024/audio_speech/beat-it_beat-synchronized_multi-condition_3d_dance_generation/)
+
+**Action2Sound: Ambient-Aware Generation of Action Sounds from Egocentric Videos**
+
+- Paper: <https://arxiv.org/abs/2406.09272>
+- [解读](https://papernotes.org/ECCV2024/audio_speech/action2sound_ambientaware_generation_of_action_sounds_from_e/)
+- [note](https://en.papernotes.org/ECCV2024/audio_speech/action2sound_ambientaware_generation_of_action_sounds_from_e/)
 
 **Listen to Look Into the Future: Audio-Visual Egocentric Gaze Anticipation**
 
-- [Chinese](https://papernotes.org/ECCV2024/audio_speech/listen_to_look_into_the_future_audio-visual_egocentric_gaze_anticipation/)
-- [English](https://en.papernotes.org/ECCV2024/audio_speech/listen_to_look_into_the_future_audio-visual_egocentric_gaze_anticipation/)
+- [解读](https://papernotes.org/ECCV2024/audio_speech/listen_to_look_into_the_future_audio-visual_egocentric_gaze_anticipation/)
+- [note](https://en.papernotes.org/ECCV2024/audio_speech/listen_to_look_into_the_future_audio-visual_egocentric_gaze_anticipation/)
 
 **Label-Anticipated Event Disentanglement for Audio-Visual Video Parsing**
 
-- [Chinese](https://papernotes.org/ECCV2024/audio_speech/label-anticipated_event_disentanglement_for_audio-visual_video_parsing/)
-- [English](https://en.papernotes.org/ECCV2024/audio_speech/label-anticipated_event_disentanglement_for_audio-visual_video_parsing/)
+- [解读](https://papernotes.org/ECCV2024/audio_speech/label-anticipated_event_disentanglement_for_audio-visual_video_parsing/)
+- [note](https://en.papernotes.org/ECCV2024/audio_speech/label-anticipated_event_disentanglement_for_audio-visual_video_parsing/)
 
 **CoLeaF: A Contrastive-Collaborative Learning Framework for Weakly Supervised Audio-Visual Video Parsing**
 
-- [Chinese](https://papernotes.org/ECCV2024/audio_speech/coleaf_a_contrastive-collaborative_learning_framework_for_weakly_supervised_audi/)
-- [English](https://en.papernotes.org/ECCV2024/audio_speech/coleaf_a_contrastive-collaborative_learning_framework_for_weakly_supervised_audi/)
+- [解读](https://papernotes.org/ECCV2024/audio_speech/coleaf_a_contrastive-collaborative_learning_framework_for_weakly_supervised_audi/)
+- [note](https://en.papernotes.org/ECCV2024/audio_speech/coleaf_a_contrastive-collaborative_learning_framework_for_weakly_supervised_audi/)
+
+**ControlLLM: Augment Language Models with Tools by Searching on Graphs**
+
+- [解读](https://papernotes.org/ECCV2024/audio_speech/controlllm_augment_language_models_with_tools_by_searching_on_graphs/)
+- [note](https://en.papernotes.org/ECCV2024/audio_speech/controlllm_augment_language_models_with_tools_by_searching_on_graphs/)
 
 **Siamese Vision Transformers are Scalable Audio-Visual Learners**
 
-- [Chinese](https://papernotes.org/ECCV2024/audio_speech/siamese_vision_transformers_are_scalable_audio-visual_learners/)
-- [English](https://en.papernotes.org/ECCV2024/audio_speech/siamese_vision_transformers_are_scalable_audio-visual_learners/)
+- [解读](https://papernotes.org/ECCV2024/audio_speech/siamese_vision_transformers_are_scalable_audio-visual_learners/)
+- [note](https://en.papernotes.org/ECCV2024/audio_speech/siamese_vision_transformers_are_scalable_audio-visual_learners/)
 
-**Learning Trimodal Relation for Audio-Visual Question Answering with Missing Modality**
+**Latent-INR: A Flexible Framework for Implicit Representations of Videos with Discriminative Semantics**
 
-- [Chinese](https://papernotes.org/ECCV2024/image_generation/learning_trimodal_relation_for_audio-visual_question_answering_with_missing_moda/)
-- [English](https://en.papernotes.org/ECCV2024/image_generation/learning_trimodal_relation_for_audio-visual_question_answering_with_missing_moda/)
-
-**Mutual Learning for Acoustic Matching and Dereverberation via Visual Scene-Driven Diffusion**
-
-- [Chinese](https://papernotes.org/ECCV2024/image_generation/mutual_learning_for_acoustic_matching_and_dereverberation_via_visual_scene-drive/)
-- [English](https://en.papernotes.org/ECCV2024/image_generation/mutual_learning_for_acoustic_matching_and_dereverberation_via_visual_scene-drive/)
-
-**Spherical World-Locking for Audio-Visual Localization in Egocentric Videos**
-
-- [Chinese](https://papernotes.org/ECCV2024/video_understanding/spherical_world-locking_for_audio-visual_localization_in_egocentric_videos/)
-- [English](https://en.papernotes.org/ECCV2024/video_understanding/spherical_world-locking_for_audio-visual_localization_in_egocentric_videos/)
-
-<p align="right"><a href="#top">⬆ Back to top</a></p>
-
----
-
-<a id="vlm_reasoning"></a>
-
-## 🧠 VLM Reasoning · `vlm_reasoning` · 6 papers
-
-**VISA: Reasoning Video Object Segmentation via Large Language Models**
-
-- Paper: <https://arxiv.org/abs/2407.11325v1>
-- Code: <https://github.com/cilinyan/VISA>
-- [Chinese](https://papernotes.org/ECCV2024/segmentation/visa_reasoning_video_object_segmentation_via_large_language_models/)
-- [English](https://en.papernotes.org/ECCV2024/segmentation/visa_reasoning_video_object_segmentation_via_large_language_models/)
-
-**TimeCraft: Navigate Weakly-Supervised Temporal Grounded Video Question Answering via Bi-directional Reasoning**
-
-- [Chinese](https://papernotes.org/ECCV2024/video_understanding/timecraft_navigate_weakly-supervised_temporal_grounded_video_question_answering_/)
-- [English](https://en.papernotes.org/ECCV2024/video_understanding/timecraft_navigate_weakly-supervised_temporal_grounded_video_question_answering_/)
-
-**NavGPT-2: Unleashing Navigational Reasoning Capability for Large Vision-Language Models**
-
-- [Chinese](https://papernotes.org/ECCV2024/vlm_reasoning/navgpt-2_unleashing_navigational_reasoning_capability_for_large_vision-language_/)
-- [English](https://en.papernotes.org/ECCV2024/vlm_reasoning/navgpt-2_unleashing_navigational_reasoning_capability_for_large_vision-language_/)
-
-**Learning Chain of Counterfactual Thought for Bias-Robust Vision-Language Reasoning**
-
-- [Chinese](https://papernotes.org/ECCV2024/causal_inference/learning_chain_of_counterfactual_thought_for_bias-robust_vision-language_reasoni/)
-- [English](https://en.papernotes.org/ECCV2024/causal_inference/learning_chain_of_counterfactual_thought_for_bias-robust_vision-language_reasoni/)
-
-**See and Think: Embodied Agent in Virtual Environment**
-
-- [Chinese](https://papernotes.org/ECCV2024/robotics/see_and_think_embodied_agent_in_virtual_environment/)
-- [English](https://en.papernotes.org/ECCV2024/robotics/see_and_think_embodied_agent_in_virtual_environment/)
-
-**ScanReason: Empowering 3D Visual Grounding with Reasoning Capabilities**
-
-- [Chinese](https://papernotes.org/ECCV2024/3d_vision/scanreason_empowering_3d_visual_grounding_with_reasoning_capabilities/)
-- [English](https://en.papernotes.org/ECCV2024/3d_vision/scanreason_empowering_3d_visual_grounding_with_reasoning_capabilities/)
+- [解读](https://papernotes.org/ECCV2024/audio_speech/latent-inr_a_flexible_framework_for_implicit_representations_of_videos_with_disc/)
+- [note](https://en.papernotes.org/ECCV2024/audio_speech/latent-inr_a_flexible_framework_for_implicit_representations_of_videos_with_disc/)
 
 <p align="right"><a href="#top">⬆ Back to top</a></p>
 
@@ -3938,42 +4489,198 @@
 
 <a id="remote_sensing"></a>
 
-## 🛰️ Remote Sensing · `remote_sensing` · 6 papers
-
-**SCPNet: Unsupervised Cross-Modal Homography Estimation via Intra-modal Self-supervised Learning**
-
-- Paper: <https://arxiv.org/abs/2407.08148v1>
-- Code: <https://github.com/RM-Zhang/SCPNet>
-- [Chinese](https://papernotes.org/ECCV2024/self_supervised/scpnet_unsupervised_cross-modal_homography_estimation_via_intra-modal_self-super/)
-- [English](https://en.papernotes.org/ECCV2024/self_supervised/scpnet_unsupervised_cross-modal_homography_estimation_via_intra-modal_self-super/)
+## 🛰️ Remote Sensing · `remote_sensing` · 7 papers
 
 **Weakly-Supervised Camera Localization by Ground-to-Satellite Image Registration**
 
 - Paper: <https://arxiv.org/abs/2409.06471v1>
-- [Chinese](https://papernotes.org/ECCV2024/remote_sensing/weakly-supervised_camera_localization_by_ground-to-satellite_image_registration/)
-- [English](https://en.papernotes.org/ECCV2024/remote_sensing/weakly-supervised_camera_localization_by_ground-to-satellite_image_registration/)
+- [解读](https://papernotes.org/ECCV2024/remote_sensing/weakly-supervised_camera_localization_by_ground-to-satellite_image_registration/)
+- [note](https://en.papernotes.org/ECCV2024/remote_sensing/weakly-supervised_camera_localization_by_ground-to-satellite_image_registration/)
 
 **Adapting Fine-Grained Cross-View Localization to Areas Without Fine Ground Truth**
 
 - Paper: <https://arxiv.org/abs/2406.00474v1>
-- [Chinese](https://papernotes.org/ECCV2024/remote_sensing/adapting_fine-grained_cross-view_localization_to_areas_without_fine_ground_truth/)
-- [English](https://en.papernotes.org/ECCV2024/remote_sensing/adapting_fine-grained_cross-view_localization_to_areas_without_fine_ground_truth/)
+- [解读](https://papernotes.org/ECCV2024/remote_sensing/adapting_fine-grained_cross-view_localization_to_areas_without_fine_ground_truth/)
+- [note](https://en.papernotes.org/ECCV2024/remote_sensing/adapting_fine-grained_cross-view_localization_to_areas_without_fine_ground_truth/)
 
 **ConGeo: Robust Cross-View Geo-Localization Across Ground View Variations**
 
 - Paper: <https://arxiv.org/abs/2403.13965v2>
-- [Chinese](https://papernotes.org/ECCV2024/remote_sensing/congeo_robust_cross-view_geo-localization_across_ground_view_variations/)
-- [English](https://en.papernotes.org/ECCV2024/remote_sensing/congeo_robust_cross-view_geo-localization_across_ground_view_variations/)
+- [解读](https://papernotes.org/ECCV2024/remote_sensing/congeo_robust_cross-view_geo-localization_across_ground_view_variations/)
+- [note](https://en.papernotes.org/ECCV2024/remote_sensing/congeo_robust_cross-view_geo-localization_across_ground_view_variations/)
 
 **Masked Angle-Aware Autoencoder for Remote Sensing Images**
 
-- [Chinese](https://papernotes.org/ECCV2024/remote_sensing/masked_angle-aware_autoencoder_for_remote_sensing_images/)
-- [English](https://en.papernotes.org/ECCV2024/remote_sensing/masked_angle-aware_autoencoder_for_remote_sensing_images/)
+- [解读](https://papernotes.org/ECCV2024/remote_sensing/masked_angle-aware_autoencoder_for_remote_sensing_images/)
+- [note](https://en.papernotes.org/ECCV2024/remote_sensing/masked_angle-aware_autoencoder_for_remote_sensing_images/)
+
+**Semi-supervised Video Desnowing Network via Temporal Decoupling Experts and Distribution-Driven Contrastive Regularization**
+
+- [解读](https://papernotes.org/ECCV2024/remote_sensing/semi-supervised_video_desnowing_network_via_temporal_decoupling_experts_and_dist/)
+- [note](https://en.papernotes.org/ECCV2024/remote_sensing/semi-supervised_video_desnowing_network_via_temporal_decoupling_experts_and_dist/)
 
 **Learning Representations of Satellite Images From Metadata Supervision**
 
-- [Chinese](https://papernotes.org/ECCV2024/remote_sensing/learning_representations_of_satellite_images_from_metadata_supervision/)
-- [English](https://en.papernotes.org/ECCV2024/remote_sensing/learning_representations_of_satellite_images_from_metadata_supervision/)
+- [解读](https://papernotes.org/ECCV2024/remote_sensing/learning_representations_of_satellite_images_from_metadata_supervision/)
+- [note](https://en.papernotes.org/ECCV2024/remote_sensing/learning_representations_of_satellite_images_from_metadata_supervision/)
+
+**Cross-Platform Video Person ReID: A New Benchmark Dataset and Adaptation Approach**
+
+- [解读](https://papernotes.org/ECCV2024/remote_sensing/cross-platform_video_person_reid_a_new_benchmark_dataset_and_adaptation_approach/)
+- [note](https://en.papernotes.org/ECCV2024/remote_sensing/cross-platform_video_person_reid_a_new_benchmark_dataset_and_adaptation_approach/)
+
+<p align="right"><a href="#top">⬆ Back to top</a></p>
+
+---
+
+<a id="interpretability"></a>
+
+## 🔬 Interpretability · `interpretability` · 6 papers
+
+**Improving Intervention Efficacy via Concept Realignment in Concept Bottleneck Models**
+
+- Paper: <https://arxiv.org/abs/2405.01531v2>
+- Code: <https://github.com/ExplainableML/concept_realignment>
+- [解读](https://papernotes.org/ECCV2024/interpretability/improving_intervention_efficacy_via_concept_realignment_in_concept_bottleneck_mo/)
+- [note](https://en.papernotes.org/ECCV2024/interpretability/improving_intervention_efficacy_via_concept_realignment_in_concept_bottleneck_mo/)
+
+**DetailSemNet: Elevating Signature Verification Through Detail-Semantic Integration**
+
+- Paper: <https://arxiv.org/abs/2511.16364v1>
+- [解读](https://papernotes.org/ECCV2024/interpretability/detailsemnet_elevating_signature_verification_through_detail-semantic_integratio/)
+- [note](https://en.papernotes.org/ECCV2024/interpretability/detailsemnet_elevating_signature_verification_through_detail-semantic_integratio/)
+
+**POA: Pre-training Once for Models of All Sizes**
+
+- [解读](https://papernotes.org/ECCV2024/interpretability/poa_pre-training_once_for_models_of_all_sizes/)
+- [note](https://en.papernotes.org/ECCV2024/interpretability/poa_pre-training_once_for_models_of_all_sizes/)
+
+**SINDER: Repairing the Singular Defects of DINOv2**
+
+- [解读](https://papernotes.org/ECCV2024/interpretability/sinder_repairing_the_singular_defects_of_dinov2/)
+- [note](https://en.papernotes.org/ECCV2024/interpretability/sinder_repairing_the_singular_defects_of_dinov2/)
+
+**EgoExo-Fitness: Towards Egocentric and Exocentric Full-Body Action Understanding**
+
+- [解读](https://papernotes.org/ECCV2024/interpretability/egoexo-fitness_towards_egocentric_and_exocentric_full-body_action_understanding/)
+- [note](https://en.papernotes.org/ECCV2024/interpretability/egoexo-fitness_towards_egocentric_and_exocentric_full-body_action_understanding/)
+
+**PLOT: Text-Based Person Search with Part Slot Attention for Corresponding Part Discovery**
+
+- [解读](https://papernotes.org/ECCV2024/interpretability/plot_text-based_person_search_with_part_slot_attention_for_corresponding_part_di/)
+- [note](https://en.papernotes.org/ECCV2024/interpretability/plot_text-based_person_search_with_part_slot_attention_for_corresponding_part_di/)
+
+<p align="right"><a href="#top">⬆ Back to top</a></p>
+
+---
+
+<a id="graph_learning"></a>
+
+## 🕸️ Graph Learning · `graph_learning` · 4 papers
+
+**SENC: Handling Self-collision in Neural Cloth Simulation**
+
+- Paper: <https://arxiv.org/abs/2407.12479v1>
+- [解读](https://papernotes.org/ECCV2024/graph_learning/senc_handling_self-collision_in_neural_cloth_simulation/)
+- [note](https://en.papernotes.org/ECCV2024/graph_learning/senc_handling_self-collision_in_neural_cloth_simulation/)
+
+**Synchronous Diffusion for Unsupervised Smooth Non-rigid 3D Shape Matching**
+
+- [解读](https://papernotes.org/ECCV2024/graph_learning/synchronous_diffusion_for_unsupervised_smooth_non-rigid_3d_shape_matching/)
+- [note](https://en.papernotes.org/ECCV2024/graph_learning/synchronous_diffusion_for_unsupervised_smooth_non-rigid_3d_shape_matching/)
+
+**GKGNet: Group K-Nearest Neighbor Based Graph Convolutional Network for Multi-label Image Recognition**
+
+- [解读](https://papernotes.org/ECCV2024/graph_learning/gkgnet_group_k-nearest_neighbor_based_graph_convolutional_network_for_multi-labe/)
+- [note](https://en.papernotes.org/ECCV2024/graph_learning/gkgnet_group_k-nearest_neighbor_based_graph_convolutional_network_for_multi-labe/)
+
+**Confidence Self-calibration for Multi-label Class-Incremental Learning**
+
+- [解读](https://papernotes.org/ECCV2024/graph_learning/confidence_self-calibration_for_multi-label_class-incremental_learning/)
+- [note](https://en.papernotes.org/ECCV2024/graph_learning/confidence_self-calibration_for_multi-label_class-incremental_learning/)
+
+<p align="right"><a href="#top">⬆ Back to top</a></p>
+
+---
+
+<a id="vlm_efficiency"></a>
+
+## ⚡ VLM Efficiency · `vlm_efficiency` · 4 papers
+
+**Bad Students Make Great Teachers: Active Learning Accelerates Large-Scale Visual Understanding**
+
+- Paper: <https://arxiv.org/abs/2312.05328v4>
+- [解读](https://papernotes.org/ECCV2024/vlm_efficiency/bad_students_make_great_teachers_active_learning_accelerates_large-scale_visual_/)
+- [note](https://en.papernotes.org/ECCV2024/vlm_efficiency/bad_students_make_great_teachers_active_learning_accelerates_large-scale_visual_/)
+
+**Groma: Localized Visual Tokenization for Grounding Multimodal Large Language Models**
+
+- [解读](https://papernotes.org/ECCV2024/vlm_efficiency/groma_localized_visual_tokenization_for_grounding_multimodal_large_language_mode/)
+- [note](https://en.papernotes.org/ECCV2024/vlm_efficiency/groma_localized_visual_tokenization_for_grounding_multimodal_large_language_mode/)
+
+**IVTP: Instruction-Guided Visual Token Pruning for Large Vision-Language Models**
+
+- [解读](https://papernotes.org/ECCV2024/vlm_efficiency/ivtp_instruction-guided_visual_token_pruning_for_large_vision-language_models/)
+- [note](https://en.papernotes.org/ECCV2024/vlm_efficiency/ivtp_instruction-guided_visual_token_pruning_for_large_vision-language_models/)
+
+**Quantized Prompt for Efficient Generalization of Vision-Language Models**
+
+- [解读](https://papernotes.org/ECCV2024/vlm_efficiency/quantized_prompt_for_efficient_generalization_of_vision-language_models/)
+- [note](https://en.papernotes.org/ECCV2024/vlm_efficiency/quantized_prompt_for_efficient_generalization_of_vision-language_models/)
+
+<p align="right"><a href="#top">⬆ Back to top</a></p>
+
+---
+
+<a id="causal_inference"></a>
+
+## 🔗 Causal Inference · `causal_inference` · 4 papers
+
+**Distill Gold from Massive Ores: Bi-level Data Pruning Towards Efficient Dataset Distillation**
+
+- Paper: <https://arxiv.org/abs/2305.18381v4>
+- Code: <https://github.com/silicx/GoldFromOres-BiLP>
+- [解读](https://papernotes.org/ECCV2024/causal_inference/distill_gold_from_massive_ores_bi-level_data_pruning_towards_efficient_dataset_d/)
+- [note](https://en.papernotes.org/ECCV2024/causal_inference/distill_gold_from_massive_ores_bi-level_data_pruning_towards_efficient_dataset_d/)
+
+**Learning Chain of Counterfactual Thought for Bias-Robust Vision-Language Reasoning**
+
+- [解读](https://papernotes.org/ECCV2024/causal_inference/learning_chain_of_counterfactual_thought_for_bias-robust_vision-language_reasoni/)
+- [note](https://en.papernotes.org/ECCV2024/causal_inference/learning_chain_of_counterfactual_thought_for_bias-robust_vision-language_reasoni/)
+
+**Integrating Markov Blanket Discovery Into Causal Representation Learning for Domain Generalization**
+
+- [解读](https://papernotes.org/ECCV2024/causal_inference/integrating_markov_blanket_discovery_into_causal_representation_learning_for_dom/)
+- [note](https://en.papernotes.org/ECCV2024/causal_inference/integrating_markov_blanket_discovery_into_causal_representation_learning_for_dom/)
+
+**Understanding Physical Dynamics with Counterfactual World Modeling**
+
+- [解读](https://papernotes.org/ECCV2024/causal_inference/understanding_physical_dynamics_with_counterfactual_world_modeling/)
+- [note](https://en.papernotes.org/ECCV2024/causal_inference/understanding_physical_dynamics_with_counterfactual_world_modeling/)
+
+<p align="right"><a href="#top">⬆ Back to top</a></p>
+
+---
+
+<a id="reinforcement_learning"></a>
+
+## 🎮 Reinforcement Learning · `reinforcement_learning` · 3 papers
+
+**Octopus: Embodied Vision-Language Programmer from Environmental Feedback**
+
+- Paper: <https://arxiv.org/abs/2310.08588v2>
+- [解读](https://papernotes.org/ECCV2024/reinforcement_learning/octopus_embodied_vision-language_programmer_from_environmental_feedback/)
+- [note](https://en.papernotes.org/ECCV2024/reinforcement_learning/octopus_embodied_vision-language_programmer_from_environmental_feedback/)
+
+**AdaGlimpse: Active Visual Exploration with Arbitrary Glimpse Position and Scale**
+
+- [解读](https://papernotes.org/ECCV2024/reinforcement_learning/adaglimpse_active_visual_exploration_with_arbitrary_glimpse_position_and_scale/)
+- [note](https://en.papernotes.org/ECCV2024/reinforcement_learning/adaglimpse_active_visual_exploration_with_arbitrary_glimpse_position_and_scale/)
+
+**Visual Grounding for Object-Level Generalization in Reinforcement Learning**
+
+- [解读](https://papernotes.org/ECCV2024/reinforcement_learning/visual_grounding_for_object-level_generalization_in_reinforcement_learning/)
+- [note](https://en.papernotes.org/ECCV2024/reinforcement_learning/visual_grounding_for_object-level_generalization_in_reinforcement_learning/)
 
 <p align="right"><a href="#top">⬆ Back to top</a></p>
 
@@ -3986,45 +4693,66 @@
 **BEAF: Observing BEfore-AFter Changes to Evaluate Hallucination in Vision-Language Models**
 
 - Paper: <https://arxiv.org/abs/2407.13442>
-- [Chinese](https://papernotes.org/ECCV2024/hallucination/beaf_observing_beforeafter_changes_to_evaluate_hallucination/)
-- [English](https://en.papernotes.org/ECCV2024/hallucination/beaf_observing_beforeafter_changes_to_evaluate_hallucination/)
+- [解读](https://papernotes.org/ECCV2024/hallucination/beaf_observing_beforeafter_changes_to_evaluate_hallucination/)
+- [note](https://en.papernotes.org/ECCV2024/hallucination/beaf_observing_beforeafter_changes_to_evaluate_hallucination/)
 
 **BEAF: Observing BEfore-AFter Changes to Evaluate Hallucination in Vision-Language Models**
 
 - Paper: <https://arxiv.org/abs/2407.13442v1>
 - Project: <https://beafbench.github.io/>
-- [Chinese](https://papernotes.org/ECCV2024/hallucination/beaf_observing_beforeafter_changes_to_evaluate_hallucination/)
-- [English](https://en.papernotes.org/ECCV2024/hallucination/beaf_observing_beforeafter_changes_to_evaluate_hallucination/)
+- [解读](https://papernotes.org/ECCV2024/hallucination/beaf_observing_beforeafter_changes_to_evaluate_hallucination/)
+- [note](https://en.papernotes.org/ECCV2024/hallucination/beaf_observing_beforeafter_changes_to_evaluate_hallucination/)
 
 **LiDAR-Event Stereo Fusion with Hallucinations**
 
-- [Chinese](https://papernotes.org/ECCV2024/hallucination/lidar-event_stereo_fusion_with_hallucinations/)
-- [English](https://en.papernotes.org/ECCV2024/hallucination/lidar-event_stereo_fusion_with_hallucinations/)
+- [解读](https://papernotes.org/ECCV2024/hallucination/lidar-event_stereo_fusion_with_hallucinations/)
+- [note](https://en.papernotes.org/ECCV2024/hallucination/lidar-event_stereo_fusion_with_hallucinations/)
 
 <p align="right"><a href="#top">⬆ Back to top</a></p>
 
 ---
 
-<a id="causal_inference"></a>
+<a id="information_retrieval"></a>
 
-## 🔗 Causal Inference · `causal_inference` · 3 papers
+## 🔍 Information Retrieval / RAG · `information_retrieval` · 3 papers
 
-**Distill Gold from Massive Ores: Bi-level Data Pruning Towards Efficient Dataset Distillation**
+**Towards Open-Ended Visual Recognition with Large Language Models**
 
-- Paper: <https://arxiv.org/abs/2305.18381v4>
-- Code: <https://github.com/silicx/GoldFromOres-BiLP>
-- [Chinese](https://papernotes.org/ECCV2024/causal_inference/distill_gold_from_massive_ores_bi-level_data_pruning_towards_efficient_dataset_d/)
-- [English](https://en.papernotes.org/ECCV2024/causal_inference/distill_gold_from_massive_ores_bi-level_data_pruning_towards_efficient_dataset_d/)
+- [解读](https://papernotes.org/ECCV2024/information_retrieval/towards_open-ended_visual_recognition_with_large_language_models/)
+- [note](https://en.papernotes.org/ECCV2024/information_retrieval/towards_open-ended_visual_recognition_with_large_language_models/)
 
-**Integrating Markov Blanket Discovery Into Causal Representation Learning for Domain Generalization**
+**OneRestore: A Universal Restoration Framework for Composite Degradation**
 
-- [Chinese](https://papernotes.org/ECCV2024/causal_inference/integrating_markov_blanket_discovery_into_causal_representation_learning_for_dom/)
-- [English](https://en.papernotes.org/ECCV2024/causal_inference/integrating_markov_blanket_discovery_into_causal_representation_learning_for_dom/)
+- [解读](https://papernotes.org/ECCV2024/information_retrieval/onerestore_a_universal_restoration_framework_for_composite_degradation/)
+- [note](https://en.papernotes.org/ECCV2024/information_retrieval/onerestore_a_universal_restoration_framework_for_composite_degradation/)
 
-**Understanding Physical Dynamics with Counterfactual World Modeling**
+**Multi-label Cluster Discrimination for Visual Representation Learning**
 
-- [Chinese](https://papernotes.org/ECCV2024/causal_inference/understanding_physical_dynamics_with_counterfactual_world_modeling/)
-- [English](https://en.papernotes.org/ECCV2024/causal_inference/understanding_physical_dynamics_with_counterfactual_world_modeling/)
+- [解读](https://papernotes.org/ECCV2024/information_retrieval/multi-label_cluster_discrimination_for_visual_representation_learning/)
+- [note](https://en.papernotes.org/ECCV2024/information_retrieval/multi-label_cluster_discrimination_for_visual_representation_learning/)
+
+<p align="right"><a href="#top">⬆ Back to top</a></p>
+
+---
+
+<a id="time_series"></a>
+
+## 📈 Time Series · `time_series` · 3 papers
+
+**Multi-person Pose Forecasting with Individual Interaction Perceptron and Prior Learning**
+
+- [解读](https://papernotes.org/ECCV2024/time_series/multi-person_pose_forecasting_with_individual_interaction_perceptron_and_prior_l/)
+- [note](https://en.papernotes.org/ECCV2024/time_series/multi-person_pose_forecasting_with_individual_interaction_perceptron_and_prior_l/)
+
+**OmniSat: Self-supervised Modality Fusion for Earth Observation**
+
+- [解读](https://papernotes.org/ECCV2024/time_series/omnisat_self-supervised_modality_fusion_for_earth_observation/)
+- [note](https://en.papernotes.org/ECCV2024/time_series/omnisat_self-supervised_modality_fusion_for_earth_observation/)
+
+**Semantically Guided Representation Learning For Action Anticipation**
+
+- [解读](https://papernotes.org/ECCV2024/time_series/semantically_guided_representation_learning_for_action_anticipation/)
+- [note](https://en.papernotes.org/ECCV2024/time_series/semantically_guided_representation_learning_for_action_anticipation/)
 
 <p align="right"><a href="#top">⬆ Back to top</a></p>
 
@@ -4036,57 +4764,37 @@
 
 **Agent3D-Zero: An Agent for Zero-Shot 3D Understanding**
 
-- [Chinese](https://papernotes.org/ECCV2024/llm_agent/agent3d-zero_an_agent_for_zero-shot_3d_understanding/)
-- [English](https://en.papernotes.org/ECCV2024/llm_agent/agent3d-zero_an_agent_for_zero-shot_3d_understanding/)
+- [解读](https://papernotes.org/ECCV2024/llm_agent/agent3d-zero_an_agent_for_zero-shot_3d_understanding/)
+- [note](https://en.papernotes.org/ECCV2024/llm_agent/agent3d-zero_an_agent_for_zero-shot_3d_understanding/)
 
 **HYDRA: A Hyper Agent for Dynamic Compositional Visual Reasoning**
 
-- [Chinese](https://papernotes.org/ECCV2024/llm_agent/hydra_a_hyper_agent_for_dynamic_compositional_visual_reasoning/)
-- [English](https://en.papernotes.org/ECCV2024/llm_agent/hydra_a_hyper_agent_for_dynamic_compositional_visual_reasoning/)
+- [解读](https://papernotes.org/ECCV2024/llm_agent/hydra_a_hyper_agent_for_dynamic_compositional_visual_reasoning/)
+- [note](https://en.papernotes.org/ECCV2024/llm_agent/hydra_a_hyper_agent_for_dynamic_compositional_visual_reasoning/)
 
 **🤖 VideoAgent: A Memory-Augmented Multimodal Agent for Video Understanding**
 
-- [Chinese](https://papernotes.org/ECCV2024/llm_agent/videoagent_a_memory-augmented_multimodal_agent_for_video_understanding/)
-- [English](https://en.papernotes.org/ECCV2024/llm_agent/videoagent_a_memory-augmented_multimodal_agent_for_video_understanding/)
+- [解读](https://papernotes.org/ECCV2024/llm_agent/videoagent_a_memory-augmented_multimodal_agent_for_video_understanding/)
+- [note](https://en.papernotes.org/ECCV2024/llm_agent/videoagent_a_memory-augmented_multimodal_agent_for_video_understanding/)
 
 <p align="right"><a href="#top">⬆ Back to top</a></p>
 
 ---
 
-<a id="signal_comm"></a>
+<a id="physics"></a>
 
-## 📡 Signal & Communications · `signal_comm` · 2 papers
+## ⚛️ Physics & Scientific Computing · `physics` · 2 papers
 
-**RAW-Adapter: Adapting Pre-trained Visual Model to Camera RAW Images**
+**Robust Fitting on a Gate Quantum Computer** · 🎤 Oral
 
-- Paper: <https://arxiv.org/abs/2408.14802v1>
-- [Chinese](https://papernotes.org/ECCV2024/signal_comm/raw-adapter_adapting_pre-trained_visual_model_to_camera_raw_images/)
-- [English](https://en.papernotes.org/ECCV2024/signal_comm/raw-adapter_adapting_pre-trained_visual_model_to_camera_raw_images/)
+- Paper: <https://arxiv.org/abs/2409.02006v1>
+- [解读](https://papernotes.org/ECCV2024/physics/robust_fitting_on_a_gate_quantum_computer/)
+- [note](https://en.papernotes.org/ECCV2024/physics/robust_fitting_on_a_gate_quantum_computer/)
 
-**Optimizing Illuminant Estimation in Dual-Exposure HDR Imaging**
+**PYRA: Parallel Yielding Re-activation for Training-Inference Efficient Task Adaptation**
 
-- Paper: <https://arxiv.org/abs/2403.02449v2>
-- [Chinese](https://papernotes.org/ECCV2024/signal_comm/optimizing_illuminant_estimation_in_dual-exposure_hdr_imaging/)
-- [English](https://en.papernotes.org/ECCV2024/signal_comm/optimizing_illuminant_estimation_in_dual-exposure_hdr_imaging/)
-
-<p align="right"><a href="#top">⬆ Back to top</a></p>
-
----
-
-<a id="graph_learning"></a>
-
-## 🕸️ Graph Learning · `graph_learning` · 2 papers
-
-**SENC: Handling Self-collision in Neural Cloth Simulation**
-
-- Paper: <https://arxiv.org/abs/2407.12479v1>
-- [Chinese](https://papernotes.org/ECCV2024/graph_learning/senc_handling_self-collision_in_neural_cloth_simulation/)
-- [English](https://en.papernotes.org/ECCV2024/graph_learning/senc_handling_self-collision_in_neural_cloth_simulation/)
-
-**GKGNet: Group K-Nearest Neighbor Based Graph Convolutional Network for Multi-label Image Recognition**
-
-- [Chinese](https://papernotes.org/ECCV2024/graph_learning/gkgnet_group_k-nearest_neighbor_based_graph_convolutional_network_for_multi-labe/)
-- [English](https://en.papernotes.org/ECCV2024/graph_learning/gkgnet_group_k-nearest_neighbor_based_graph_convolutional_network_for_multi-labe/)
+- [解读](https://papernotes.org/ECCV2024/physics/pyra_parallel_yielding_re-activation_for_training-inference_efficient_task_adapt/)
+- [note](https://en.papernotes.org/ECCV2024/physics/pyra_parallel_yielding_re-activation_for_training-inference_efficient_task_adapt/)
 
 <p align="right"><a href="#top">⬆ Back to top</a></p>
 
@@ -4096,33 +4804,15 @@
 
 ## 👥 Social Computing · `social_computing` · 2 papers
 
+**Distribution-Aware Robust Learning from Long-Tailed Data with Noisy Labels**
+
+- [解读](https://papernotes.org/ECCV2024/social_computing/distribution-aware_robust_learning_from_long-tailed_data_with_noisy_labels/)
+- [note](https://en.papernotes.org/ECCV2024/social_computing/distribution-aware_robust_learning_from_long-tailed_data_with_noisy_labels/)
+
 **GRACE: Graph-Based Contextual Debiasing for Fair Visual Question Answering**
 
-- [Chinese](https://papernotes.org/ECCV2024/social_computing/grace_graph-based_contextual_debiasing_for_fair_visual_question_answering/)
-- [English](https://en.papernotes.org/ECCV2024/social_computing/grace_graph-based_contextual_debiasing_for_fair_visual_question_answering/)
-
-**Multi-label Cluster Discrimination for Visual Representation Learning**
-
-- [Chinese](https://papernotes.org/ECCV2024/information_retrieval/multi-label_cluster_discrimination_for_visual_representation_learning/)
-- [English](https://en.papernotes.org/ECCV2024/information_retrieval/multi-label_cluster_discrimination_for_visual_representation_learning/)
-
-<p align="right"><a href="#top">⬆ Back to top</a></p>
-
----
-
-<a id="time_series"></a>
-
-## 📈 Time Series · `time_series` · 2 papers
-
-**Multi-person Pose Forecasting with Individual Interaction Perceptron and Prior Learning**
-
-- [Chinese](https://papernotes.org/ECCV2024/time_series/multi-person_pose_forecasting_with_individual_interaction_perceptron_and_prior_l/)
-- [English](https://en.papernotes.org/ECCV2024/time_series/multi-person_pose_forecasting_with_individual_interaction_perceptron_and_prior_l/)
-
-**Probabilistic Weather Forecasting with Deterministic Guidance-Based Diffusion Model**
-
-- [Chinese](https://papernotes.org/ECCV2024/image_generation/probabilistic_weather_forecasting_with_deterministic_guidance-based_diffusion_mo/)
-- [English](https://en.papernotes.org/ECCV2024/image_generation/probabilistic_weather_forecasting_with_deterministic_guidance-based_diffusion_mo/)
+- [解读](https://papernotes.org/ECCV2024/social_computing/grace_graph-based_contextual_debiasing_for_fair_visual_question_answering/)
+- [note](https://en.papernotes.org/ECCV2024/social_computing/grace_graph-based_contextual_debiasing_for_fair_visual_question_answering/)
 
 <p align="right"><a href="#top">⬆ Back to top</a></p>
 
@@ -4136,87 +4826,52 @@
 
 - Paper: <https://arxiv.org/abs/2407.19259v1>
 - Code: <https://github.com/Zhuzi24/SBG>
-- [Chinese](https://papernotes.org/ECCV2024/optimization/fine-grained_scene_graph_generation_via_sample-level_bias_prediction/)
-- [English](https://en.papernotes.org/ECCV2024/optimization/fine-grained_scene_graph_generation_via_sample-level_bias_prediction/)
+- [解读](https://papernotes.org/ECCV2024/optimization/fine-grained_scene_graph_generation_via_sample-level_bias_prediction/)
+- [note](https://en.papernotes.org/ECCV2024/optimization/fine-grained_scene_graph_generation_via_sample-level_bias_prediction/)
 
-**SKYMASK: Attack-Agnostic Robust Federated Learning with Fine-Grained Learnable Masks**
+**Handling the Non-smooth Challenge in Tensor SVD: A Multi-objective Tensor Recovery Framework**
 
-- [Chinese](https://papernotes.org/ECCV2024/ai_safety/skymask_attack-agnostic_robust_federated_learning_with_fine-grained_learnable_ma/)
-- [English](https://en.papernotes.org/ECCV2024/ai_safety/skymask_attack-agnostic_robust_federated_learning_with_fine-grained_learnable_ma/)
-
-<p align="right"><a href="#top">⬆ Back to top</a></p>
-
----
-
-<a id="interpretability"></a>
-
-## 🔬 Interpretability · `interpretability` · 2 papers
-
-**Improving Intervention Efficacy via Concept Realignment in Concept Bottleneck Models**
-
-- Paper: <https://arxiv.org/abs/2405.01531v2>
-- Code: <https://github.com/ExplainableML/concept_realignment>
-- [Chinese](https://papernotes.org/ECCV2024/interpretability/improving_intervention_efficacy_via_concept_realignment_in_concept_bottleneck_mo/)
-- [English](https://en.papernotes.org/ECCV2024/interpretability/improving_intervention_efficacy_via_concept_realignment_in_concept_bottleneck_mo/)
-
-**DetailSemNet: Elevating Signature Verification Through Detail-Semantic Integration**
-
-- Paper: <https://arxiv.org/abs/2511.16364v1>
-- [Chinese](https://papernotes.org/ECCV2024/interpretability/detailsemnet_elevating_signature_verification_through_detail-semantic_integratio/)
-- [English](https://en.papernotes.org/ECCV2024/interpretability/detailsemnet_elevating_signature_verification_through_detail-semantic_integratio/)
+- [解读](https://papernotes.org/ECCV2024/optimization/handling_the_non-smooth_challenge_in_tensor_svd_a_multi-objective_tensor_recover/)
+- [note](https://en.papernotes.org/ECCV2024/optimization/handling_the_non-smooth_challenge_in_tensor_svd_a_multi-objective_tensor_recover/)
 
 <p align="right"><a href="#top">⬆ Back to top</a></p>
 
 ---
 
-<a id="physics"></a>
+<a id="vlm_reasoning"></a>
 
-## ⚛️ Physics & Scientific Computing · `physics` · 1 papers
+## 🧠 VLM Reasoning · `vlm_reasoning` · 1 papers
 
-**Robust Fitting on a Gate Quantum Computer** · 🎤 Oral
+**NavGPT-2: Unleashing Navigational Reasoning Capability for Large Vision-Language Models**
 
-- Paper: <https://arxiv.org/abs/2409.02006v1>
-- [Chinese](https://papernotes.org/ECCV2024/physics/robust_fitting_on_a_gate_quantum_computer/)
-- [English](https://en.papernotes.org/ECCV2024/physics/robust_fitting_on_a_gate_quantum_computer/)
-
-<p align="right"><a href="#top">⬆ Back to top</a></p>
-
----
-
-<a id="nlp_generation"></a>
-
-## ✍️ NLP Generation · `nlp_generation` · 1 papers
-
-**Evaluating Text-to-Visual Generation with Image-to-Text Generation**
-
-- [Chinese](https://papernotes.org/ECCV2024/video_generation/evaluating_text-to-visual_generation_with_image-to-text_generation/)
-- [English](https://en.papernotes.org/ECCV2024/video_generation/evaluating_text-to-visual_generation_with_image-to-text_generation/)
+- [解读](https://papernotes.org/ECCV2024/vlm_reasoning/navgpt-2_unleashing_navigational_reasoning_capability_for_large_vision-language_/)
+- [note](https://en.papernotes.org/ECCV2024/vlm_reasoning/navgpt-2_unleashing_navigational_reasoning_capability_for_large_vision-language_/)
 
 <p align="right"><a href="#top">⬆ Back to top</a></p>
 
 ---
 
-<a id="llm_efficiency"></a>
+<a id="recommender"></a>
 
-## ⚡ LLM Efficiency · `llm_efficiency` · 1 papers
+## 🎁 Recommender Systems · `recommender` · 1 papers
 
-**PYRA: Parallel Yielding Re-activation for Training-Inference Efficient Task Adaptation**
+**AID-AppEAL: Automatic Image Dataset and Algorithm for Content Appeal Enhancement and Assessment Labeling**
 
-- [Chinese](https://papernotes.org/ECCV2024/signal_comm/pyra_parallel_yielding_re-activation_for_training-inference_efficient_task_adapt/)
-- [English](https://en.papernotes.org/ECCV2024/signal_comm/pyra_parallel_yielding_re-activation_for_training-inference_efficient_task_adapt/)
+- [解读](https://papernotes.org/ECCV2024/recommender/aid-appeal_automatic_image_dataset_and_algorithm_for_content_appeal_enhancement_/)
+- [note](https://en.papernotes.org/ECCV2024/recommender/aid-appeal_automatic_image_dataset_and_algorithm_for_content_appeal_enhancement_/)
 
 <p align="right"><a href="#top">⬆ Back to top</a></p>
 
 ---
 
-<a id="llm_safety"></a>
+<a id="code_intelligence"></a>
 
-## 🔒 LLM Safety · `llm_safety` · 1 papers
+## 💻 Code Intelligence · `code_intelligence` · 1 papers
 
-**Challenging Forgets: Unveiling the Worst-Case Forget Sets in Machine Unlearning**
+**DreamStruct: Understanding Slides and User Interfaces via Synthetic Data Generation**
 
-- [Chinese](https://papernotes.org/ECCV2024/image_generation/challenging_forgets_unveiling_the_worst-case_forget_sets_in_machine_unlearning/)
-- [English](https://en.papernotes.org/ECCV2024/image_generation/challenging_forgets_unveiling_the_worst-case_forget_sets_in_machine_unlearning/)
+- [解读](https://papernotes.org/ECCV2024/code_intelligence/dreamstruct_understanding_slides_and_user_interfaces_via_synthetic_data_generati/)
+- [note](https://en.papernotes.org/ECCV2024/code_intelligence/dreamstruct_understanding_slides_and_user_interfaces_via_synthetic_data_generati/)
 
 <p align="right"><a href="#top">⬆ Back to top</a></p>
 
@@ -4226,11 +4881,11 @@
 
 ## 🧬 Computational Biology · `computational_biology` · 1 papers
 
-**ArtVLM: Attribute Recognition Through Vision-Based Prefix Language Modeling**
+**SparseSSP: 3D Subcellular Structure Prediction from Sparse-View Transmitted Light Images**
 
-- Paper: <https://arxiv.org/abs/2408.04102v3>
-- [Chinese](https://papernotes.org/ECCV2024/multimodal_vlm/artvlm_attribute_recognition_through_vision-based_prefix_language_modeling/)
-- [English](https://en.papernotes.org/ECCV2024/multimodal_vlm/artvlm_attribute_recognition_through_vision-based_prefix_language_modeling/)
+- Paper: <https://arxiv.org/abs/2407.02159v2>
+- [解读](https://papernotes.org/ECCV2024/computational_biology/sparsessp_3d_subcellular_structure_prediction_from_sparse-view_transmitted_light/)
+- [note](https://en.papernotes.org/ECCV2024/computational_biology/sparsessp_3d_subcellular_structure_prediction_from_sparse-view_transmitted_light/)
 
 <p align="right"><a href="#top">⬆ Back to top</a></p>
 
@@ -4242,49 +4897,8 @@
 
 **Controllable Navigation Instruction Generation with Chain of Thought Prompting**
 
-- [Chinese](https://papernotes.org/ECCV2024/llm_reasoning/controllable_navigation_instruction_generation_with_chain_of_thought_prompting/)
-- [English](https://en.papernotes.org/ECCV2024/llm_reasoning/controllable_navigation_instruction_generation_with_chain_of_thought_prompting/)
-
-<p align="right"><a href="#top">⬆ Back to top</a></p>
-
----
-
-<a id="reinforcement_learning"></a>
-
-## 🎮 Reinforcement Learning · `reinforcement_learning` · 1 papers
-
-**Visual Grounding for Object-Level Generalization in Reinforcement Learning**
-
-- [Chinese](https://papernotes.org/ECCV2024/reinforcement_learning/visual_grounding_for_object-level_generalization_in_reinforcement_learning/)
-- [English](https://en.papernotes.org/ECCV2024/reinforcement_learning/visual_grounding_for_object-level_generalization_in_reinforcement_learning/)
-
-<p align="right"><a href="#top">⬆ Back to top</a></p>
-
----
-
-<a id="dialogue"></a>
-
-## 🗣️ Dialogue Systems · `dialogue` · 1 papers
-
-**BI-MDRG: Bridging Image History in Multimodal Dialogue Response Generation**
-
-- Paper: <https://arxiv.org/abs/2408.05926v1>
-- [Chinese](https://papernotes.org/ECCV2024/dialogue/bi-mdrg_bridging_image_history_in_multimodal_dialogue_response_generation/)
-- [English](https://en.papernotes.org/ECCV2024/dialogue/bi-mdrg_bridging_image_history_in_multimodal_dialogue_response_generation/)
-
-<p align="right"><a href="#top">⬆ Back to top</a></p>
-
----
-
-<a id="nlp_understanding"></a>
-
-## 📖 NLP Understanding · `nlp_understanding` · 1 papers
-
-**SLIMER: Show Less, Instruct More - Enriching Prompts with Definitions and Guidelines for Zero-Shot NER**
-
-- Paper: <https://arxiv.org/abs/2407.01272>
-- [Chinese](https://papernotes.org/ECCV2024/nlp_understanding/slimer_zero_shot_ner/)
-- [English](https://en.papernotes.org/ECCV2024/nlp_understanding/slimer_zero_shot_ner/)
+- [解读](https://papernotes.org/ECCV2024/llm_reasoning/controllable_navigation_instruction_generation_with_chain_of_thought_prompting/)
+- [note](https://en.papernotes.org/ECCV2024/llm_reasoning/controllable_navigation_instruction_generation_with_chain_of_thought_prompting/)
 
 <p align="right"><a href="#top">⬆ Back to top</a></p>
 
@@ -4292,848 +4906,246 @@
 
 <a id="others"></a>
 
-## 📂 Others · `others` · 164 papers
+## 📂 Others · `others` · 46 papers
 
 **DC-Solver: Improving Predictor-Corrector Diffusion Sampler via Dynamic Compensation**
 
 - Paper: <https://arxiv.org/abs/2409.03755v1>
 - Code: <https://github.com/wl-zhao/DC-Solver>
-- [Chinese](https://papernotes.org/ECCV2024/others/dc-solver_improving_predictor-corrector_diffusion_sampler_via_dynamic_compensati/)
-- [English](https://en.papernotes.org/ECCV2024/others/dc-solver_improving_predictor-corrector_diffusion_sampler_via_dynamic_compensati/)
+- [解读](https://papernotes.org/ECCV2024/others/dc-solver_improving_predictor-corrector_diffusion_sampler_via_dynamic_compensati/)
+- [note](https://en.papernotes.org/ECCV2024/others/dc-solver_improving_predictor-corrector_diffusion_sampler_via_dynamic_compensati/)
 
 **PartCraft: Crafting Creative Objects by Parts**
 
 - Paper: <https://arxiv.org/abs/2407.04604v2>
 - Code: <https://github.com/kamwoh/partcraft>
-- [Chinese](https://papernotes.org/ECCV2024/others/partcraft_crafting_creative_objects_by_parts/)
-- [English](https://en.papernotes.org/ECCV2024/others/partcraft_crafting_creative_objects_by_parts/)
-
-**Unsupervised Exposure Correction**
-
-- Paper: <https://arxiv.org/abs/2507.17252>
-- [Chinese](https://papernotes.org/ECCV2024/signal_comm/unsupervised_exposure_correction/)
-- [English](https://en.papernotes.org/ECCV2024/signal_comm/unsupervised_exposure_correction/)
-
-**A Probability-guided Sampler for Neural Implicit Surface Rendering**
-
-- Paper: <https://arxiv.org/abs/2506.08619>
-- [Chinese](https://papernotes.org/ECCV2024/3d_vision/a_probabilityguided_sampler_for_neural_implicit_surface_rend/)
-- [English](https://en.papernotes.org/ECCV2024/3d_vision/a_probabilityguided_sampler_for_neural_implicit_surface_rend/)
-
-**Adaptive High-Frequency Transformer for Diverse Wildlife Re-Identification**
-
-- Paper: <https://arxiv.org/abs/2410.06977>
-- [Chinese](https://papernotes.org/ECCV2024/human_understanding/adaptive_highfrequency_transformer_for_diverse_wildlife_reid/)
-- [English](https://en.papernotes.org/ECCV2024/human_understanding/adaptive_highfrequency_transformer_for_diverse_wildlife_reid/)
-
-**G3R: Gradient Guided Generalizable Reconstruction**
-
-- Paper: <https://arxiv.org/abs/2409.19405>
-- [Chinese](https://papernotes.org/ECCV2024/3d_vision/g3r_gradient_guided_generalizable_reconstruction/)
-- [English](https://en.papernotes.org/ECCV2024/3d_vision/g3r_gradient_guided_generalizable_reconstruction/)
+- [解读](https://papernotes.org/ECCV2024/others/partcraft_crafting_creative_objects_by_parts/)
+- [note](https://en.papernotes.org/ECCV2024/others/partcraft_crafting_creative_objects_by_parts/)
 
 **FreeAugment: Data Augmentation Search Across All Degrees of Freedom**
 
 - Paper: <https://arxiv.org/abs/2409.04820v1>
 - Project: <https://tombekor.github.io/FreeAugment-web>
-- [Chinese](https://papernotes.org/ECCV2024/others/freeaugment_data_augmentation_search_across_all_degrees_of_freedom/)
-- [English](https://en.papernotes.org/ECCV2024/others/freeaugment_data_augmentation_search_across_all_degrees_of_freedom/)
+- [解读](https://papernotes.org/ECCV2024/others/freeaugment_data_augmentation_search_across_all_degrees_of_freedom/)
+- [note](https://en.papernotes.org/ECCV2024/others/freeaugment_data_augmentation_search_across_all_degrees_of_freedom/)
 
 **Docling Technical Report**
 
 - Paper: <https://arxiv.org/abs/2408.09869>
-- [Chinese](https://papernotes.org/ECCV2024/others/docling_pdf_document_conversion/)
-- [English](https://en.papernotes.org/ECCV2024/others/docling_pdf_document_conversion/)
-
-**Imaging Interiors: An Implicit Solution to Electromagnetic Inverse Scattering Problems**
-
-- Paper: <https://arxiv.org/abs/2407.09352v1>
-- Project: <https://luo-ziyuan.github.io/Imaging-Interiors>
-- [Chinese](https://papernotes.org/ECCV2024/llm_evaluation/imaging_interiors_an_implicit_solution_to_electromagnetic_inverse_scattering_pro/)
-- [English](https://en.papernotes.org/ECCV2024/llm_evaluation/imaging_interiors_an_implicit_solution_to_electromagnetic_inverse_scattering_pro/)
-
-**Action2Sound: Ambient-Aware Generation of Action Sounds from Egocentric Videos**
-
-- Paper: <https://arxiv.org/abs/2406.09272>
-- [Chinese](https://papernotes.org/ECCV2024/audio_speech/action2sound_ambientaware_generation_of_action_sounds_from_e/)
-- [English](https://en.papernotes.org/ECCV2024/audio_speech/action2sound_ambientaware_generation_of_action_sounds_from_e/)
+- [解读](https://papernotes.org/ECCV2024/others/docling_pdf_document_conversion/)
+- [note](https://en.papernotes.org/ECCV2024/others/docling_pdf_document_conversion/)
 
 **A Framework for Efficient Model Evaluation through Stratification, Sampling, and Estimation**
 
 - Paper: <https://arxiv.org/abs/2406.07320>
-- [Chinese](https://papernotes.org/ECCV2024/others/a_framework_for_efficient_model_evaluation_through_stratific/)
-- [English](https://en.papernotes.org/ECCV2024/others/a_framework_for_efficient_model_evaluation_through_stratific/)
-
-**EDTalk: Efficient Disentanglement for Emotional Talking Head Synthesis**
-
-- Paper: <https://arxiv.org/abs/2404.01647>
-- [Chinese](https://papernotes.org/ECCV2024/human_understanding/edtalk_efficient_disentanglement_for_emotional_talking_head_synthesis/)
-- [English](https://en.papernotes.org/ECCV2024/human_understanding/edtalk_efficient_disentanglement_for_emotional_talking_head_synthesis/)
-
-**MapTracker: Tracking with Strided Memory Fusion for Consistent Vector HD Mapping**
-
-- Paper: <https://arxiv.org/abs/2403.15951>
-- [Chinese](https://papernotes.org/ECCV2024/autonomous_driving/maptracker_tracking_with_strided_memory_fusion_for_consistent_vector_hd_mapping/)
-- [English](https://en.papernotes.org/ECCV2024/autonomous_driving/maptracker_tracking_with_strided_memory_fusion_for_consistent_vector_hd_mapping/)
+- [解读](https://papernotes.org/ECCV2024/others/a_framework_for_efficient_model_evaluation_through_stratific/)
+- [note](https://en.papernotes.org/ECCV2024/others/a_framework_for_efficient_model_evaluation_through_stratific/)
 
 **Active Generation for Image Classification**
 
 - Paper: <https://arxiv.org/abs/2403.06517>
-- [Chinese](https://papernotes.org/ECCV2024/others/active_generation_for_image_classification/)
-- [English](https://en.papernotes.org/ECCV2024/others/active_generation_for_image_classification/)
-
-**Ponymation: Learning Articulated 3D Animal Motions from Unlabeled Online Videos**
-
-- Paper: <https://arxiv.org/abs/2312.13604>
-- [Chinese](https://papernotes.org/ECCV2024/image_generation/ponymation_learning_articulated_3d_animal_motions_from_/)
-- [English](https://en.papernotes.org/ECCV2024/image_generation/ponymation_learning_articulated_3d_animal_motions_from_/)
-
-**A High-Quality Robust Diffusion Framework for Corrupted Dataset**
-
-- Paper: <https://arxiv.org/abs/2311.17101>
-- [Chinese](https://papernotes.org/ECCV2024/image_generation/a_highquality_robust_diffusion_framework_for_corrupted_datas/)
-- [English](https://en.papernotes.org/ECCV2024/image_generation/a_highquality_robust_diffusion_framework_for_corrupted_datas/)
-
-**CaesarNeRF: Calibrated Semantic Representation for Few-Shot Generalizable Neural Rendering**
-
-- Paper: <https://arxiv.org/abs/2311.15510>
-- [Chinese](https://papernotes.org/ECCV2024/3d_vision/caesarnerf_calibrated_semantic_representation_for_few-shot_generalizable_neural_/)
-- [English](https://en.papernotes.org/ECCV2024/3d_vision/caesarnerf_calibrated_semantic_representation_for_few-shot_generalizable_neural_/)
-
-**A Direct Approach to Viewing Graph Solvability**
-
-- [Chinese](https://papernotes.org/ECCV2024/3d_vision/a_direct_approach_to_viewing_graph_solvability/)
-- [English](https://en.papernotes.org/ECCV2024/3d_vision/a_direct_approach_to_viewing_graph_solvability/)
-
-**Learn from the Learnt: Source-Free Active Domain Adaptation via Contrastive Sampling and Visual Persistence**
-
-- [Chinese](https://papernotes.org/ECCV2024/llm_evaluation/learn_from_the_learnt_source-free_active_domain_adaptation_via_contrastive_sampl/)
-- [English](https://en.papernotes.org/ECCV2024/llm_evaluation/learn_from_the_learnt_source-free_active_domain_adaptation_via_contrastive_sampl/)
+- [解读](https://papernotes.org/ECCV2024/others/active_generation_for_image_classification/)
+- [note](https://en.papernotes.org/ECCV2024/others/active_generation_for_image_classification/)
 
 **CLR-GAN: Improving GANs Stability and Quality via Consistent Latent Representation and Reconstruction**
 
-- [Chinese](https://papernotes.org/ECCV2024/others/clr-gan_improving_gans_stability_and_quality_via_consistent_latent_representatio/)
-- [English](https://en.papernotes.org/ECCV2024/others/clr-gan_improving_gans_stability_and_quality_via_consistent_latent_representatio/)
-
-**Motion Mamba: Efficient and Long Sequence Motion Generation**
-
-- [Chinese](https://papernotes.org/ECCV2024/human_understanding/motion_mamba_efficient_and_long_sequence_motion_generation/)
-- [English](https://en.papernotes.org/ECCV2024/human_understanding/motion_mamba_efficient_and_long_sequence_motion_generation/)
-
-**DragAPart: Learning a Part-Level Motion Prior for Articulated Objects**
-
-- [Chinese](https://papernotes.org/ECCV2024/llm_pretraining/dragapart_learning_a_part-level_motion_prior_for_articulated_objects/)
-- [English](https://en.papernotes.org/ECCV2024/llm_pretraining/dragapart_learning_a_part-level_motion_prior_for_articulated_objects/)
+- [解读](https://papernotes.org/ECCV2024/others/clr-gan_improving_gans_stability_and_quality_via_consistent_latent_representatio/)
+- [note](https://en.papernotes.org/ECCV2024/others/clr-gan_improving_gans_stability_and_quality_via_consistent_latent_representatio/)
 
 **Superpixel-Informed Implicit Neural Representation for Multi-dimensional Data**
 
-- [Chinese](https://papernotes.org/ECCV2024/others/superpixel-informed_implicit_neural_representation_for_multi-dimensional_data/)
-- [English](https://en.papernotes.org/ECCV2024/others/superpixel-informed_implicit_neural_representation_for_multi-dimensional_data/)
+- [解读](https://papernotes.org/ECCV2024/others/superpixel-informed_implicit_neural_representation_for_multi-dimensional_data/)
+- [note](https://en.papernotes.org/ECCV2024/others/superpixel-informed_implicit_neural_representation_for_multi-dimensional_data/)
 
-**Editable Image Elements for Controllable Synthesis**
+**P2P-Bridge: Diffusion Bridges for 3D Point Cloud Denoising**
 
-- [Chinese](https://papernotes.org/ECCV2024/image_generation/editable_image_elements_for_controllable_synthesis/)
-- [English](https://en.papernotes.org/ECCV2024/image_generation/editable_image_elements_for_controllable_synthesis/)
-
-**Alignist: CAD-Informed Orientation Distribution Estimation by Fusing Shape and Correspondences**
-
-- [Chinese](https://papernotes.org/ECCV2024/human_understanding/alignist_cad-informed_orientation_distribution_estimation_by_fusing_shape_and_co/)
-- [English](https://en.papernotes.org/ECCV2024/human_understanding/alignist_cad-informed_orientation_distribution_estimation_by_fusing_shape_and_co/)
-
-**Motion-Prior Contrast Maximization for Dense Continuous-Time Motion Estimation**
-
-- [Chinese](https://papernotes.org/ECCV2024/video_understanding/motion-prior_contrast_maximization_for_dense_continuous-time_motion_estimation/)
-- [English](https://en.papernotes.org/ECCV2024/video_understanding/motion-prior_contrast_maximization_for_dense_continuous-time_motion_estimation/)
-
-**DenseNets Reloaded: Paradigm Shift Beyond ResNets and ViTs**
-
-- [Chinese](https://papernotes.org/ECCV2024/segmentation/densenets_reloaded_paradigm_shift_beyond_resnets_and_vits/)
-- [English](https://en.papernotes.org/ECCV2024/segmentation/densenets_reloaded_paradigm_shift_beyond_resnets_and_vits/)
-
-**Shedding More Light on Robust Classifiers Under the Lens of Energy-Based Models**
-
-- [Chinese](https://papernotes.org/ECCV2024/image_generation/shedding_more_light_on_robust_classifiers_under_the_lens_of_energy-based_models/)
-- [English](https://en.papernotes.org/ECCV2024/image_generation/shedding_more_light_on_robust_classifiers_under_the_lens_of_energy-based_models/)
-
-**Track Everything Everywhere Fast and Robustly**
-
-- [Chinese](https://papernotes.org/ECCV2024/3d_vision/track_everything_everywhere_fast_and_robustly/)
-- [English](https://en.papernotes.org/ECCV2024/3d_vision/track_everything_everywhere_fast_and_robustly/)
+- [解读](https://papernotes.org/ECCV2024/others/p2p-bridge_diffusion_bridges_for_3d_point_cloud_denoising/)
+- [note](https://en.papernotes.org/ECCV2024/others/p2p-bridge_diffusion_bridges_for_3d_point_cloud_denoising/)
 
 **E.T. the Exceptional Trajectories: Text-to-Camera-Trajectory Generation with Character Awareness**
 
-- [Chinese](https://papernotes.org/ECCV2024/others/et_the_exceptional_trajectories_text-to-camera-trajectory_generation_with_charac/)
-- [English](https://en.papernotes.org/ECCV2024/others/et_the_exceptional_trajectories_text-to-camera-trajectory_generation_with_charac/)
-
-**AFreeCA: Annotation-Free Counting for All**
-
-- [Chinese](https://papernotes.org/ECCV2024/image_generation/afreeca_annotation-free_counting_for_all/)
-- [English](https://en.papernotes.org/ECCV2024/image_generation/afreeca_annotation-free_counting_for_all/)
-
-**Instance-Dependent Noisy-Label Learning with Graphical Model Based Noise-Rate Estimation**
-
-- [Chinese](https://papernotes.org/ECCV2024/llm_evaluation/instance-dependent_noisy-label_learning_with_graphical_model_based_noise-rate_es/)
-- [English](https://en.papernotes.org/ECCV2024/llm_evaluation/instance-dependent_noisy-label_learning_with_graphical_model_based_noise-rate_es/)
+- [解读](https://papernotes.org/ECCV2024/others/et_the_exceptional_trajectories_text-to-camera-trajectory_generation_with_charac/)
+- [note](https://en.papernotes.org/ECCV2024/others/et_the_exceptional_trajectories_text-to-camera-trajectory_generation_with_charac/)
 
 **NOVUM: Neural Object Volumes for Robust Object Classification**
 
-- [Chinese](https://papernotes.org/ECCV2024/3d_vision/novum_neural_object_volumes_for_robust_object_classification/)
-- [English](https://en.papernotes.org/ECCV2024/3d_vision/novum_neural_object_volumes_for_robust_object_classification/)
-
-**Sapiens: Foundation for Human Vision Models**
-
-- [Chinese](https://papernotes.org/ECCV2024/3d_vision/sapiens_foundation_for_human_vision_models/)
-- [English](https://en.papernotes.org/ECCV2024/3d_vision/sapiens_foundation_for_human_vision_models/)
-
-**HIMO: A New Benchmark for Full-Body Human Interacting with Multiple Objects**
-
-- [Chinese](https://papernotes.org/ECCV2024/image_generation/himo_a_new_benchmark_for_full-body_human_interacting_with_multiple_objects/)
-- [English](https://en.papernotes.org/ECCV2024/image_generation/himo_a_new_benchmark_for_full-body_human_interacting_with_multiple_objects/)
-
-**Eliminating Warping Shakes for Unsupervised Online Video Stitching**
-
-- [Chinese](https://papernotes.org/ECCV2024/llm_evaluation/eliminating_warping_shakes_for_unsupervised_online_video_stitching/)
-- [English](https://en.papernotes.org/ECCV2024/llm_evaluation/eliminating_warping_shakes_for_unsupervised_online_video_stitching/)
-
-**LGM: Large Multi-view Gaussian Model for High-Resolution 3D Content Creation**
-
-- [Chinese](https://papernotes.org/ECCV2024/3d_vision/lgm_large_multi-view_gaussian_model_for_high-resolution_3d_content_creation/)
-- [English](https://en.papernotes.org/ECCV2024/3d_vision/lgm_large_multi-view_gaussian_model_for_high-resolution_3d_content_creation/)
-
-**ColorMNet: A Memory-Based Deep Spatial-Temporal Feature Propagation Network for Video Colorization**
-
-- [Chinese](https://papernotes.org/ECCV2024/llm_evaluation/colormnet_a_memory-based_deep_spatial-temporal_feature_propagation_network_for_v/)
-- [English](https://en.papernotes.org/ECCV2024/llm_evaluation/colormnet_a_memory-based_deep_spatial-temporal_feature_propagation_network_for_v/)
+- [解读](https://papernotes.org/ECCV2024/others/novum_neural_object_volumes_for_robust_object_classification/)
+- [note](https://en.papernotes.org/ECCV2024/others/novum_neural_object_volumes_for_robust_object_classification/)
 
 **Align Before Collaborate: Mitigating Feature Misalignment for Robust Multi-agent Perception**
 
-- [Chinese](https://papernotes.org/ECCV2024/others/align_before_collaborate_mitigating_feature_misalignment_for_robust_multi-agent_/)
-- [English](https://en.papernotes.org/ECCV2024/others/align_before_collaborate_mitigating_feature_misalignment_for_robust_multi-agent_/)
-
-**Generating Human Interaction Motions in Scenes with Text Control**
-
-- [Chinese](https://papernotes.org/ECCV2024/image_generation/generating_human_interaction_motions_in_scenes_with_text_control/)
-- [English](https://en.papernotes.org/ECCV2024/image_generation/generating_human_interaction_motions_in_scenes_with_text_control/)
+- [解读](https://papernotes.org/ECCV2024/others/align_before_collaborate_mitigating_feature_misalignment_for_robust_multi-agent_/)
+- [note](https://en.papernotes.org/ECCV2024/others/align_before_collaborate_mitigating_feature_misalignment_for_robust_multi-agent_/)
 
 **Mahalanobis Distance-Based Multi-view Optimal Transport for Multi-view Crowd Localization**
 
-- [Chinese](https://papernotes.org/ECCV2024/others/mahalanobis_distance-based_multi-view_optimal_transport_for_multi-view_crowd_loc/)
-- [English](https://en.papernotes.org/ECCV2024/others/mahalanobis_distance-based_multi-view_optimal_transport_for_multi-view_crowd_loc/)
-
-**Synchronous Diffusion for Unsupervised Smooth Non-rigid 3D Shape Matching**
-
-- [Chinese](https://papernotes.org/ECCV2024/graph_learning/synchronous_diffusion_for_unsupervised_smooth_non-rigid_3d_shape_matching/)
-- [English](https://en.papernotes.org/ECCV2024/graph_learning/synchronous_diffusion_for_unsupervised_smooth_non-rigid_3d_shape_matching/)
-
-**Spectral Subsurface Scattering for Material Classification**
-
-- [Chinese](https://papernotes.org/ECCV2024/human_understanding/spectral_subsurface_scattering_for_material_classification/)
-- [English](https://en.papernotes.org/ECCV2024/human_understanding/spectral_subsurface_scattering_for_material_classification/)
+- [解读](https://papernotes.org/ECCV2024/others/mahalanobis_distance-based_multi-view_optimal_transport_for_multi-view_crowd_loc/)
+- [note](https://en.papernotes.org/ECCV2024/others/mahalanobis_distance-based_multi-view_optimal_transport_for_multi-view_crowd_loc/)
 
 **Auto-GAS: Automated Proxy Discovery for Training-Free Generative Architecture Search**
 
-- [Chinese](https://papernotes.org/ECCV2024/others/auto-gas_automated_proxy_discovery_for_training-free_generative_architecture_sea/)
-- [English](https://en.papernotes.org/ECCV2024/others/auto-gas_automated_proxy_discovery_for_training-free_generative_architecture_sea/)
+- [解读](https://papernotes.org/ECCV2024/others/auto-gas_automated_proxy_discovery_for_training-free_generative_architecture_sea/)
+- [note](https://en.papernotes.org/ECCV2024/others/auto-gas_automated_proxy_discovery_for_training-free_generative_architecture_sea/)
 
 **AttnZero: Efficient Attention Discovery for Vision Transformers**
 
-- [Chinese](https://papernotes.org/ECCV2024/others/attnzero_efficient_attention_discovery_for_vision_transformers/)
-- [English](https://en.papernotes.org/ECCV2024/others/attnzero_efficient_attention_discovery_for_vision_transformers/)
+- [解读](https://papernotes.org/ECCV2024/others/attnzero_efficient_attention_discovery_for_vision_transformers/)
+- [note](https://en.papernotes.org/ECCV2024/others/attnzero_efficient_attention_discovery_for_vision_transformers/)
 
 **Dropout Mixture Low-Rank Adaptation for Visual Parameters-Efficient Fine-Tuning**
 
-- [Chinese](https://papernotes.org/ECCV2024/others/dropout_mixture_low-rank_adaptation_for_visual_parameters-efficient_fine-tuning/)
-- [English](https://en.papernotes.org/ECCV2024/others/dropout_mixture_low-rank_adaptation_for_visual_parameters-efficient_fine-tuning/)
-
-**ControlNet++: Improving Conditional Controls with Efficient Consistency Feedback**
-
-- [Chinese](https://papernotes.org/ECCV2024/segmentation/controlnet_improving_conditional_controls_with_efficient_consistency_feedback/)
-- [English](https://en.papernotes.org/ECCV2024/segmentation/controlnet_improving_conditional_controls_with_efficient_consistency_feedback/)
-
-**OneTrack: Demystifying the Conflict Between Detection and Tracking in End-to-End 3D Trackers**
-
-- [Chinese](https://papernotes.org/ECCV2024/video_understanding/onetrack_demystifying_the_conflict_between_detection_and_tracking_in_end-to-end_/)
-- [English](https://en.papernotes.org/ECCV2024/video_understanding/onetrack_demystifying_the_conflict_between_detection_and_tracking_in_end-to-end_/)
-
-**SINDER: Repairing the Singular Defects of DINOv2**
-
-- [Chinese](https://papernotes.org/ECCV2024/3d_vision/sinder_repairing_the_singular_defects_of_dinov2/)
-- [English](https://en.papernotes.org/ECCV2024/3d_vision/sinder_repairing_the_singular_defects_of_dinov2/)
-
-**Defect Spectrum: A Granular Look of Large-Scale Defect Datasets with Rich Semantics**
-
-- [Chinese](https://papernotes.org/ECCV2024/signal_comm/defect_spectrum_a_granular_look_of_large-scale_defect_datasets_with_rich_semanti/)
-- [English](https://en.papernotes.org/ECCV2024/signal_comm/defect_spectrum_a_granular_look_of_large-scale_defect_datasets_with_rich_semanti/)
-
-**Sync from the Sea: Retrieving Alignable Videos from Large-Scale Datasets**
-
-- [Chinese](https://papernotes.org/ECCV2024/llm_evaluation/sync_from_the_sea_retrieving_alignable_videos_from_large-scale_datasets/)
-- [English](https://en.papernotes.org/ECCV2024/llm_evaluation/sync_from_the_sea_retrieving_alignable_videos_from_large-scale_datasets/)
+- [解读](https://papernotes.org/ECCV2024/others/dropout_mixture_low-rank_adaptation_for_visual_parameters-efficient_fine-tuning/)
+- [note](https://en.papernotes.org/ECCV2024/others/dropout_mixture_low-rank_adaptation_for_visual_parameters-efficient_fine-tuning/)
 
 **Elegantly Written: Disentangling Writer and Character Styles for Enhancing Online Chinese Handwriting**
 
-- [Chinese](https://papernotes.org/ECCV2024/others/elegantly_written_disentangling_writer_and_character_styles_for_enhancing_online/)
-- [English](https://en.papernotes.org/ECCV2024/others/elegantly_written_disentangling_writer_and_character_styles_for_enhancing_online/)
-
-**WebRPG: Automatic Web Rendering Parameters Generation for Visual Presentation**
-
-- [Chinese](https://papernotes.org/ECCV2024/image_generation/webrpg_automatic_web_rendering_parameters_generation_for_visual_presentation/)
-- [English](https://en.papernotes.org/ECCV2024/image_generation/webrpg_automatic_web_rendering_parameters_generation_for_visual_presentation/)
-
-**When Do We Not Need Larger Vision Models?**
-
-- [Chinese](https://papernotes.org/ECCV2024/3d_vision/when_do_we_not_need_larger_vision_models/)
-- [English](https://en.papernotes.org/ECCV2024/3d_vision/when_do_we_not_need_larger_vision_models/)
+- [解读](https://papernotes.org/ECCV2024/others/elegantly_written_disentangling_writer_and_character_styles_for_enhancing_online/)
+- [note](https://en.papernotes.org/ECCV2024/others/elegantly_written_disentangling_writer_and_character_styles_for_enhancing_online/)
 
 **ADMap: Anti-disturbance Framework for Vectorized HD Map Construction**
 
-- [Chinese](https://papernotes.org/ECCV2024/others/admap_anti-disturbance_framework_for_vectorized_hd_map_construction/)
-- [English](https://en.papernotes.org/ECCV2024/others/admap_anti-disturbance_framework_for_vectorized_hd_map_construction/)
-
-**FineMatch: Aspect-Based Fine-Grained Image and Text Mismatch Detection and Correction**
-
-- [Chinese](https://papernotes.org/ECCV2024/image_generation/finematch_aspect-based_fine-grained_image_and_text_mismatch_detection_and_correc/)
-- [English](https://en.papernotes.org/ECCV2024/image_generation/finematch_aspect-based_fine-grained_image_and_text_mismatch_detection_and_correc/)
-
-**R2-Bench: Benchmarking the Robustness of Referring Perception Models Under Perturbations**
-
-- [Chinese](https://papernotes.org/ECCV2024/llm_evaluation/r2-bench_benchmarking_the_robustness_of_referring_perception_models_under_pertur/)
-- [English](https://en.papernotes.org/ECCV2024/llm_evaluation/r2-bench_benchmarking_the_robustness_of_referring_perception_models_under_pertur/)
-
-**SlotLifter: Slot-Guided Feature Lifting for Learning Object-Centric Radiance Fields**
-
-- [Chinese](https://papernotes.org/ECCV2024/3d_vision/slotlifter_slot-guided_feature_lifting_for_learning_object-centric_radiance_fiel/)
-- [English](https://en.papernotes.org/ECCV2024/3d_vision/slotlifter_slot-guided_feature_lifting_for_learning_object-centric_radiance_fiel/)
+- [解读](https://papernotes.org/ECCV2024/others/admap_anti-disturbance_framework_for_vectorized_hd_map_construction/)
+- [note](https://en.papernotes.org/ECCV2024/others/admap_anti-disturbance_framework_for_vectorized_hd_map_construction/)
 
 **CrossScore: Towards Multi-View Image Evaluation and Scoring**
 
-- [Chinese](https://papernotes.org/ECCV2024/3d_vision/crossscore_towards_multi-view_image_evaluation_and_scoring/)
-- [English](https://en.papernotes.org/ECCV2024/3d_vision/crossscore_towards_multi-view_image_evaluation_and_scoring/)
-
-**Rotary Position Embedding for Vision Transformer**
-
-- [Chinese](https://papernotes.org/ECCV2024/segmentation/rotary_position_embedding_for_vision_transformer/)
-- [English](https://en.papernotes.org/ECCV2024/segmentation/rotary_position_embedding_for_vision_transformer/)
-
-**Hierarchically Structured Neural Bones for Reconstructing Animatable Objects from Casual Videos**
-
-- [Chinese](https://papernotes.org/ECCV2024/robotics/hierarchically_structured_neural_bones_for_reconstructing_animatable_objects_fro/)
-- [English](https://en.papernotes.org/ECCV2024/robotics/hierarchically_structured_neural_bones_for_reconstructing_animatable_objects_fro/)
-
-**Semi-supervised Video Desnowing Network via Temporal Decoupling Experts and Distribution-Driven Contrastive Regularization**
-
-- [Chinese](https://papernotes.org/ECCV2024/earth_science/semi-supervised_video_desnowing_network_via_temporal_decoupling_experts_and_dist/)
-- [English](https://en.papernotes.org/ECCV2024/earth_science/semi-supervised_video_desnowing_network_via_temporal_decoupling_experts_and_dist/)
+- [解读](https://papernotes.org/ECCV2024/others/crossscore_towards_multi-view_image_evaluation_and_scoring/)
+- [note](https://en.papernotes.org/ECCV2024/others/crossscore_towards_multi-view_image_evaluation_and_scoring/)
 
 **High-Fidelity 3D Textured Shapes Generation by Sparse Encoding and Adversarial Decoding**
 
-- [Chinese](https://papernotes.org/ECCV2024/others/high-fidelity_3d_textured_shapes_generation_by_sparse_encoding_and_adversarial_d/)
-- [English](https://en.papernotes.org/ECCV2024/others/high-fidelity_3d_textured_shapes_generation_by_sparse_encoding_and_adversarial_d/)
-
-**Towards Natural Language-Guided Drones: GeoText-1652 Benchmark with Spatial Relation Matching**
-
-- [Chinese](https://papernotes.org/ECCV2024/object_detection/towards_natural_language-guided_drones_geotext-1652_benchmark_with_spatial_relat/)
-- [English](https://en.papernotes.org/ECCV2024/object_detection/towards_natural_language-guided_drones_geotext-1652_benchmark_with_spatial_relat/)
+- [解读](https://papernotes.org/ECCV2024/others/high-fidelity_3d_textured_shapes_generation_by_sparse_encoding_and_adversarial_d/)
+- [note](https://en.papernotes.org/ECCV2024/others/high-fidelity_3d_textured_shapes_generation_by_sparse_encoding_and_adversarial_d/)
 
 **ABC Easy as 123: A Blind Counter for Exemplar-Free Multi-Class Class-Agnostic Counting**
 
-- [Chinese](https://papernotes.org/ECCV2024/others/abc_easy_as_123_a_blind_counter_for_exemplar-free_multi-class_class-agnostic_cou/)
-- [English](https://en.papernotes.org/ECCV2024/others/abc_easy_as_123_a_blind_counter_for_exemplar-free_multi-class_class-agnostic_cou/)
-
-**TRAM: Global Trajectory and Motion of 3D Humans from in-the-Wild Videos**
-
-- [Chinese](https://papernotes.org/ECCV2024/3d_vision/tram_global_trajectory_and_motion_of_3d_humans_from_in-the-wild_videos/)
-- [English](https://en.papernotes.org/ECCV2024/3d_vision/tram_global_trajectory_and_motion_of_3d_humans_from_in-the-wild_videos/)
+- [解读](https://papernotes.org/ECCV2024/others/abc_easy_as_123_a_blind_counter_for_exemplar-free_multi-class_class-agnostic_cou/)
+- [note](https://en.papernotes.org/ECCV2024/others/abc_easy_as_123_a_blind_counter_for_exemplar-free_multi-class_class-agnostic_cou/)
 
 **Synergy of Sight and Semantics: Visual Intention Understanding with CLIP**
 
-- [Chinese](https://papernotes.org/ECCV2024/others/synergy_of_sight_and_semantics_visual_intention_understanding_with_clip/)
-- [English](https://en.papernotes.org/ECCV2024/others/synergy_of_sight_and_semantics_visual_intention_understanding_with_clip/)
-
-**MAGR: Manifold-Aligned Graph Regularization for Continual Action Quality Assessment**
-
-- [Chinese](https://papernotes.org/ECCV2024/llm_safety/magr_manifold-aligned_graph_regularization_for_continual_action_quality_assessme/)
-- [English](https://en.papernotes.org/ECCV2024/llm_safety/magr_manifold-aligned_graph_regularization_for_continual_action_quality_assessme/)
-
-**ELSE: Efficient Deep Neural Network Inference Through Line-Based Sparsity Exploration**
-
-- [Chinese](https://papernotes.org/ECCV2024/model_compression/else_efficient_deep_neural_network_inference_through_line-based_sparsity_explora/)
-- [English](https://en.papernotes.org/ECCV2024/model_compression/else_efficient_deep_neural_network_inference_through_line-based_sparsity_explora/)
-
-**SPAMming Labels: Efficient Annotations for the Trackers of Tomorrow**
-
-- [Chinese](https://papernotes.org/ECCV2024/video_understanding/spamming_labels_efficient_annotations_for_the_trackers_of_tomorrow/)
-- [English](https://en.papernotes.org/ECCV2024/video_understanding/spamming_labels_efficient_annotations_for_the_trackers_of_tomorrow/)
-
-**Brain-ID: Learning Contrast-Agnostic Anatomical Representations for Brain Imaging**
-
-- [Chinese](https://papernotes.org/ECCV2024/medical_imaging/brain-id_learning_contrast-agnostic_anatomical_representations_for_brain_imaging/)
-- [English](https://en.papernotes.org/ECCV2024/medical_imaging/brain-id_learning_contrast-agnostic_anatomical_representations_for_brain_imaging/)
-
-**RoadPainter: Points Are Ideal Navigators for Topology TransformER**
-
-- [Chinese](https://papernotes.org/ECCV2024/llm_nlp/roadpainter_points_are_ideal_navigators_for_topology_transformer/)
-- [English](https://en.papernotes.org/ECCV2024/llm_nlp/roadpainter_points_are_ideal_navigators_for_topology_transformer/)
+- [解读](https://papernotes.org/ECCV2024/others/synergy_of_sight_and_semantics_visual_intention_understanding_with_clip/)
+- [note](https://en.papernotes.org/ECCV2024/others/synergy_of_sight_and_semantics_visual_intention_understanding_with_clip/)
 
 **Real-Data-Driven 2000 FPS Color Video from Mosaicked Chromatic Spikes**
 
-- [Chinese](https://papernotes.org/ECCV2024/others/real-data-driven_2000_fps_color_video_from_mosaicked_chromatic_spikes/)
-- [English](https://en.papernotes.org/ECCV2024/others/real-data-driven_2000_fps_color_video_from_mosaicked_chromatic_spikes/)
+- [解读](https://papernotes.org/ECCV2024/others/real-data-driven_2000_fps_color_video_from_mosaicked_chromatic_spikes/)
+- [note](https://en.papernotes.org/ECCV2024/others/real-data-driven_2000_fps_color_video_from_mosaicked_chromatic_spikes/)
 
 **FisherRF: Active View Selection and Mapping with Radiance Fields Using Fisher Information**
 
-- [Chinese](https://papernotes.org/ECCV2024/others/fisherrf_active_view_selection_and_mapping_with_radiance_fields_using_fisher_inf/)
-- [English](https://en.papernotes.org/ECCV2024/others/fisherrf_active_view_selection_and_mapping_with_radiance_fields_using_fisher_inf/)
+- [解读](https://papernotes.org/ECCV2024/others/fisherrf_active_view_selection_and_mapping_with_radiance_fields_using_fisher_inf/)
+- [note](https://en.papernotes.org/ECCV2024/others/fisherrf_active_view_selection_and_mapping_with_radiance_fields_using_fisher_inf/)
 
 **SpatialFormer: Towards Generalizable Vision Transformers with Explicit Spatial Understanding**
 
-- [Chinese](https://papernotes.org/ECCV2024/others/spatialformer_towards_generalizable_vision_transformers_with_explicit_spatial_un/)
-- [English](https://en.papernotes.org/ECCV2024/others/spatialformer_towards_generalizable_vision_transformers_with_explicit_spatial_un/)
-
-**Distribution-Aware Robust Learning from Long-Tailed Data with Noisy Labels**
-
-- [Chinese](https://papernotes.org/ECCV2024/social_computing/distribution-aware_robust_learning_from_long-tailed_data_with_noisy_labels/)
-- [English](https://en.papernotes.org/ECCV2024/social_computing/distribution-aware_robust_learning_from_long-tailed_data_with_noisy_labels/)
-
-**GAURA: Generalizable Approach for Unified Restoration and Rendering of Arbitrary Views**
-
-- [Chinese](https://papernotes.org/ECCV2024/3d_vision/gaura_generalizable_approach_for_unified_restoration_and_rendering_of_arbitrary_/)
-- [English](https://en.papernotes.org/ECCV2024/3d_vision/gaura_generalizable_approach_for_unified_restoration_and_rendering_of_arbitrary_/)
+- [解读](https://papernotes.org/ECCV2024/others/spatialformer_towards_generalizable_vision_transformers_with_explicit_spatial_un/)
+- [note](https://en.papernotes.org/ECCV2024/others/spatialformer_towards_generalizable_vision_transformers_with_explicit_spatial_un/)
 
 **Free-Viewpoint Video of Outdoor Sports Using a Flying Camera**
 
-- [Chinese](https://papernotes.org/ECCV2024/others/free-viewpoint_video_of_outdoor_sports_using_a_flying_camera/)
-- [English](https://en.papernotes.org/ECCV2024/others/free-viewpoint_video_of_outdoor_sports_using_a_flying_camera/)
-
-**Architecture-Agnostic Untrained Network Priors for Image Reconstruction with Frequency Regularization**
-
-- [Chinese](https://papernotes.org/ECCV2024/medical_imaging/architecture-agnostic_untrained_network_priors_for_image_reconstruction_with_fre/)
-- [English](https://en.papernotes.org/ECCV2024/medical_imaging/architecture-agnostic_untrained_network_priors_for_image_reconstruction_with_fre/)
+- [解读](https://papernotes.org/ECCV2024/others/free-viewpoint_video_of_outdoor_sports_using_a_flying_camera/)
+- [note](https://en.papernotes.org/ECCV2024/others/free-viewpoint_video_of_outdoor_sports_using_a_flying_camera/)
 
 **Wavelength-Embedding-Guided Filter-Array Transformer for Spectral Demosaicing**
 
-- [Chinese](https://papernotes.org/ECCV2024/others/wavelength-embedding-guided_filter-array_transformer_for_spectral_demosaicing/)
-- [English](https://en.papernotes.org/ECCV2024/others/wavelength-embedding-guided_filter-array_transformer_for_spectral_demosaicing/)
-
-**Handling the Non-smooth Challenge in Tensor SVD: A Multi-objective Tensor Recovery Framework**
-
-- [Chinese](https://papernotes.org/ECCV2024/optimization/handling_the_non-smooth_challenge_in_tensor_svd_a_multi-objective_tensor_recover/)
-- [English](https://en.papernotes.org/ECCV2024/optimization/handling_the_non-smooth_challenge_in_tensor_svd_a_multi-objective_tensor_recover/)
-
-**QueryCDR: Query-Based Controllable Distortion Rectification Network for Fisheye Images**
-
-- [Chinese](https://papernotes.org/ECCV2024/signal_comm/querycdr_query-based_controllable_distortion_rectification_network_for_fisheye_i/)
-- [English](https://en.papernotes.org/ECCV2024/signal_comm/querycdr_query-based_controllable_distortion_rectification_network_for_fisheye_i/)
-
-**FastCAD: Real-Time CAD Retrieval and Alignment from Scans and Videos**
-
-- [Chinese](https://papernotes.org/ECCV2024/3d_vision/fastcad_real-time_cad_retrieval_and_alignment_from_scans_and_videos/)
-- [English](https://en.papernotes.org/ECCV2024/3d_vision/fastcad_real-time_cad_retrieval_and_alignment_from_scans_and_videos/)
-
-**Latent-INR: A Flexible Framework for Implicit Representations of Videos with Discriminative Semantics**
-
-- [Chinese](https://papernotes.org/ECCV2024/audio_speech/latent-inr_a_flexible_framework_for_implicit_representations_of_videos_with_disc/)
-- [English](https://en.papernotes.org/ECCV2024/audio_speech/latent-inr_a_flexible_framework_for_implicit_representations_of_videos_with_disc/)
-
-**Efficient Diffusion Transformer with Step-Wise Dynamic Attention Mediators**
-
-- [Chinese](https://papernotes.org/ECCV2024/image_restoration/efficient_diffusion_transformer_with_step-wise_dynamic_attention_mediators/)
-- [English](https://en.papernotes.org/ECCV2024/image_restoration/efficient_diffusion_transformer_with_step-wise_dynamic_attention_mediators/)
-
-**Image-Feature Weak-to-Strong Consistency: An Enhanced Paradigm for Semi-supervised Learning**
-
-- [Chinese](https://papernotes.org/ECCV2024/llm_evaluation/image-feature_weak-to-strong_consistency_an_enhanced_paradigm_for_semi-supervise/)
-- [English](https://en.papernotes.org/ECCV2024/llm_evaluation/image-feature_weak-to-strong_consistency_an_enhanced_paradigm_for_semi-supervise/)
-
-**IDOL: Unified Dual-Modal Latent Diffusion for Human-Centric Joint Video-Depth Generation**
-
-- [Chinese](https://papernotes.org/ECCV2024/3d_vision/idol_unified_dual-modal_latent_diffusion_for_human-centric_joint_video-depth_gen/)
-- [English](https://en.papernotes.org/ECCV2024/3d_vision/idol_unified_dual-modal_latent_diffusion_for_human-centric_joint_video-depth_gen/)
-
-**RPBG: Towards Robust Neural Point-Based Graphics in the Wild**
-
-- [Chinese](https://papernotes.org/ECCV2024/image_generation/rpbg_towards_robust_neural_point-based_graphics_in_the_wild/)
-- [English](https://en.papernotes.org/ECCV2024/image_generation/rpbg_towards_robust_neural_point-based_graphics_in_the_wild/)
-
-**TAPTR: Tracking Any Point with Transformers as Detection**
-
-- [Chinese](https://papernotes.org/ECCV2024/object_detection/taptr_tracking_any_point_with_transformers_as_detection/)
-- [English](https://en.papernotes.org/ECCV2024/object_detection/taptr_tracking_any_point_with_transformers_as_detection/)
-
-**CityGaussian: Real-Time High-Quality Large-Scale Scene Rendering with Gaussians**
-
-- [Chinese](https://papernotes.org/ECCV2024/3d_vision/citygaussian_real-time_high-quality_large-scale_scene_rendering_with_gaussians/)
-- [English](https://en.papernotes.org/ECCV2024/3d_vision/citygaussian_real-time_high-quality_large-scale_scene_rendering_with_gaussians/)
-
-**LEIA: Latent View-Invariant Embeddings for Implicit 3D Articulation**
-
-- [Chinese](https://papernotes.org/ECCV2024/3d_vision/leia_latent_view-invariant_embeddings_for_implicit_3d_articulation/)
-- [English](https://en.papernotes.org/ECCV2024/3d_vision/leia_latent_view-invariant_embeddings_for_implicit_3d_articulation/)
-
-**Visible and Clear: Finding Tiny Objects in Difference Map**
-
-- [Chinese](https://papernotes.org/ECCV2024/object_detection/visible_and_clear_finding_tiny_objects_in_difference_map/)
-- [English](https://en.papernotes.org/ECCV2024/object_detection/visible_and_clear_finding_tiny_objects_in_difference_map/)
-
-**FreeCompose: Generic Zero-Shot Image Composition with Diffusion Prior**
-
-- [Chinese](https://papernotes.org/ECCV2024/image_generation/freecompose_generic_zero-shot_image_composition_with_diffusion_prior/)
-- [English](https://en.papernotes.org/ECCV2024/image_generation/freecompose_generic_zero-shot_image_composition_with_diffusion_prior/)
-
-**Efficient and Versatile Robust Fine-Tuning of Zero-Shot Models**
-
-- [Chinese](https://papernotes.org/ECCV2024/segmentation/efficient_and_versatile_robust_fine-tuning_of_zero-shot_models/)
-- [English](https://en.papernotes.org/ECCV2024/segmentation/efficient_and_versatile_robust_fine-tuning_of_zero-shot_models/)
-
-**BlazeBVD: Make Scale-Time Equalization Great Again for Blind Video Deflickering**
-
-- [Chinese](https://papernotes.org/ECCV2024/video_generation/blazebvd_make_scale-time_equalization_great_again_for_blind_video_deflickering/)
-- [English](https://en.papernotes.org/ECCV2024/video_generation/blazebvd_make_scale-time_equalization_great_again_for_blind_video_deflickering/)
-
-**GRA: Detecting Oriented Objects Through Group-Wise Rotating and Attention**
-
-- [Chinese](https://papernotes.org/ECCV2024/object_detection/gra_detecting_oriented_objects_through_group-wise_rotating_and_attention/)
-- [English](https://en.papernotes.org/ECCV2024/object_detection/gra_detecting_oriented_objects_through_group-wise_rotating_and_attention/)
-
-**Enhancing Vectorized Map Perception with Historical Rasterized Maps**
-
-- [Chinese](https://papernotes.org/ECCV2024/autonomous_driving/enhancing_vectorized_map_perception_with_historical_rasterized_maps/)
-- [English](https://en.papernotes.org/ECCV2024/autonomous_driving/enhancing_vectorized_map_perception_with_historical_rasterized_maps/)
-
-**LivePhoto: Real Image Animation with Text-Guided Motion Control**
-
-- [Chinese](https://papernotes.org/ECCV2024/image_generation/livephoto_real_image_animation_with_text-guided_motion_control/)
-- [English](https://en.papernotes.org/ECCV2024/image_generation/livephoto_real_image_animation_with_text-guided_motion_control/)
-
-**You Only Learn One Query: Learning Unified Human Query for Single-Stage Multi-person Multi-task Human-Centric Perception**
-
-- [Chinese](https://papernotes.org/ECCV2024/segmentation/you_only_learn_one_query_learning_unified_human_query_for_single-stage_multi-per/)
-- [English](https://en.papernotes.org/ECCV2024/segmentation/you_only_learn_one_query_learning_unified_human_query_for_single-stage_multi-per/)
-
-**I Can&apos;t Believe It&apos;s Not Scene Flow!**
-
-- [Chinese](https://papernotes.org/ECCV2024/llm_pretraining/i_canapost_believe_itaposs_not_scene_flow/)
-- [English](https://en.papernotes.org/ECCV2024/llm_pretraining/i_canapost_believe_itaposs_not_scene_flow/)
-
-**Bi-directional Contextual Attention for 3D Dense Captioning**
-
-- [Chinese](https://papernotes.org/ECCV2024/3d_vision/bi-directional_contextual_attention_for_3d_dense_captioning/)
-- [English](https://en.papernotes.org/ECCV2024/3d_vision/bi-directional_contextual_attention_for_3d_dense_captioning/)
-
-**PetFace: A Large-Scale Dataset and Benchmark for Animal Identification**
-
-- [Chinese](https://papernotes.org/ECCV2024/llm_evaluation/petface_a_large-scale_dataset_and_benchmark_for_animal_identification/)
-- [English](https://en.papernotes.org/ECCV2024/llm_evaluation/petface_a_large-scale_dataset_and_benchmark_for_animal_identification/)
-
-**AID-AppEAL: Automatic Image Dataset and Algorithm for Content Appeal Enhancement and Assessment Labeling**
-
-- [Chinese](https://papernotes.org/ECCV2024/recommender/aid-appeal_automatic_image_dataset_and_algorithm_for_content_appeal_enhancement_/)
-- [English](https://en.papernotes.org/ECCV2024/recommender/aid-appeal_automatic_image_dataset_and_algorithm_for_content_appeal_enhancement_/)
-
-**OneRestore: A Universal Restoration Framework for Composite Degradation**
-
-- [Chinese](https://papernotes.org/ECCV2024/information_retrieval/onerestore_a_universal_restoration_framework_for_composite_degradation/)
-- [English](https://en.papernotes.org/ECCV2024/information_retrieval/onerestore_a_universal_restoration_framework_for_composite_degradation/)
-
-**Spherical Linear Interpolation and Text-Anchoring for Zero-Shot Composed Image Retrieval**
-
-- [Chinese](https://papernotes.org/ECCV2024/llm_evaluation/spherical_linear_interpolation_and_text-anchoring_for_zero-shot_composed_image_r/)
-- [English](https://en.papernotes.org/ECCV2024/llm_evaluation/spherical_linear_interpolation_and_text-anchoring_for_zero-shot_composed_image_r/)
+- [解读](https://papernotes.org/ECCV2024/others/wavelength-embedding-guided_filter-array_transformer_for_spectral_demosaicing/)
+- [note](https://en.papernotes.org/ECCV2024/others/wavelength-embedding-guided_filter-array_transformer_for_spectral_demosaicing/)
 
 **COIN-Matting: Confounder Intervention for Image Matting**
 
-- [Chinese](https://papernotes.org/ECCV2024/others/coin-matting_confounder_intervention_for_image_matting/)
-- [English](https://en.papernotes.org/ECCV2024/others/coin-matting_confounder_intervention_for_image_matting/)
-
-**EgoExo-Fitness: Towards Egocentric and Exocentric Full-Body Action Understanding**
-
-- [Chinese](https://papernotes.org/ECCV2024/interpretability/egoexo-fitness_towards_egocentric_and_exocentric_full-body_action_understanding/)
-- [English](https://en.papernotes.org/ECCV2024/interpretability/egoexo-fitness_towards_egocentric_and_exocentric_full-body_action_understanding/)
-
-**Train Till You Drop: Towards Stable and Robust Source-Free Unsupervised 3D Domain Adaptation**
-
-- [Chinese](https://papernotes.org/ECCV2024/autonomous_driving/train_till_you_drop_towards_stable_and_robust_source-free_unsupervised_3d_domain/)
-- [English](https://en.papernotes.org/ECCV2024/autonomous_driving/train_till_you_drop_towards_stable_and_robust_source-free_unsupervised_3d_domain/)
+- [解读](https://papernotes.org/ECCV2024/others/coin-matting_confounder_intervention_for_image_matting/)
+- [note](https://en.papernotes.org/ECCV2024/others/coin-matting_confounder_intervention_for_image_matting/)
 
 **Momentum Auxiliary Network for Supervised Local Learning**
 
-- [Chinese](https://papernotes.org/ECCV2024/others/momentum_auxiliary_network_for_supervised_local_learning/)
-- [English](https://en.papernotes.org/ECCV2024/others/momentum_auxiliary_network_for_supervised_local_learning/)
+- [解读](https://papernotes.org/ECCV2024/others/momentum_auxiliary_network_for_supervised_local_learning/)
+- [note](https://en.papernotes.org/ECCV2024/others/momentum_auxiliary_network_for_supervised_local_learning/)
 
 **HPFF: Hierarchical Locally Supervised Learning with Patch Feature Fusion**
 
-- [Chinese](https://papernotes.org/ECCV2024/others/hpff_hierarchical_locally_supervised_learning_with_patch_feature_fusion/)
-- [English](https://en.papernotes.org/ECCV2024/others/hpff_hierarchical_locally_supervised_learning_with_patch_feature_fusion/)
+- [解读](https://papernotes.org/ECCV2024/others/hpff_hierarchical_locally_supervised_learning_with_patch_feature_fusion/)
+- [note](https://en.papernotes.org/ECCV2024/others/hpff_hierarchical_locally_supervised_learning_with_patch_feature_fusion/)
 
 **AddMe: Zero-Shot Group-Photo Synthesis by Inserting People Into Scenes**
 
-- [Chinese](https://papernotes.org/ECCV2024/others/addme_zero-shot_group-photo_synthesis_by_inserting_people_into_scenes/)
-- [English](https://en.papernotes.org/ECCV2024/others/addme_zero-shot_group-photo_synthesis_by_inserting_people_into_scenes/)
-
-**Binomial Self-Compensation for Motion Error in Dynamic 3D Scanning**
-
-- [Chinese](https://papernotes.org/ECCV2024/3d_vision/binomial_self-compensation_for_motion_error_in_dynamic_3d_scanning/)
-- [English](https://en.papernotes.org/ECCV2024/3d_vision/binomial_self-compensation_for_motion_error_in_dynamic_3d_scanning/)
-
-**RGNet: A Unified Clip Retrieval and Grounding Network for Long Videos**
-
-- [Chinese](https://papernotes.org/ECCV2024/video_understanding/rgnet_a_unified_clip_retrieval_and_grounding_network_for_long_videos/)
-- [English](https://en.papernotes.org/ECCV2024/video_understanding/rgnet_a_unified_clip_retrieval_and_grounding_network_for_long_videos/)
+- [解读](https://papernotes.org/ECCV2024/others/addme_zero-shot_group-photo_synthesis_by_inserting_people_into_scenes/)
+- [note](https://en.papernotes.org/ECCV2024/others/addme_zero-shot_group-photo_synthesis_by_inserting_people_into_scenes/)
 
 **Rethinking Data Bias: Dataset Copyright Protection via Embedding Class-Wise Hidden Bias**
 
-- [Chinese](https://papernotes.org/ECCV2024/others/rethinking_data_bias_dataset_copyright_protection_via_embedding_class-wise_hidde/)
-- [English](https://en.papernotes.org/ECCV2024/others/rethinking_data_bias_dataset_copyright_protection_via_embedding_class-wise_hidde/)
-
-**AdaGlimpse: Active Visual Exploration with Arbitrary Glimpse Position and Scale**
-
-- [Chinese](https://papernotes.org/ECCV2024/reinforcement_learning/adaglimpse_active_visual_exploration_with_arbitrary_glimpse_position_and_scale/)
-- [English](https://en.papernotes.org/ECCV2024/reinforcement_learning/adaglimpse_active_visual_exploration_with_arbitrary_glimpse_position_and_scale/)
-
-**PLOT: Text-Based Person Search with Part Slot Attention for Corresponding Part Discovery**
-
-- [Chinese](https://papernotes.org/ECCV2024/interpretability/plot_text-based_person_search_with_part_slot_attention_for_corresponding_part_di/)
-- [English](https://en.papernotes.org/ECCV2024/interpretability/plot_text-based_person_search_with_part_slot_attention_for_corresponding_part_di/)
-
-**Deep Nets with Subsampling Layers Unwittingly Discard Useful Activations at Test-Time**
-
-- [Chinese](https://papernotes.org/ECCV2024/segmentation/deep_nets_with_subsampling_layers_unwittingly_discard_useful_activations_at_test/)
-- [English](https://en.papernotes.org/ECCV2024/segmentation/deep_nets_with_subsampling_layers_unwittingly_discard_useful_activations_at_test/)
-
-**GeoWizard: Unleashing the Diffusion Priors for 3D Geometry Estimation from a Single Image**
-
-- [Chinese](https://papernotes.org/ECCV2024/3d_vision/geowizard_unleashing_the_diffusion_priors_for_3d_geometry_estimation_from_a_sing/)
-- [English](https://en.papernotes.org/ECCV2024/3d_vision/geowizard_unleashing_the_diffusion_priors_for_3d_geometry_estimation_from_a_sing/)
-
-**PosFormer: Recognizing Complex Handwritten Mathematical Expression with Position Forest Transformer**
-
-- [Chinese](https://papernotes.org/ECCV2024/self_supervised/posformer_recognizing_complex_handwritten_mathematical_expression_with_position_/)
-- [English](https://en.papernotes.org/ECCV2024/self_supervised/posformer_recognizing_complex_handwritten_mathematical_expression_with_position_/)
-
-**Generating 3D House Wireframes with Semantics**
-
-- [Chinese](https://papernotes.org/ECCV2024/image_generation/generating_3d_house_wireframes_with_semantics/)
-- [English](https://en.papernotes.org/ECCV2024/image_generation/generating_3d_house_wireframes_with_semantics/)
-
-**OAPT: Offset-Aware Partition Transformer for Double JPEG Artifacts Removal**
-
-- [Chinese](https://papernotes.org/ECCV2024/image_restoration/oapt_offset-aware_partition_transformer_for_double_jpeg_artifacts_removal/)
-- [English](https://en.papernotes.org/ECCV2024/image_restoration/oapt_offset-aware_partition_transformer_for_double_jpeg_artifacts_removal/)
+- [解读](https://papernotes.org/ECCV2024/others/rethinking_data_bias_dataset_copyright_protection_via_embedding_class-wise_hidde/)
+- [note](https://en.papernotes.org/ECCV2024/others/rethinking_data_bias_dataset_copyright_protection_via_embedding_class-wise_hidde/)
 
 **Rebalancing Using Estimated Class Distribution for Imbalanced Semi-supervised Learning Under Class Distribution Mismatch**
 
-- [Chinese](https://papernotes.org/ECCV2024/others/rebalancing_using_estimated_class_distribution_for_imbalanced_semi-supervised_le/)
-- [English](https://en.papernotes.org/ECCV2024/others/rebalancing_using_estimated_class_distribution_for_imbalanced_semi-supervised_le/)
-
-**Vista3D: Unravel the 3D Darkside of a Single Image**
-
-- [Chinese](https://papernotes.org/ECCV2024/3d_vision/vista3d_unravel_the_3d_darkside_of_a_single_image/)
-- [English](https://en.papernotes.org/ECCV2024/3d_vision/vista3d_unravel_the_3d_darkside_of_a_single_image/)
-
-**DragAnything: Motion Control for Anything Using Entity Representation**
-
-- [Chinese](https://papernotes.org/ECCV2024/video_generation/draganything_motion_control_for_anything_using_entity_representation/)
-- [English](https://en.papernotes.org/ECCV2024/video_generation/draganything_motion_control_for_anything_using_entity_representation/)
+- [解读](https://papernotes.org/ECCV2024/others/rebalancing_using_estimated_class_distribution_for_imbalanced_semi-supervised_le/)
+- [note](https://en.papernotes.org/ECCV2024/others/rebalancing_using_estimated_class_distribution_for_imbalanced_semi-supervised_le/)
 
 **Object-Aware NIR-to-Visible Translation**
 
-- [Chinese](https://papernotes.org/ECCV2024/others/object-aware_nir-to-visible_translation/)
-- [English](https://en.papernotes.org/ECCV2024/others/object-aware_nir-to-visible_translation/)
-
-**Chameleon: A Data-Efficient Generalist for Dense Visual Prediction in the Wild**
-
-- [Chinese](https://papernotes.org/ECCV2024/medical_imaging/chameleon_a_data-efficient_generalist_for_dense_visual_prediction_in_the_wild/)
-- [English](https://en.papernotes.org/ECCV2024/medical_imaging/chameleon_a_data-efficient_generalist_for_dense_visual_prediction_in_the_wild/)
-
-**Dataset Enhancement with Instance-Level Augmentations**
-
-- [Chinese](https://papernotes.org/ECCV2024/segmentation/dataset_enhancement_with_instance-level_augmentations/)
-- [English](https://en.papernotes.org/ECCV2024/segmentation/dataset_enhancement_with_instance-level_augmentations/)
-
-**ReGround: Improving Textual and Spatial Grounding at No Cost**
-
-- [Chinese](https://papernotes.org/ECCV2024/object_detection/reground_improving_textual_and_spatial_grounding_at_no_cost/)
-- [English](https://en.papernotes.org/ECCV2024/object_detection/reground_improving_textual_and_spatial_grounding_at_no_cost/)
-
-**AFF-ttention! Affordances and Attention Models for Short-Term Object Interaction Anticipation**
-
-- [Chinese](https://papernotes.org/ECCV2024/robotics/aff-ttention_affordances_and_attention_models_for_short-term_object_interaction_/)
-- [English](https://en.papernotes.org/ECCV2024/robotics/aff-ttention_affordances_and_attention_models_for_short-term_object_interaction_/)
-
-**3DFG-PIFu: 3D Feature Grids for Human Digitization from Sparse Views**
-
-- [Chinese](https://papernotes.org/ECCV2024/human_understanding/3dfg-pifu_3d_feature_grids_for_human_digitization_from_sparse_views/)
-- [English](https://en.papernotes.org/ECCV2024/human_understanding/3dfg-pifu_3d_feature_grids_for_human_digitization_from_sparse_views/)
+- [解读](https://papernotes.org/ECCV2024/others/object-aware_nir-to-visible_translation/)
+- [note](https://en.papernotes.org/ECCV2024/others/object-aware_nir-to-visible_translation/)
 
 **Improving Point-Based Crowd Counting and Localization Based on Auxiliary Point Guidance**
 
-- [Chinese](https://papernotes.org/ECCV2024/others/improving_point-based_crowd_counting_and_localization_based_on_auxiliary_point_g/)
-- [English](https://en.papernotes.org/ECCV2024/others/improving_point-based_crowd_counting_and_localization_based_on_auxiliary_point_g/)
-
-**AugDETR: Improving Multi-scale Learning for Detection Transformer**
-
-- [Chinese](https://papernotes.org/ECCV2024/object_detection/augdetr_improving_multi-scale_learning_for_detection_transformer/)
-- [English](https://en.papernotes.org/ECCV2024/object_detection/augdetr_improving_multi-scale_learning_for_detection_transformer/)
+- [解读](https://papernotes.org/ECCV2024/others/improving_point-based_crowd_counting_and_localization_based_on_auxiliary_point_g/)
+- [note](https://en.papernotes.org/ECCV2024/others/improving_point-based_crowd_counting_and_localization_based_on_auxiliary_point_g/)
 
 **Non-parametric Sensor Noise Modeling and Synthesis**
 
-- [Chinese](https://papernotes.org/ECCV2024/others/non-parametric_sensor_noise_modeling_and_synthesis/)
-- [English](https://en.papernotes.org/ECCV2024/others/non-parametric_sensor_noise_modeling_and_synthesis/)
-
-**DreamStruct: Understanding Slides and User Interfaces via Synthetic Data Generation**
-
-- [Chinese](https://papernotes.org/ECCV2024/code_intelligence/dreamstruct_understanding_slides_and_user_interfaces_via_synthetic_data_generati/)
-- [English](https://en.papernotes.org/ECCV2024/code_intelligence/dreamstruct_understanding_slides_and_user_interfaces_via_synthetic_data_generati/)
-
-**Distribution Alignment for Fully Test-Time Adaptation with Dynamic Online Data Streams**
-
-- [Chinese](https://papernotes.org/ECCV2024/llm_evaluation/distribution_alignment_for_fully_test-time_adaptation_with_dynamic_online_data_s/)
-- [English](https://en.papernotes.org/ECCV2024/llm_evaluation/distribution_alignment_for_fully_test-time_adaptation_with_dynamic_online_data_s/)
-
-**SemTrack: A Large-Scale Dataset for Semantic Tracking in the Wild**
-
-- [Chinese](https://papernotes.org/ECCV2024/video_understanding/semtrack_a_large-scale_dataset_for_semantic_tracking_in_the_wild/)
-- [English](https://en.papernotes.org/ECCV2024/video_understanding/semtrack_a_large-scale_dataset_for_semantic_tracking_in_the_wild/)
-
-**Is User Feedback Always Informative? Retrieval Latent Defending for Semi-supervised Domain Adaptation Without Source Data**
-
-- [Chinese](https://papernotes.org/ECCV2024/medical_imaging/is_user_feedback_always_informative_retrieval_latent_defending_for_semi-supervis/)
-- [English](https://en.papernotes.org/ECCV2024/medical_imaging/is_user_feedback_always_informative_retrieval_latent_defending_for_semi-supervis/)
-
-**FOREST2SEQ: Revitalizing Order Prior for Sequential Indoor Scene Synthesis**
-
-- [Chinese](https://papernotes.org/ECCV2024/3d_vision/forest2seq_revitalizing_order_prior_for_sequential_indoor_scene_synthesis/)
-- [English](https://en.papernotes.org/ECCV2024/3d_vision/forest2seq_revitalizing_order_prior_for_sequential_indoor_scene_synthesis/)
-
-**Brain Netflix: Scaling Data to Reconstruct Videos from Brain Signals**
-
-- [Chinese](https://papernotes.org/ECCV2024/medical_imaging/brain_netflix_scaling_data_to_reconstruct_videos_from_brain_signals/)
-- [English](https://en.papernotes.org/ECCV2024/medical_imaging/brain_netflix_scaling_data_to_reconstruct_videos_from_brain_signals/)
-
-**Deep Cost Ray Fusion for Sparse Depth Video Completion**
-
-- [Chinese](https://papernotes.org/ECCV2024/llm_evaluation/deep_cost_ray_fusion_for_sparse_depth_video_completion/)
-- [English](https://en.papernotes.org/ECCV2024/llm_evaluation/deep_cost_ray_fusion_for_sparse_depth_video_completion/)
-
-**SAFNet: Selective Alignment Fusion Network for Efficient HDR Imaging**
-
-- [Chinese](https://papernotes.org/ECCV2024/video_understanding/safnet_selective_alignment_fusion_network_for_efficient_hdr_imaging/)
-- [English](https://en.papernotes.org/ECCV2024/video_understanding/safnet_selective_alignment_fusion_network_for_efficient_hdr_imaging/)
-
-**Upper-Body Hierarchical Graph for Skeleton Based Emotion Recognition in Assistive Driving**
-
-- [Chinese](https://papernotes.org/ECCV2024/human_understanding/upper-body_hierarchical_graph_for_skeleton_based_emotion_recognition_in_assistiv/)
-- [English](https://en.papernotes.org/ECCV2024/human_understanding/upper-body_hierarchical_graph_for_skeleton_based_emotion_recognition_in_assistiv/)
-
-**MacDiff: Unified Skeleton Modeling with Masked Conditional Diffusion**
-
-- [Chinese](https://papernotes.org/ECCV2024/image_generation/macdiff_unified_skeleton_modeling_with_masked_conditional_diffusion/)
-- [English](https://en.papernotes.org/ECCV2024/image_generation/macdiff_unified_skeleton_modeling_with_masked_conditional_diffusion/)
+- [解读](https://papernotes.org/ECCV2024/others/non-parametric_sensor_noise_modeling_and_synthesis/)
+- [note](https://en.papernotes.org/ECCV2024/others/non-parametric_sensor_noise_modeling_and_synthesis/)
 
 **Exploring Guided Sampling of Conditional GANs**
 
-- [Chinese](https://papernotes.org/ECCV2024/others/exploring_guided_sampling_of_conditional_gans/)
-- [English](https://en.papernotes.org/ECCV2024/others/exploring_guided_sampling_of_conditional_gans/)
-
-**DAMSDet: Dynamic Adaptive Multispectral Detection Transformer with Competitive Query Selection and Adaptive Feature Fusion**
-
-- [Chinese](https://papernotes.org/ECCV2024/object_detection/damsdet_dynamic_adaptive_multispectral_detection_transformer_with_competitive_qu/)
-- [English](https://en.papernotes.org/ECCV2024/object_detection/damsdet_dynamic_adaptive_multispectral_detection_transformer_with_competitive_qu/)
-
-**Tensorial Template Matching for Fast Cross-Correlation with Rotations and Its Application for Tomography**
-
-- [Chinese](https://papernotes.org/ECCV2024/object_detection/tensorial_template_matching_for_fast_cross-correlation_with_rotations_and_its_ap/)
-- [English](https://en.papernotes.org/ECCV2024/object_detection/tensorial_template_matching_for_fast_cross-correlation_with_rotations_and_its_ap/)
+- [解读](https://papernotes.org/ECCV2024/others/exploring_guided_sampling_of_conditional_gans/)
+- [note](https://en.papernotes.org/ECCV2024/others/exploring_guided_sampling_of_conditional_gans/)
 
 **Foster Adaptivity and Balance in Learning with Noisy Labels**
 
-- [Chinese](https://papernotes.org/ECCV2024/others/foster_adaptivity_and_balance_in_learning_with_noisy_labels/)
-- [English](https://en.papernotes.org/ECCV2024/others/foster_adaptivity_and_balance_in_learning_with_noisy_labels/)
+- [解读](https://papernotes.org/ECCV2024/others/foster_adaptivity_and_balance_in_learning_with_noisy_labels/)
+- [note](https://en.papernotes.org/ECCV2024/others/foster_adaptivity_and_balance_in_learning_with_noisy_labels/)
 
 **MemBN: Robust Test-Time Adaptation via Batch Norm with Statistics Memory**
 
-- [Chinese](https://papernotes.org/ECCV2024/others/membn_robust_test-time_adaptation_via_batch_norm_with_statistics_memory/)
-- [English](https://en.papernotes.org/ECCV2024/others/membn_robust_test-time_adaptation_via_batch_norm_with_statistics_memory/)
+- [解读](https://papernotes.org/ECCV2024/others/membn_robust_test-time_adaptation_via_batch_norm_with_statistics_memory/)
+- [note](https://en.papernotes.org/ECCV2024/others/membn_robust_test-time_adaptation_via_batch_norm_with_statistics_memory/)
 
 **Bidirectional Uncertainty-Based Active Learning for Open-Set Annotation**
 
-- [Chinese](https://papernotes.org/ECCV2024/others/bidirectional_uncertainty-based_active_learning_for_open-set_annotation/)
-- [English](https://en.papernotes.org/ECCV2024/others/bidirectional_uncertainty-based_active_learning_for_open-set_annotation/)
+- [解读](https://papernotes.org/ECCV2024/others/bidirectional_uncertainty-based_active_learning_for_open-set_annotation/)
+- [note](https://en.papernotes.org/ECCV2024/others/bidirectional_uncertainty-based_active_learning_for_open-set_annotation/)
 
 **D-SCo: Dual-Stream Conditional Diffusion for Monocular Hand-Held Object Reconstruction**
 
-- [Chinese](https://papernotes.org/ECCV2024/3d_vision/d-sco_dual-stream_conditional_diffusion_for_monocular_hand-held_object_reconstru/)
-- [English](https://en.papernotes.org/ECCV2024/3d_vision/d-sco_dual-stream_conditional_diffusion_for_monocular_hand-held_object_reconstru/)
-
-**UniFS: Universal Few-Shot Instance Perception with Point Representations**
-
-- [Chinese](https://papernotes.org/ECCV2024/segmentation/unifs_universal_few-shot_instance_perception_with_point_representations/)
-- [English](https://en.papernotes.org/ECCV2024/segmentation/unifs_universal_few-shot_instance_perception_with_point_representations/)
-
-**SUPERGAUSSIAN: Repurposing Video Models for 3D Super Resolution**
-
-- [Chinese](https://papernotes.org/ECCV2024/3d_vision/supergaussian_repurposing_video_models_for_3d_super_resolution/)
-- [English](https://en.papernotes.org/ECCV2024/3d_vision/supergaussian_repurposing_video_models_for_3d_super_resolution/)
-
-**Combining Generative and Geometry Priors for Wide-Angle Portrait Correction**
-
-- [Chinese](https://papernotes.org/ECCV2024/human_understanding/combining_generative_and_geometry_priors_for_wide-angle_portrait_correction/)
-- [English](https://en.papernotes.org/ECCV2024/human_understanding/combining_generative_and_geometry_priors_for_wide-angle_portrait_correction/)
-
-**Exploring the Feature Extraction and Relation Modeling For Light-Weight Transformer Tracking**
-
-- [Chinese](https://papernotes.org/ECCV2024/video_understanding/exploring_the_feature_extraction_and_relation_modeling_for_light-weight_transfor/)
-- [English](https://en.papernotes.org/ECCV2024/video_understanding/exploring_the_feature_extraction_and_relation_modeling_for_light-weight_transfor/)
-
-**OLAF: A Plug-and-Play Framework for Enhanced Multi-object Multi-part Scene Parsing**
-
-- [Chinese](https://papernotes.org/ECCV2024/segmentation/olaf_a_plug-and-play_framework_for_enhanced_multi-object_multi-part_scene_parsin/)
-- [English](https://en.papernotes.org/ECCV2024/segmentation/olaf_a_plug-and-play_framework_for_enhanced_multi-object_multi-part_scene_parsin/)
-
-**3DEgo: 3D Editing on the Go!**
-
-- [Chinese](https://papernotes.org/ECCV2024/3d_vision/3dego_3d_editing_on_the_go/)
-- [English](https://en.papernotes.org/ECCV2024/3d_vision/3dego_3d_editing_on_the_go/)
-
-**Controlling the World by Sleight of Hand**
-
-- [Chinese](https://papernotes.org/ECCV2024/image_generation/controlling_the_world_by_sleight_of_hand/)
-- [English](https://en.papernotes.org/ECCV2024/image_generation/controlling_the_world_by_sleight_of_hand/)
+- [解读](https://papernotes.org/ECCV2024/others/d-sco_dual-stream_conditional_diffusion_for_monocular_hand-held_object_reconstru/)
+- [note](https://en.papernotes.org/ECCV2024/others/d-sco_dual-stream_conditional_diffusion_for_monocular_hand-held_object_reconstru/)
 
 **Enhancing Optimization Robustness in 1-Bit Neural Networks Through Stochastic Sign Descent**
 
-- [Chinese](https://papernotes.org/ECCV2024/others/enhancing_optimization_robustness_in_1-bit_neural_networks_through_stochastic_si/)
-- [English](https://en.papernotes.org/ECCV2024/others/enhancing_optimization_robustness_in_1-bit_neural_networks_through_stochastic_si/)
+- [解读](https://papernotes.org/ECCV2024/others/enhancing_optimization_robustness_in_1-bit_neural_networks_through_stochastic_si/)
+- [note](https://en.papernotes.org/ECCV2024/others/enhancing_optimization_robustness_in_1-bit_neural_networks_through_stochastic_si/)
 
 **HiEI: A Universal Framework for Generating High-quality Emerging Images from Natural Images**
 
-- [Chinese](https://papernotes.org/ECCV2024/others/hiei_a_universal_framework_for_generating_high-quality_emerging_images_from_natu/)
-- [English](https://en.papernotes.org/ECCV2024/others/hiei_a_universal_framework_for_generating_high-quality_emerging_images_from_natu/)
-
-**View Selection for 3D Captioning via Diffusion Ranking**
-
-- [Chinese](https://papernotes.org/ECCV2024/3d_vision/view_selection_for_3d_captioning_via_diffusion_ranking/)
-- [English](https://en.papernotes.org/ECCV2024/3d_vision/view_selection_for_3d_captioning_via_diffusion_ranking/)
-
-**Versatile Incremental Learning: Towards Class and Domain-Agnostic Incremental Learning**
-
-- [Chinese](https://papernotes.org/ECCV2024/llm_evaluation/versatile_incremental_learning_towards_class_and_domain-agnostic_incremental_lea/)
-- [English](https://en.papernotes.org/ECCV2024/llm_evaluation/versatile_incremental_learning_towards_class_and_domain-agnostic_incremental_lea/)
+- [解读](https://papernotes.org/ECCV2024/others/hiei_a_universal_framework_for_generating_high-quality_emerging_images_from_natu/)
+- [note](https://en.papernotes.org/ECCV2024/others/hiei_a_universal_framework_for_generating_high-quality_emerging_images_from_natu/)
 
 **Domain Reduction Strategy for Non-Line-of-Sight Imaging**
 
-- [Chinese](https://papernotes.org/ECCV2024/others/domain_reduction_strategy_for_non-line-of-sight_imaging/)
-- [English](https://en.papernotes.org/ECCV2024/others/domain_reduction_strategy_for_non-line-of-sight_imaging/)
+- [解读](https://papernotes.org/ECCV2024/others/domain_reduction_strategy_for_non-line-of-sight_imaging/)
+- [note](https://en.papernotes.org/ECCV2024/others/domain_reduction_strategy_for_non-line-of-sight_imaging/)
 
 **An Incremental Unified Framework for Small Defect Inspection**
 
-- [Chinese](https://papernotes.org/ECCV2024/others/an_incremental_unified_framework_for_small_defect_inspection/)
-- [English](https://en.papernotes.org/ECCV2024/others/an_incremental_unified_framework_for_small_defect_inspection/)
+- [解读](https://papernotes.org/ECCV2024/others/an_incremental_unified_framework_for_small_defect_inspection/)
+- [note](https://en.papernotes.org/ECCV2024/others/an_incremental_unified_framework_for_small_defect_inspection/)
 
 **Functional Transform-Based Low-Rank Tensor Factorization for Multi-dimensional Data Recovery**
 
-- [Chinese](https://papernotes.org/ECCV2024/others/functional_transform-based_low-rank_tensor_factorization_for_multi-dimensional_d/)
-- [English](https://en.papernotes.org/ECCV2024/others/functional_transform-based_low-rank_tensor_factorization_for_multi-dimensional_d/)
+- [解读](https://papernotes.org/ECCV2024/others/functional_transform-based_low-rank_tensor_factorization_for_multi-dimensional_d/)
+- [note](https://en.papernotes.org/ECCV2024/others/functional_transform-based_low-rank_tensor_factorization_for_multi-dimensional_d/)
 
 <p align="right"><a href="#top">⬆ Back to top</a></p>
 

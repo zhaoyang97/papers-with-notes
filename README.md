@@ -53,14 +53,14 @@ Each conference page contains:
 
   - Paper: [arxiv.org/abs/...](https://arxiv.org/abs/...)
   - Code: [github.com/...](https://github.com/...)
-  - [Chinese](https://papernotes.org/...)
-  - [English](https://en.papernotes.org/...)
+  - [解读](https://papernotes.org/...)
+  - [note](https://en.papernotes.org/...)
   ```
 
 ## 🔗 Related sites
 
-- **[Paper-Notes (Chinese)](https://papernotes.org/)** — Chinese paper-note site; every "Chinese" notes link in this repo points there.
-- **[Paper-Notes (English)](https://en.papernotes.org/)** — English paper-note site; every "EN" notes link in this repo points there.
+- **[Paper-Notes (Chinese)](https://papernotes.org/)** — Chinese paper-note site; every "解读" notes link in this repo points there.
+- **[Paper-Notes (English)](https://en.papernotes.org/)** — English paper-note site; every "note" notes link in this repo points there.
 - **[Browse Top 100 by Topic (EN)](https://en.papernotes.org/topics/)** — cross-conference Top 100 reading lists with editorial guides: [LLM Reasoning](https://en.papernotes.org/topics/llm_reasoning/) · [LLM Agent](https://en.papernotes.org/topics/llm_agent/) · [Multimodal VLM](https://en.papernotes.org/topics/multimodal_vlm/) · [LLM Efficiency](https://en.papernotes.org/topics/llm_efficiency/) · [LLM Safety](https://en.papernotes.org/topics/llm_safety/) · [LLM Alignment](https://en.papernotes.org/topics/llm_alignment/) · [Image Generation](https://en.papernotes.org/topics/image_generation/) · [Video Generation](https://en.papernotes.org/topics/video_generation/) · [3D Reconstruction](https://en.papernotes.org/topics/3d_reconstruction/) · [Robotics](https://en.papernotes.org/topics/robotics/) · [Autonomous Driving](https://en.papernotes.org/topics/autonomous_driving/).
 - **[按领域精选 Top 100（中文）](https://papernotes.org/topics/)** — 跨会议领域精选榜：[LLM 推理](https://papernotes.org/topics/llm_reasoning/) · [LLM Agent](https://papernotes.org/topics/llm_agent/) · [多模态 VLM](https://papernotes.org/topics/multimodal_vlm/) · [图像生成](https://papernotes.org/topics/image_generation/) · [3D 重建](https://papernotes.org/topics/3d_reconstruction/) · [自动驾驶](https://papernotes.org/topics/autonomous_driving/) · [机器人](https://papernotes.org/topics/robotics/).
 - **[Awesome AI Papers](https://awesome.papernotes.org/en/)** — bilingual 5,000-word deep notes on 100+ classic AI papers.

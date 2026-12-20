@@ -53,13 +53,13 @@ ECCV 2026 以[官方录用清单](https://eccv.ecva.net/Conferences/2026/Accepte
 
   - Paper: [arxiv.org/abs/...](https://arxiv.org/abs/...)
   - Code: [github.com/...](https://github.com/...)
-  - [Chinese](https://papernotes.org/...)
-  - [English](https://en.papernotes.org/...)
+  - [解读](https://papernotes.org/...)
+  - [note](https://en.papernotes.org/...)
   ```
 
 ## 🔗 相关站点
 
-- **[Paper-Notes (中文版)](https://papernotes.org/)** — 中文论文笔记站点；本仓库中所有“Chinese”笔记链接均指向该站点。
+- **[Paper-Notes (中文版)](https://papernotes.org/)** — 中文论文笔记站点；本仓库中所有“解读”笔记链接均指向该站点。
 - **[Paper-Notes (英文版)](https://en.papernotes.org/)** — 英文论文笔记站点；本仓库中所有“EN”笔记链接均指向该站点。
 - **[按领域精选 Top 100（中文）](https://papernotes.org/topics/)** — 跨会议按研究方向聚合：[LLM 推理](https://papernotes.org/topics/llm_reasoning/) · [LLM Agent](https://papernotes.org/topics/llm_agent/) · [多模态 VLM](https://papernotes.org/topics/multimodal_vlm/) · [图像生成](https://papernotes.org/topics/image_generation/) · [3D 重建](https://papernotes.org/topics/3d_reconstruction/) · [自动驾驶](https://papernotes.org/topics/autonomous_driving/) · [机器人](https://papernotes.org/topics/robotics/)。
 - **[Browse Top 100 by Topic (EN)](https://en.papernotes.org/topics/)** — 英文版跨会议领域榜：[LLM Reasoning](https://en.papernotes.org/topics/llm_reasoning/) · [LLM Agent](https://en.papernotes.org/topics/llm_agent/) · [Multimodal VLM](https://en.papernotes.org/topics/multimodal_vlm/) · [LLM Efficiency](https://en.papernotes.org/topics/llm_efficiency/) · [LLM Safety](https://en.papernotes.org/topics/llm_safety/) · [Image Generation](https://en.papernotes.org/topics/image_generation/) · [Video Generation](https://en.papernotes.org/topics/video_generation/) · [3D Reconstruction](https://en.papernotes.org/topics/3d_reconstruction/) · [Robotics](https://en.papernotes.org/topics/robotics/) · [Autonomous Driving](https://en.papernotes.org/topics/autonomous_driving/)。
